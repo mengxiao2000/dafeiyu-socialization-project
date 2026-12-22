@@ -49,14 +49,14 @@ jobs:
         if: github.event_name == 'workflow_dispatch' && inputs.discovery_only
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/maintain.py --data /tmp/catalog-store/data --discover-only
+        run: python scripts/maintain.py --extended --data /tmp/catalog-store/data --discover-only
       - name: Autonomous evidence review
         if: github.event_name != 'push' && !inputs.discovery_only
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-flash' }}
-        run: python scripts/maintain.py --data /tmp/catalog-store/data --max-reviews 50 --max-inspect 80
+        run: python scripts/maintain.py --extended --data /tmp/catalog-store/data --max-reviews 50 --max-inspect 80
       - name: Refresh original descriptions and daily star counts
         if: github.event_name != 'push' && !inputs.discovery_only
         env:

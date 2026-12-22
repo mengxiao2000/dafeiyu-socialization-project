@@ -78,6 +78,7 @@
     ['自主', /自主(?:行动|生活)?|自己安排(?:生活|活动|作息)?/, /自主|自己安排|独立生活|作息/],
     ['学习', /学习(?:成长)?|越聊越懂我|从反馈中学习/, /学习|反思|调整偏好|吸取经验|反馈.{0,6}调整/],
   ];
+  let order = cards;
   const index = cards.map(el => {
     const d = el.dataset;
     const snippets = [d.scene, el.querySelector('.original').textContent, ...JSON.parse(d.proof), d.search];
@@ -141,13 +142,18 @@
       return delta(b) - delta(a) || b.dataset.stars - a.dataset.stars;
     });
     let count = 0;
-    sorted.forEach((el,i) => {
+    if (sorted.some((el,i) => el !== order[i])) {
+      items.replaceChildren(...sorted);
+      order = sorted;
+    }
+    sorted.forEach(el => {
       const d = el.dataset;
-      el.hidden = (saved && !favorites.has(d.id)) ||
+      const hide = (saved && !favorites.has(d.id)) ||
         (cat !== 'all' && !d.tags.split(' ').includes(cat)) ||
         (type.value !== 'all' && d.type !== type.value) ||
         (!!query && !results.has(el));
-      if (!el.hidden) {
+      if (hide !== el.hidden) el.hidden = hide;
+      if (!hide) {
         count++;
         const hint = el.querySelector('.match');
         const sample = results.get(el)?.sample || '';
@@ -163,7 +169,6 @@
         group.prepend(...ordered);
         if (ordered.length > 3) group.querySelector('.more').title = ordered.slice(3).map(t => t.textContent).join('、');
       }
-      if (items.children[i] !== el) items.insertBefore(el,items.children[i]);
     });
     tabs.forEach(t => t.setAttribute('aria-pressed',t.dataset.cat === cat));
     $('.saved').classList.toggle('selected',saved);

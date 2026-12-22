@@ -457,20 +457,48 @@ run = read("last-run.json") if (DATA / "last-run.json").exists() else None
 approved = sum(x["status"] == "approved" for x in projects)
 body = head("memory", "更新日志") + block(
     "目录快照 · " + catalog["updated_at"],
-    f'<p>当前公开 {len(projects)} 个资源，其中 {approved} 个通过文档双审，{len(projects) - approved} 个等待复核。</p><a href="../catalog.json">下载公开数据 →</a>',
+    f'<p>当前公开 {len(projects):,} 个资源。各项目详情页附有文档原文和版本链接。</p><a href="../catalog.json">下载公开数据 →</a>',
 )
+if (DATA / "coverage.json").exists():
+    snapshot = read("coverage.json")
+    cohorts = snapshot["groups"]
+    prior = cohorts["existing"]
+    fresh = [cohorts[k] for k in ("queue", "submissions", "expanded")]
+
+    def outcome(k):
+        return sum(x.get(k, 0) for x in fresh)
+
+    submitted = cohorts["submissions"]
+    held = "、".join(
+        source(gh + "/issues/" + num, "#" + num)
+        for num, entry in snapshot["issues"].items()
+        if entry["decision"] == "hold"
+    )
+    counts = snapshot["sources"]
+    body += block(
+        "历史补查 · " + snapshot["at"][:10],
+        f"""<p>本轮新增 {outcome("accept"):,} 个项目。原有 {snapshot["before"]} 个项目保留 {prior["accept"]} 个，另有 {prior["hold"]} 个因与大肥鱼或 DSH 的直接关联证据不足而暂缓展示。补查结束时共收录 {snapshot["after"]:,} 个。</p>
+        <div class="row"><span>原有候选 · 收录 / 详审</span>{fresh[0]["accept"]} / {sum(fresh[0].values())}</div>
+        <div class="row"><span>社区投稿 · 收录 / 详审</span>{submitted["accept"]} / {sum(submitted.values())}</div>
+        <div class="row"><span>扩大检索 · 收录 / 详审</span>{fresh[2]["accept"]} / {sum(fresh[2].values()):,}</div>
+        <p>按建仓日期分段搜索，{counts["history_queries"]} 组检索词找到 {counts["history_unique"]:,} 个不同的 GitHub 仓库。另查阅社区目录的 {counts["directory_categories"]} 个分类、npm 和项目引用。合并去重后，另有 {counts["with_readme"]:,} 个符合初筛范围且可读取 README 的仓库，其中 {sum(fresh[2].values()):,} 个进入详审。</p>
+        <p>三组合计详审 {sum(sum(x.values()) for x in fresh):,} 个新项目，其中 {outcome("hold"):,} 个暂缓，{outcome("reject"):,} 个未通过，{outcome("exclude")} 个因 README 完全相同而合并。暂缓的投稿为 {held}。</p>"""
+        + source(
+            gh + "/blob/catalog-data/data/coverage.json", "查看补查统计和投稿结果"
+        ),
+    )
 batch = read("backfill.json") if (DATA / "backfill.json").exists() else None
 if batch and batch.get("admission_review"):
     review = batch["admission_review"]
     retained = review["cohorts"]["existing"]
     new = review["cohorts"]["incoming"]
     body += block(
-        "养成相关性复核",
+        "前次养成相关性复核 · " + batch["as_of"][:10],
         f"""<p>复核 {review["total"]} 个项目，每个项目先核实与大肥鱼养成的直接关系。原有 {sum(retained.values())} 个项目保留 {retained["accept"]} 个，待审的 {sum(new.values())} 个项目新增 {new["accept"]} 个。本轮结束时共收录 {batch["after"]} 个。</p>
     <div class="row"><span>与养成无直接关系</span>{retained["reject"] + new["reject"]}</div>
     <div class="row"><span>证据不足，暂缓收录</span>{retained["hold"] + new["hold"]}</div>
     <div class="row"><span>改名后重复</span>{new["exclude"]}</div>
-    <p>此前积压的 {batch["total"]:,} 个候选已完成初筛，其中 {batch["detailed"]} 个完成逐项审核。历史队列已清空，现按日检查新增和变更。</p>"""
+    <p>此前积压的 {batch["total"]:,} 个候选已完成初筛，其中 {batch["detailed"]} 个完成逐项审核。</p>"""
         + source(gh + "/blob/catalog-data/data/backfill.json", "查看审核统计"),
     )
 elif batch:
@@ -501,6 +529,14 @@ if run:
     )
 if (DATA / "discovery.json").exists():
     report = read("discovery.json")
+    monthly = report.get("monthly")
+    weekly = report.get("sources", {}).get("weekly")
+    if monthly and weekly:
+        body += block(
+            "自动补查进度",
+            f"""<p>{E(weekly["at"])} 回查 {weekly["pages"]} 次，剩余 {weekly["remaining"]} 个检索任务。读取 {weekly.get("documents", 0):,} 份 README，发现 {weekly.get("references", 0):,} 个相关仓库引用。</p>
+            <p>{E(monthly["month"])} 已复核 {monthly["reviewed"]:,} / {monthly["total"]:,} 个项目，其中暂缓展示 {monthly["held"]} 个。</p>""",
+        )
     rows = ""
     for line in report["queries"]:
         result = (
@@ -511,17 +547,17 @@ if (DATA / "discovery.json").exists():
         )
         rows += f"<tr><th>{E(line['group'])}</th><td>{E(line['q'])}</td><td>{line['page']}</td><td>{result}</td></tr>"
     body += block(
-        "最近一次检索",
+        "日常增量检索",
         f"""<p>{E(report["at"][:16].replace("T", " "))} UTC · 去重后发现 {report["unique"]:,} 个仓库，新增候选 {report["new_candidates"]:,} 个。队列里还有 {report["pending"]:,} 个项目待审核。检索请求失败 {report["errors"]} 次。</p>
     <details><summary>展开检索词和本轮返回数</summary><p>GitHub 返回仓库，npm 返回包。同一仓库可能命中多次，表内数字不能直接相加。</p><div class="scroll"><table class="audit"><thead><tr><th>来源或方向</th><th>检索词</th><th>页码</th><th>返回数</th></tr></thead><tbody>{rows}</tbody></table></div></details>""",
     )
 body += block(
     "项目从哪里来",
-    "<p>每天检索 GitHub 的仓库名称、描述、主题和 README，补充 npm 包里标明的 GitHub 仓库及社区投稿。按仓库地址去重，检查时再用 GitHub 仓库编号识别改名项目。</p><p>日常模式按上次检索时间查找新推送。每条 GitHub 检索每页取 100 项，最多 10 页，npm 每条查前 100 个包。已处理的项目有新提交时才重新进入候选范围。站外教程、私有仓库和缺少关键词的项目可能遗漏。候选项目需要审核后才会出现在图鉴里。</p>",
+    "<p>每天检索 GitHub 的仓库名称、描述、主题和 README，同步社区插件目录，补充 npm 包标明的 GitHub 仓库和社区投稿。每周从上次进度继续分段回查历史仓库，追踪已收录项目在 README 引用的相关仓库。按仓库地址去重，检查时再用 GitHub 仓库编号识别改名项目。</p><p>日常模式按上次检索时间查找新推送。每条 GitHub 检索每页取 100 项，最多 10 页，npm 每条查前 100 个包。已处理的项目有新提交时才重新进入候选范围。站外教程、私有仓库和缺少关键词的项目可能遗漏。候选项目需要审核后才会出现在图鉴里。</p>",
 )
 body += block(
     "审核如何进行",
-    "<p>GitHub Actions 每天北京时间 10:17 计划运行，实际启动可能延迟。每天同步已收录项目的原始简介和星标。每轮最多检查 80 个仓库，对其中最多 50 个项目尝试审核。DeepSeek Flash 先独立判断是否直接参与大肥鱼养成，再按七维框架分类，最后通过独立请求复核准入和分类证据。程序检查引用是否来自指定提交的 README。文档证据不足的项目暂缓收录，网络或模型异常时保留已有快照。</p><p>审核依据为项目文档，未做安装测试。</p>",
+    "<p>GitHub Actions 每天北京时间 10:17 计划运行，实际启动可能延迟。每天同步已收录项目的原始简介和星标。日常每轮最多检查 80 个仓库，最多审核 50 个项目。每月将已有项目分摊到每日额度内复核。DeepSeek Flash 分别核实项目是否实现了大肥鱼等社区角色或支持 DSH，以及能否提供具体的角色养成体验。只在致谢里出现相关名称的项目不收录。通过后，再按七维框架分类，最后通过独立请求复核准入和分类证据。程序检查引用是否来自指定提交的 README。文档证据不足的项目暂缓收录，网络或模型异常时保留已有快照。</p><p>审核依据为项目文档，未做安装测试。</p>",
 )
 body += block(
     "名称与插画",

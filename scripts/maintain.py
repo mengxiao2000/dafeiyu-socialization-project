@@ -5,6 +5,8 @@ from pathlib import Path
 from urllib import request, parse
 
 import admission
+import sources
+from bulk_github import batch
 from discovery import QUERIES, REPO_RE, scan
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -82,6 +84,8 @@ def inspect(repo, old=None):
     info = github(ghpath(repo))
     if info.get("private") or info.get("visibility", "public") != "public":
         raise ValueError("not public")
+    if info.get("fork"):
+        raise ValueError("fork")
     canonical = info["full_name"]
     branch = info["default_branch"]
     commit = github(ghpath(canonical, "/commits/" + parse.quote(branch, safe="")))[
@@ -343,6 +347,11 @@ def main():
     ap.add_argument("--data", type=Path, default=ROOT / "data")
     ap.add_argument("--max-reviews", type=int, default=50)
     ap.add_argument("--max-inspect", type=int, default=80)
+    ap.add_argument(
+        "--extended",
+        action="store_true",
+        help="Include community directory, historical windows, references and monthly review",
+    )
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--discover-only", action="store_true")
     ap.add_argument(
@@ -388,6 +397,8 @@ def main():
         print("Daily review already processed today")
         return
     ledger = json_io(data / "reviewed.json") or {}
+    state = json_io(data / "source-state.json") or {}
+    monthly = set()
     known = {x["id"]: x for x in cat["projects"]}
     allnames = {x["repo"].lower(): x["repo"] for x in cat["projects"]}
     if args.queued_only:
@@ -401,6 +412,11 @@ def main():
         hits, report = scan(
             github, get_json, json_io(data / "discovery.json") or {}, submitted
         )
+        if args.extended:
+            sources.refresh(hits, report, state, cat, github, batch)
+            if not args.discover_only:
+                monthly = set(sources.monthly_plan(cat, state, NOW()[:10]))
+            json_io(data / "source-state.json", state)
         hits = {
             k: v
             for k, v in hits.items()
@@ -411,12 +427,17 @@ def main():
         if key in known:
             continue
         record = queue.setdefault(key, {"discovered_at": NOW()})
-        record.update(sources=hit["sources"], fish=hit["fish"])
+        record.update(
+            sources=list(dict.fromkeys(record.get("sources", []) + hit["sources"])),
+            fish=bool(record.get("fish") or hit["fish"]),
+        )
     for name in [v["repo"] for v in hits.values()] + list(queue):
         allnames.setdefault(name.lower(), name)
         if name.lower() not in known:
             queue.setdefault(name.lower(), {"discovered_at": NOW()})
-    report["pending"] = sum(not x.get("decision") for x in queue.values())
+    report["pending"] = sum(
+        x.get("decision") in (None, "retry") for x in queue.values()
+    )
     json_io(data / "discovery.json", report)
     json_io(data / "queue.json", queue)
     print(
@@ -428,7 +449,9 @@ def main():
         report["errors"],
         "errors.",
     )
-    if report["errors"] == len(report["queries"]):
+    if report["errors"] == len(report["queries"]) and not (
+        args.extended and (queue or known)
+    ):
         raise RuntimeError("All searches failed")
     if args.discover_only:
         return
@@ -500,11 +523,16 @@ def main():
                 -len(queue[k].get("sources", [])),
             )
         )
-    order = (
-        [k for k in eligible if k in new_submissions]
-        + existing[:12]
-        + candidates
-        + existing[12:]
+    # Reserved monthly slots share the same overall model budget.
+    scheduled = [k for k in eligible if k in monthly]
+    order = list(
+        dict.fromkeys(
+            scheduled
+            + [k for k in eligible if k in new_submissions]
+            + existing[:12]
+            + candidates
+            + existing[12:]
+        )
     )
     reviews = 0
     processed = 0
@@ -542,6 +570,22 @@ def main():
                     "checked_at": NOW(),
                 }
                 continue
+            if (
+                not old
+                and basis.get("readme_sha")
+                and any(
+                    p.get("readme_sha") == basis["readme_sha"]
+                    and p["status"] == "approved"
+                    for p in known.values()
+                )
+            ):
+                ledger[k] = {
+                    "decision": "exclude",
+                    "reason": "identical_readme",
+                    "checked_at": NOW(),
+                }
+                queue.pop(k, None)
+                continue
             if basis["archived"]:
                 if old:
                     known[old["id"]] = {
@@ -563,6 +607,7 @@ def main():
             if (
                 old
                 and old.get("status") == "approved"
+                and k not in monthly
                 and old.get("analysis_signature") == basis["analysis_signature"]
                 and old.get("taxonomy_version") == tax["version"]
                 and old.get("admission", {}).get("version") == admission.VERSION
@@ -591,6 +636,13 @@ def main():
                 if old and old["id"] != item["id"]:
                     known.pop(old["id"], None)
                 known[item["id"]] = item
+                ledger[item["id"]] = {
+                    "checked_at": NOW(),
+                    "decision": "accept",
+                    "policy": admission.VERSION,
+                    "github_repo_id": item["github_repo_id"],
+                    "commit": item["commit"],
+                }
                 queue.pop(k, None)
                 changed += 1
             else:
@@ -598,12 +650,16 @@ def main():
                     "checked_at": NOW(),
                     "decision": result["decision"],
                     "reason": "文档审核未通过或证据不足",
+                    "policy": admission.VERSION,
+                    "github_repo_id": basis.get("github_repo_id"),
+                    "commit": basis.get("commit"),
                     "next_check_at": (
                         dt.datetime.now(dt.timezone.utc)
                         + dt.timedelta(days=3 if result["decision"] == "hold" else 14)
                     ).isoformat(),
                 }
                 if old:
+                    ledger[k] = dict(queue[k])
                     # Keep record for history but omit from public build after explicit failed re-review.
                     known[old["id"]] = {
                         **old,
@@ -611,6 +667,8 @@ def main():
                         "last_checked_at": NOW(),
                     }
                     changed += 1
+            if args.extended:
+                sources.mark_reviewed(state, k, result["decision"])
         except (
             OSError,
             ValueError,
@@ -621,9 +679,12 @@ def main():
             IndexError,
         ) as e:
             soft_errors += 1
+            tries = q.get("attempts", 0) + 1
             queue[k] = {
+                **q,
+                "attempts": tries,
                 "checked_at": NOW(),
-                "decision": "retry",
+                "decision": "hold" if tries >= 3 and not old else "retry",
                 "reason": type(e).__name__,
                 "next_check_at": (
                     dt.datetime.now(dt.timezone.utc) + dt.timedelta(days=1)
@@ -634,8 +695,15 @@ def main():
         record = queue[key]
         if record.get("decision") in ("reject", "hold") and key not in known:
             ledger[key] = queue.pop(key)
+    if args.extended:
+        json_io(data / "source-state.json", state)
+        report["monthly"] = {
+            k: v for k, v in state.get("monthly", {}).items() if k != "todo"
+        }
     json_io(data / "reviewed.json", ledger)
-    report["pending"] = sum(not x.get("decision") for x in queue.values())
+    report["pending"] = sum(
+        x.get("decision") in (None, "retry") for x in queue.values()
+    )
     json_io(data / "discovery.json", report)
     if processed:
         # Preserve previous good data on transport or model errors; never clear catalog on failed run.
