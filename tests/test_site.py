@@ -30,12 +30,39 @@ class SiteTests(unittest.TestCase):
         with patch.object(
             maintain, "model", side_effect=[proposal, {"decision": "hold"}]
         ) as model:
-            result = maintain.classify(DOC, TAX)
+            result = maintain.classify_eligible(
+                DOC, TAX, {"decision": "accept", "version": maintain.admission.VERSION}
+            )
             self.assertEqual(result["decision"], "hold")
             self.assertEqual(
                 model.call_args.args[1]["proposed"]["evidence"][0]["quote"],
                 DOC["readme_lines"]["1"],
             )
+
+    def test_general_purpose_tool_blocked_before_classification(self):
+        with patch.object(
+            maintain, "model", return_value={"decision": "reject"}
+        ) as model:
+            result = maintain.classify({**DOC, "manifest_dsh": True}, TAX)
+            self.assertEqual(result["decision"], "reject")
+            self.assertEqual(model.call_count, 1)
+
+    def test_independent_evidence(self):
+        gate = {
+            "decision": "accept",
+            "line": 1,
+            "scene": "她还记得上次一起散步的地方。",
+        }
+        doc = {"readme_lines": {"1": "她还记得上次一起散步的地方。"}}
+        with patch.object(maintain, "model", return_value=gate):
+            self.assertEqual(maintain.classify(doc, TAX)["decision"], "hold")
+        proposal = {**GOOD, "evidence": [{"line": 1, "dimension": "memory"}]}
+        with patch.object(
+            maintain, "model", side_effect=[gate, proposal, {"decision": "accept"}]
+        ) as model:
+            result = maintain.classify({**doc, "manifest_dsh": True}, TAX)
+            self.assertEqual(result["admission"]["quote"], doc["readme_lines"]["1"])
+            self.assertEqual(model.call_count, 3)
 
     def test_unsupported_line(self):
         with patch.object(

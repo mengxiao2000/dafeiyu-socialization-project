@@ -5,6 +5,7 @@ from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 from urllib.parse import urlsplit
 from sync_catalog import sync
+import admission
 
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
@@ -40,6 +41,18 @@ types = {
 
 
 def validate(x):
+    gate = x.get("admission", {})
+    if (
+        x["status"] != "approved"
+        or gate.get("version") != admission.VERSION
+        or not gate.get("scene")
+        or not gate.get("quote")
+        or not gate.get("url", "").startswith(
+            "https://github.com/" + x["repo"] + "/blob/" + x["commit"] + "/"
+        )
+        or not re.search(r"#L[1-9][0-9]*$", gate.get("url", ""))
+    ):
+        raise ValueError("Missing direct companion evidence: " + x["id"])
     if (
         not re.fullmatch(r"[a-z0-9_.-]+/[a-z0-9_.-]+", x["id"])
         or x["id"] != x["repo"].lower()
@@ -304,6 +317,12 @@ for x in projects:
         f"<li>{source(e['url'], dims[e['dimension']]['label'] + ' · ' + e['note'].split(' · ')[-1] if 'dimension' in e else e['note'])}<blockquote>{E(e.get('quote', ''))}</blockquote></li>"
         for e in x["evidence"]
     )
+    gate = x["admission"]
+    relevance = block(
+        "与养成的关系",
+        f"<p>{E(gate['scene'])}</p><blockquote>{E(gate['quote'])}</blockquote>"
+        + source(gate["url"], "查看 README 原文"),
+    )
     risks = "".join(f"<li>{E(r)}</li>" for r in x.get("risk_notes", []))
     info = "".join(
         f'<div class="row"><span>{k}</span>{E(v if v is not None else "未核实")}</div>'
@@ -320,6 +339,7 @@ for x in projects:
     tips = block("使用提示", f"<ul>{risks}</ul>") if risks else ""
     body = f"""<div class="title">{sprite(pic, "../../")}<h1>{E(name)}</h1>{bookmark(x)}</div>
     <div class="columns"><div>{block("使用场景", f"<p>{E(x['description_zh'])}</p><p class='tip'>{E(x['focus'])}</p>" + source(x["source_url"], x["repo"]))}
+    {relevance}
     {block("文档证据", f"<ul>{evidence}</ul>")}
     {tips}</div>
     <aside>{block("七维功能档案", ds + '<p>未确认表示当前文档证据不足。</p><a href="../../taxonomy/index.html">查看分类依据 →</a>')}{block("资源信息", info)}</aside></div>"""
@@ -354,9 +374,16 @@ def head(pic, title):
     return f'<div class="title">{sprite(pic, "../")}<h1>{title}</h1></div>'
 
 
-body = head("book", "分类方法") + block(
-    "社会性智能体养成框架 · SACF v" + taxonomy["version"],
-    "<p>本站根据资源如何维持角色的连续性、推动成长和支持社会交互来分类。三个层次会相互影响。每个项目有一个主分类，也会出现在其他有文档依据的维度里。</p><p>学习看经历如何改变后续行为，自主看角色何时能自己发起行动。比如，每晚主动写日记属于自主。根据日记里的反馈调整下一次选择，则体现学习。</p>",
+body = (
+    head("book", "分类方法")
+    + block(
+        "哪些项目会收录",
+        "<p>先看项目是否属于 DeepSeek Harness 或大肥鱼社区，再看文档能否举出具体的养成场景。两个条件都满足，才进入七维分类。</p><p>比如，鲸鱼娘隔几天还记得你不喝咖啡，下次聊天时会换一种推荐。这个场景体现了你们相处的连续性。只保存编程任务进度、检索会话日志或转发消息的工具不收录。</p>",
+    )
+    + block(
+        "社会性智能体养成框架 · SACF v" + taxonomy["version"],
+        "<p>本站根据资源如何维持角色的连续性、推动成长和支持社会交互来分类。三个层次会相互影响。每个项目有一个主分类，也会出现在其他有文档依据的维度里。</p><p>学习看经历如何改变后续行为，自主看角色何时能自己发起行动。比如，每晚主动写日记属于自主。根据日记里的反馈调整下一次选择，则体现学习。</p>",
+    )
 )
 for layer in dict.fromkeys(d["layer"] for d in dims.values()):
     content = ""
@@ -421,7 +448,20 @@ body = head("memory", "更新日志") + block(
     f'<p>当前公开 {len(projects)} 个资源，其中 {approved} 个通过文档双审，{len(projects) - approved} 个等待复核。</p><a href="../catalog.json">下载公开数据 →</a>',
 )
 batch = read("backfill.json") if (DATA / "backfill.json").exists() else None
-if batch:
+if batch and batch.get("admission_review"):
+    review = batch["admission_review"]
+    retained = review["cohorts"]["existing"]
+    new = review["cohorts"]["incoming"]
+    body += block(
+        "养成相关性复核",
+        f"""<p>复核 {review["total"]} 个项目，每个项目先核实与大肥鱼养成的直接关系。原有 {sum(retained.values())} 个项目保留 {retained["accept"]} 个，待审的 {sum(new.values())} 个项目新增 {new["accept"]} 个。本轮结束时共收录 {batch["after"]} 个。</p>
+    <div class="row"><span>与养成无直接关系</span>{retained["reject"] + new["reject"]}</div>
+    <div class="row"><span>证据不足，暂缓收录</span>{retained["hold"] + new["hold"]}</div>
+    <div class="row"><span>改名后重复</span>{new["exclude"]}</div>
+    <p>此前积压的 {batch["total"]:,} 个候选已完成初筛，其中 {batch["detailed"]} 个完成逐项审核。历史队列已清空，现按日检查新增和变更。</p>"""
+        + source(gh + "/blob/catalog-data/data/backfill.json", "查看审核统计"),
+    )
+elif batch:
     counts = batch["outcomes"]
     progress = (
         f"还剩 {batch['pending']:,} 项等待详细审核，下轮接着处理。"
@@ -469,7 +509,7 @@ body += block(
 )
 body += block(
     "审核如何进行",
-    "<p>GitHub Actions 每天北京时间 10:17 计划运行，实际启动可能延迟。每天同步已收录项目的原始简介和星标。历史集中审核每天最多详审 500 项。完成后切换为日常增量模式，每轮最多检查 80 个仓库，对其中最多 50 个项目尝试审核。DeepSeek Flash 先按七维框架分类，再通过另一次独立请求核对证据。程序检查引用是否来自指定提交的 README。文档证据不足的项目暂缓收录，网络或模型异常时保留已有快照。</p><p>审核依据为项目文档，未做安装测试。</p>",
+    "<p>GitHub Actions 每天北京时间 10:17 计划运行，实际启动可能延迟。每天同步已收录项目的原始简介和星标。每轮最多检查 80 个仓库，对其中最多 50 个项目尝试审核。DeepSeek Flash 先独立判断是否直接参与大肥鱼养成，再按七维框架分类，最后通过独立请求复核准入和分类证据。程序检查引用是否来自指定提交的 README。文档证据不足的项目暂缓收录，网络或模型异常时保留已有快照。</p><p>审核依据为项目文档，未做安装测试。</p>",
 )
 body += block(
     "名称与插画",

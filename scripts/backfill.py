@@ -29,18 +29,6 @@ def public_document(row):
     basis, doc, url = prepare(
         info, sha, rd, row["rd"]["text"], pkg if isinstance(pkg, dict) else {}
     )
-    # Keep the introduction and high-signal lines, preserving the exact line numbers.
-    selected = {}
-    for number, line in doc["readme_lines"].items():
-        if len(selected) < 12 or re.search(
-            r"主动|性格|跨会话|记忆|自动|伙伴|心情|情绪|状态|成长|反思|桌宠|形象|感知|互动|交流|语音|关系|人格|人设|日记|兴趣|好感|朋友|唤醒|经验|偏好|授权|隐私|memory|identity|persona|autonom|social|voice|emotion|learn|agent life|desktop pet",
-            line,
-            re.I,
-        ):
-            selected[number] = line
-            if sum(map(len, selected.values())) > 4700:
-                break
-    doc["readme_lines"] = selected
     return basis, doc, url
 
 
@@ -56,13 +44,6 @@ def review(key, row, tax):
             return "exclude", "archived", None
         if not doc["readme_lines"]:
             return "hold", "no_readme", None
-        context = (
-            str(doc.get("description")) + " " + " ".join(doc["readme_lines"].values())
-        )
-        if not basis.get("dsh_manifest") and not re.search(
-            r"\bdsh\b|deepseek[ -]?harness|大肥鱼|鲸鱼娘|dafeiyu|鲸鲸", context, re.I
-        ):
-            return "hold", "uncertain_ecosystem", None
         result = classify(doc, tax)
         if result["decision"] == "accept":
             item = apply_approval(basis, result, url, tax)
