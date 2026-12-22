@@ -1,16 +1,16 @@
 <p align="center">
-  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-lab/"><img src="assets/friendship.webp" width="720" alt="大肥鱼从初识世界、学写日记到交上朋友"></a>
+  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-project/"><img src="assets/friendship.webp" width="720" alt="大肥鱼从初识世界、学写日记到交上朋友"></a>
 </p>
 
 <h1 align="center"><img src="assets/lab.svg" width="38" alt=""> 大肥鱼社会化计划</h1>
 <p align="center"><strong>Dafeiyu Socialization Project</strong></p>
 <p align="center">
-  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-lab/"><b>浏览资源图鉴</b></a> ·
-  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-lab/topics/">养成专题</a> ·
-  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-lab/topics/hot/">最近热门</a> ·
-  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-lab/topics/new/">本周新收录</a> ·
-  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-lab/guides/">养成指南</a> ·
-  <a href="https://github.com/mengxiao2000/dafeiyu-socialization-lab/issues/new?template=resource.yml">推荐项目</a>
+  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-project/"><b>浏览资源图鉴</b></a> ·
+  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-project/topics/">养成专题</a> ·
+  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-project/topics/hot/">最近热门</a> ·
+  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-project/topics/new/">本周新收录</a> ·
+  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-project/guides/">养成指南</a> ·
+  <a href="https://github.com/mengxiao2000/dafeiyu-socialization-project/issues/new?template=resource.yml">推荐项目</a>
 </p>
 
 大肥鱼会记住你们第一次聊过的事吗？当你不在线时，她会去看什么、认识谁？下一次见面，她又会带回怎样的故事？
@@ -19,11 +19,11 @@
 
 ## 从一个问题开始
 
-- **想接着上次的话题聊？** 看看[记忆类项目](https://mengxiao2000.github.io/dafeiyu-socialization-lab/?category=memory)怎样保存、找回和更新共同经历。
-- **想知道她如何养成习惯？** 从[学习](https://mengxiao2000.github.io/dafeiyu-socialization-lab/?category=learning)里找能根据反馈改变选择的项目。
-- **想让她有自己的作息？** 逛逛[自主](https://mengxiao2000.github.io/dafeiyu-socialization-lab/?category=agency)，了解哪些项目能让她自行安排活动、写日记或主动联系你。
+- **想接着上次的话题聊？** 看看[记忆类项目](https://mengxiao2000.github.io/dafeiyu-socialization-project/?category=memory)怎样保存、找回和更新共同经历。
+- **想知道她如何养成习惯？** 从[学习](https://mengxiao2000.github.io/dafeiyu-socialization-project/?category=learning)里找能根据反馈改变选择的项目。
+- **想让她有自己的作息？** 逛逛[自主](https://mengxiao2000.github.io/dafeiyu-socialization-project/?category=agency)，了解哪些项目能让她自行安排活动、写日记或主动联系你。
 
-可以直接搜[主动找我聊天](https://mengxiao2000.github.io/dafeiyu-socialization-lab/?q=主动找我聊天)或[记住我的喜好](https://mengxiao2000.github.io/dafeiyu-socialization-lab/?q=记住我的喜好)。想同时满足几个条件，可以用空格分开，例如“桌宠 语音”。粘贴 GitHub 仓库链接可以精确定位项目。
+可以直接搜[主动找我聊天](https://mengxiao2000.github.io/dafeiyu-socialization-project/?q=主动找我聊天)或[记住我的喜好](https://mengxiao2000.github.io/dafeiyu-socialization-project/?q=记住我的喜好)。想同时满足几个条件，可以用空格分开，例如“桌宠 语音”。粘贴 GitHub 仓库链接可以精确定位项目。
 
 ## 收录标准
 
@@ -47,7 +47,7 @@
 
 例如，鲸鲸每天晚上主动写日记，体现了**自主性**。如果她从日记里发现你更喜欢科普视频，下一次据此调整推荐，就体现了**学习**。
 
-[查看分类方法与延伸阅读](https://mengxiao2000.github.io/dafeiyu-socialization-lab/taxonomy/)
+[查看分类方法与延伸阅读](https://mengxiao2000.github.io/dafeiyu-socialization-project/taxonomy/)
 
 ## 图鉴如何更新
 
@@ -57,7 +57,7 @@
 
 首页保留 GitHub 仓库名和作者原始简介，详情页提供中文使用场景和配置提示。「最近热门」按近 7 天 GitHub 星标净增量排序，记录不足 7 天的项目从首次快照算起。
 
-[更新日志](https://mengxiao2000.github.io/dafeiyu-socialization-lab/updates/) · [公开数据](https://mengxiao2000.github.io/dafeiyu-socialization-lab/catalog.json) · [反馈与纠错](https://github.com/mengxiao2000/dafeiyu-socialization-lab/issues/new)
+[更新日志](https://mengxiao2000.github.io/dafeiyu-socialization-project/updates/) · [公开数据](https://mengxiao2000.github.io/dafeiyu-socialization-project/catalog.json) · [反馈与纠错](https://github.com/mengxiao2000/dafeiyu-socialization-project/issues/new)
 
 
 ## 封面与角色设定

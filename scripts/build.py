@@ -6,6 +6,7 @@ from xml.sax.saxutils import escape as xml_escape
 from urllib.parse import urlsplit
 from sync_catalog import sync
 import admission
+from releases import history, local_time
 import hashlib
 from visibility import (
     HOME,
@@ -26,7 +27,7 @@ parser.add_argument("--site-url", default=os.getenv("SITE_URL", ""))
 args = parser.parse_args()
 DATA, OUT = args.data, args.out
 base = args.site_url.rstrip("/")
-repo = os.getenv("GITHUB_REPOSITORY", "mengxiao2000/dafeiyu-socialization-lab")
+repo = os.getenv("GITHUB_REPOSITORY", "mengxiao2000/dafeiyu-socialization-project")
 gh = "https://github.com/" + repo
 
 
@@ -173,12 +174,12 @@ def write(
     doc = f'''<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 {head_tags}
-<link rel="icon" href="{root}assets/lab.svg"><link rel="stylesheet" href="{root}assets/style.css?v=5"><script src="{root}assets/app.js?v=5" defer></script></head>
+<link rel="icon" href="{root}assets/lab.svg"><link rel="stylesheet" href="{root}assets/style.css?v=6"><script src="{root}assets/app.js?v=6" defer></script></head>
 <body><header><div class="wrap top"><a class="brand" href="{root}index.html">{sprite("lab", root)}<b>Dafeiyu <span>Socialization Project</span></b></a>
 <nav>{nav}</nav><div class="actions"><a class="saved" href="{root}index.html?saved=1" aria-label="我的收藏">{ic("bookmark")}<span>我的收藏</span></a>
 <a class="cta" href="{root}submit/index.html">{ic("plus")}提交资源</a></div></div></header>
 {body}
-<footer><div class="wrap"><div>大肥鱼社会化计划 · Dafeiyu Socialization Project<small>每天更新 · <a href="{root}updates/index.html#art">插画署名与许可</a></small></div><div><a href="{root}updates/index.html">审核记录</a><a href="{root}topics/index.html">养成专题</a><a href="{root}catalog.json">公开数据</a><a href="{E(gh)}">GitHub {ic("external")}</a></div></div></footer>
+<footer><div class="wrap"><div>大肥鱼社会化计划 · Dafeiyu Socialization Project<small>每天更新 · <a href="{root}taxonomy/index.html#art">插画署名与许可</a></small></div><div><a href="{root}updates/index.html">更新日志</a><a href="{root}topics/index.html">养成专题</a><a href="{root}catalog.json">公开数据</a><a href="{E(gh)}">GitHub {ic("external")}</a></div></div></footer>
 <div id="toast" role="status" hidden></div></body></html>'''
     target = OUT / rel
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -233,11 +234,11 @@ def card(x):
     tags = "".join(f'<span class="tag {k}">{cats[k]["label"]}</span>' for k in labels)
     if len(labels) > 3:
         tags += f'<span class="more" title="{"、".join(cats[k]["label"] for k in labels[3:])}">+{len(labels) - 3}</span>'
-    stars = f"{ic('star')}{x['stars']:,}" if x.get("stars") is not None else "待核实"
+    stars = f"{x['stars']:,}" if x.get("stars") is not None else "待核实"
     return f'''<article class="item" data-id="{x["id"]}" data-name="{E(name)}" data-tags="{" ".join(labels)}" data-dims="{" ".join(x["dimensions"])}" data-type="{x["resource_type"]}" data-date="{E(x.get("last_checked_at") or "")}" data-stars="{x.get("stars") or 0}" data-delta="{delta if delta is not None else ""}">
 <div class="itemhead"><div class="avatar {pic}">{sprite(pic)}</div><div class="identitytext"><h3><a href="{detail(x)}">{E(name)}</a></h3><small>{E(x["repo"].split("/")[0])}</small></div>{bookmark(x)}</div>
 <p class="original" dir="auto">{E(original)}<span class="match" hidden></span></p><div class="tags">{tags}<span class="kind">{types[x["resource_type"]]}</span></div>
-<div class="bottom"><span title="GitHub Stars">{stars}<em title="{E(period)}">{metric}</em></span><button class="compare" aria-pressed="false">{ic("plus")}对比</button></div></article>'''
+<div class="bottom"><span title="GitHub Stars">{ic("star")}<span class="star-count">{stars}</span><em title="{E(period)}">{metric}</em></span><button class="compare" aria-pressed="false">{ic("plus")}对比</button></div></article>'''
 
 
 rank = list(covers)
@@ -303,12 +304,6 @@ body = f"""<main><section class="hero" aria-labelledby="project-name">
 <div class="pod">
 <div class="drift" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><b></b><b></b><b></b><b></b></div>
 <img class="whale" src="assets/friendship.webp" alt="一只蓝色大肥鱼游出水面，变成好奇的鲸鱼娘，学着记日记，最后和新朋友击掌" width="1983" height="793" fetchpriority="high">
-<div class="journey" role="group" aria-label="跟着大肥鱼逛养成专题">
-<a href="topics/start/index.html" aria-label="初次见面，打开养成入门"><span>初次见面</span></a>
-<a href="topics/life/index.html" aria-label="探索世界，打开自主生活专题"><span>探索世界</span></a>
-<a href="topics/memory/index.html" aria-label="记住日常，打开长期记忆专题"><span>记住日常</span></a>
-<a href="topics/chat/index.html" aria-label="交个朋友，打开主动聊天专题"><span>交个朋友</span></a>
-</div>
 </div>
 <button type="button" class="motion" hidden aria-label="暂停动效" title="暂停动效"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M5 4h3v12H5zm7 0h3v12h-3z"/><path d="M6 3.5V16.5L16 10Z"/></svg></button>
 </div></section>
@@ -469,7 +464,7 @@ for k, (pic, title, intro, advice, query) in TOPICS.items():
     for x in visible:
         metric = f"{x['stars'] or 0:,} ★"
         if k == "hot":
-            metric = f"{x['star_delta_7d']:+,} ★ · 自 {(x.get('star_window_start') or '')[:10]}"
+            metric = f"{x['stars'] or 0:,} ★ · 净增 {x['star_delta_7d']:+,}"
         if k == "new":
             metric = first_seen(x)[:10] + " 收录"
         body += f'<a class="pick" href="../../{detail(x)}"><small>{E(x["repo"].split("/")[0])} · {E(metric)}</small><h3>{E(cover(x)[0])}</h3><p>{E(x["admission"]["scene"])}</p></a>'
@@ -510,7 +505,11 @@ for x in projects:
             ("资源类型", types[x["resource_type"]]),
             ("主分类", cats[x["primary_category"]]["label"]),
             ("清单版本", x.get("version")),
-            ("GitHub Stars", x.get("stars")),
+            (
+                "GitHub 星标",
+                f"{x['stars']:,}" if x.get("stars") is not None else "待核实",
+            ),
+            ("星标同步", (x.get("metadata_at") or "待同步")[:10]),
             ("许可证", x.get("license")),
             ("检查日期", (x.get("last_checked_at") or "")[:10]),
             ("审核状态", status(x)),
@@ -591,6 +590,40 @@ body += block(
     "延伸阅读",
     "<ul>" + "".join(f"<li>{source(url, name)}</li>" for name, url in refs) + "</ul>",
 )
+body += block(
+    "收录与更新方式",
+    "<p>每天北京时间 10:17，图鉴从 GitHub、社区插件目录、npm 和投稿中查找新项目，同步仓库简介和星标。每周补查历史仓库和项目引用，每月分批复核已收录项目。</p>"
+    "<p>DeepSeek Flash 先核实生态关联和具体养成场景，再分类并复核原文。详情页链接到对应版本的 README。审核依据为公开文档，每日最多检查 80 个仓库，其中最多 50 个进入模型审核。</p>"
+    + source(gh + "/blob/catalog-data/data/discovery.json", "检索明细")
+    + "　"
+    + source(gh + "/blob/catalog-data/data/backfill.json", "历史审核")
+    + "　"
+    + source(gh + "/blob/catalog-data/data/coverage.json", "补查与投稿统计"),
+)
+body += '<section class="panel" id="art"><h2>插画与角色设定</h2>' + (
+    "<p>《大肥鱼交朋友》画的是一只小鲸鱼从初识世界、记下日常到结交朋友的过程。本站使用 AI 辅助改编，新增成长阶段、水手服造型、动作与场景。</p><p>"
+    + source("https://space.bilibili.com/4456176", "上善无形")
+    + " 创作了鲸鱼娘原始形象，"
+    + source("https://www.pixiv.net/artworks/148186519", "ZipZipPipe")
+    + " 加入 DeepSeek 元素，"
+    + source("https://github.com/YunYueSama/codex-deepseek-pet", "YunYueSama")
+    + " 提供 Q 版设定参考。封面参考了 "
+    + source(
+        "https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/7e7a888845877b30314d36a7f274dc3bd6f330b1/images/base-six-views.png",
+        "xiaoweigen 的基础六视图",
+    )
+    + "。</p><p>封面、分享图和项目介绍头图按 "
+    + source(
+        "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans",
+        "CC BY-NC-SA 4.0",
+    )
+    + " 共享，使用时请署名，仅限非商业用途，改编作品以相同方式共享。</p>"
+    + source(
+        "https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/7e7a888845877b30314d36a7f274dc3bd6f330b1/NOTICE.md",
+        "完整署名与来源",
+    )
+    + "</section>"
+)
 write("taxonomy/index.html", "分类方法", body, 1)
 guides = [
     (
@@ -635,136 +668,18 @@ for title, desc, choices in guides:
         ),
     )
 write("guides/index.html", "养成指南", body, 1)
-run = read("last-run.json") if (DATA / "last-run.json").exists() else None
-approved = sum(x["status"] == "approved" for x in projects)
-body = head("memory", "更新日志") + block(
-    "目录快照 · " + catalog["updated_at"],
-    f'<p>当前公开 {len(projects):,} 个资源。各项目详情页附有文档原文和版本链接。</p><a href="../catalog.json">下载公开数据 →</a>',
-)
-if (DATA / "coverage.json").exists():
-    snapshot = read("coverage.json")
-    cohorts = snapshot["groups"]
-    prior = cohorts["existing"]
-    fresh = [cohorts[k] for k in ("queue", "submissions", "expanded")]
-
-    def outcome(k):
-        return sum(x.get(k, 0) for x in fresh)
-
-    submitted = cohorts["submissions"]
-    held = "、".join(
-        source(gh + "/issues/" + num, "#" + num)
-        for num, entry in snapshot["issues"].items()
-        if entry["decision"] == "hold"
-    )
-    counts = snapshot["sources"]
-    body += block(
-        "历史补查 · " + snapshot["at"][:10],
-        f"""<p>本轮新增 {outcome("accept"):,} 个项目。原有 {snapshot["before"]} 个项目保留 {prior["accept"]} 个，另有 {prior["hold"]} 个因与大肥鱼或 DSH 的直接关联证据不足而暂缓展示。补查结束时共收录 {snapshot["after"]:,} 个。</p>
-        <div class="row"><span>原有候选 · 收录 / 详审</span>{fresh[0]["accept"]} / {sum(fresh[0].values())}</div>
-        <div class="row"><span>社区投稿 · 收录 / 详审</span>{submitted["accept"]} / {sum(submitted.values())}</div>
-        <div class="row"><span>扩大检索 · 收录 / 详审</span>{fresh[2]["accept"]} / {sum(fresh[2].values()):,}</div>
-        <p>按建仓日期分段搜索，{counts["history_queries"]} 组检索词找到 {counts["history_unique"]:,} 个不同的 GitHub 仓库。另查阅社区目录的 {counts["directory_categories"]} 个分类、npm 和项目引用。合并去重后，另有 {counts["with_readme"]:,} 个符合初筛范围且可读取 README 的仓库，其中 {sum(fresh[2].values()):,} 个进入详审。</p>
-        <p>三组合计详审 {sum(sum(x.values()) for x in fresh):,} 个新项目，其中 {outcome("hold"):,} 个暂缓，{outcome("reject"):,} 个未通过，{outcome("exclude")} 个因 README 完全相同而合并。暂缓的投稿为 {held}。</p>"""
-        + source(
-            gh + "/blob/catalog-data/data/coverage.json", "查看补查统计和投稿结果"
-        ),
-    )
-batch = read("backfill.json") if (DATA / "backfill.json").exists() else None
-if batch and batch.get("admission_review"):
-    review = batch["admission_review"]
-    retained = review["cohorts"]["existing"]
-    new = review["cohorts"]["incoming"]
-    body += block(
-        "前次养成相关性复核 · " + batch["as_of"][:10],
-        f"""<p>复核 {review["total"]} 个项目，每个项目先核实与大肥鱼养成的直接关系。原有 {sum(retained.values())} 个项目保留 {retained["accept"]} 个，待审的 {sum(new.values())} 个项目新增 {new["accept"]} 个。本轮结束时共收录 {batch["after"]} 个。</p>
-    <div class="row"><span>与养成无直接关系</span>{retained["reject"] + new["reject"]}</div>
-    <div class="row"><span>证据不足，暂缓收录</span>{retained["hold"] + new["hold"]}</div>
-    <div class="row"><span>改名后重复</span>{new["exclude"]}</div>
-    <p>此前积压的 {batch["total"]:,} 个候选已完成初筛，其中 {batch["detailed"]} 个完成逐项审核。</p>"""
-        + source(gh + "/blob/catalog-data/data/backfill.json", "查看审核统计"),
-    )
-elif batch:
-    counts = batch["outcomes"]
-    progress = (
-        f"还剩 {batch['pending']:,} 项等待详细审核，下轮接着处理。"
-        if batch["pending"]
-        else "历史队列已处理完成，现按日检查新增和变更。"
-    )
-    body += block(
-        "历史项目集中审核",
-        f"""<p>从 {batch["before"]} 个已收录项目出发，初筛 {batch["screened"]:,} 个历史候选，其中 {batch["detailed"]:,} 个进入了逐项审核并得到结论。{progress}</p>
-    <div class="row"><span>双审通过并新增收录</span><b>{counts.get("accept", 0):,}</b></div>
-    <div class="row"><span>与收录范围不符</span>{counts.get("reject", 0):,}</div>
-    <div class="row"><span>资料或证据不足，暂缓收录</span>{counts.get("hold", 0):,}</div>
-    <div class="row"><span>重复、分叉或已归档</span>{counts.get("exclude", 0):,}</div>
-    <div class="row"><span>等待详细审核</span>{batch["pending"]:,}</div>
-    <p>初筛参考仓库简介和 README 摘录。逐项审核按七个维度核对原文，通过复核的项目才会公开。</p>"""
-        + source(gh + "/blob/catalog-data/data/backfill.json", "查看本轮统计"),
-    )
-if run:
-    body += block(
-        "最近一次维护",
-        f"<p>{E(run['completed_at'].replace('T', ' ').split('+')[0])} UTC</p><p>检查 {run['inspected']} 项，尝试审核 {run['reviewed']} 项，更新记录 {run['changed']} 项，遇错暂缓 {run['deferred_errors']} 项。更新包括星标和检查时间等元数据变更。</p>"
-        + source(gh + "/actions/workflows/catalog.yml", "运行记录")
-        + "　"
-        + source(gh + "/commits/catalog-data/", "历次数据变更"),
-    )
-if (DATA / "discovery.json").exists():
-    report = read("discovery.json")
-    monthly = report.get("monthly")
-    weekly = report.get("sources", {}).get("weekly")
-    if monthly and weekly:
-        body += block(
-            "自动补查进度",
-            f"""<p>{E(weekly["at"])} 回查 {weekly["pages"]} 次，剩余 {weekly["remaining"]} 个检索任务。读取 {weekly.get("documents", 0):,} 份 README，发现 {weekly.get("references", 0):,} 个相关仓库引用。</p>
-            <p>{E(monthly["month"])} 已复核 {monthly["reviewed"]:,} / {monthly["total"]:,} 个项目，其中暂缓展示 {monthly["held"]} 个。</p>""",
-        )
-    rows = ""
-    for line in report["queries"]:
-        result = (
-            "请求失败"
-            if line.get("error")
-            else str(line["returned"])
-            + ("（结果不完整）" if line.get("incomplete") else "")
-        )
-        rows += f"<tr><th>{E(line['group'])}</th><td>{E(line['q'])}</td><td>{line['page']}</td><td>{result}</td></tr>"
-    body += block(
-        "日常增量检索",
-        f"""<p>{E(report["at"][:16].replace("T", " "))} UTC · 去重后发现 {report["unique"]:,} 个仓库，新增候选 {report["new_candidates"]:,} 个。队列里还有 {report["pending"]:,} 个项目待审核。检索请求失败 {report["errors"]} 次。</p>
-    <details><summary>展开检索词和本轮返回数</summary><p>GitHub 返回仓库，npm 返回包。同一仓库可能命中多次，表内数字不能直接相加。</p><div class="scroll"><table class="audit"><thead><tr><th>来源或方向</th><th>检索词</th><th>页码</th><th>返回数</th></tr></thead><tbody>{rows}</tbody></table></div></details>""",
-    )
-body += block(
-    "项目从哪里来",
-    "<p>每天检索 GitHub 的仓库名称、描述、主题和 README，同步社区插件目录，补充 npm 包标明的 GitHub 仓库和社区投稿。每周从上次进度继续分段回查历史仓库，追踪已收录项目在 README 引用的相关仓库。按仓库地址去重，检查时再用 GitHub 仓库编号识别改名项目。</p><p>日常模式按上次检索时间查找新推送。每条 GitHub 检索每页取 100 项，最多 10 页，npm 每条查前 100 个包。已处理的项目有新提交时才重新进入候选范围。站外教程、私有仓库和缺少关键词的项目可能遗漏。候选项目需要审核后才会出现在图鉴里。</p>",
-)
-body += block(
-    "审核如何进行",
-    "<p>GitHub Actions 每天北京时间 10:17 计划运行，实际启动可能延迟。每天同步已收录项目的原始简介和星标。日常每轮最多检查 80 个仓库，最多审核 50 个项目。每月将已有项目分摊到每日额度内复核。DeepSeek Flash 分别核实项目是否实现了大肥鱼等社区角色或支持 DSH，以及能否提供具体的角色养成体验。只在致谢里出现相关名称的项目不收录。通过后，再按七维框架分类，最后通过独立请求复核准入和分类证据。程序检查引用是否来自指定提交的 README。文档证据不足的项目暂缓收录，网络或模型异常时保留已有快照。</p><p>审核依据为项目文档，未做安装测试。</p>",
-)
-body += '<section class="panel" id="art"><h2>插画与角色设定</h2>' + (
-    "<p>《大肥鱼交朋友》画的是一只小鲸鱼从初识世界、记下日常到结交朋友的过程。本站使用 AI 辅助改编，新增成长阶段、水手服造型、动作与场景。</p><p>"
-    + source("https://space.bilibili.com/4456176", "上善无形")
-    + " 创作了鲸鱼娘原始形象，"
-    + source("https://www.pixiv.net/artworks/148186519", "ZipZipPipe")
-    + " 加入 DeepSeek 元素，"
-    + source("https://github.com/YunYueSama/codex-deepseek-pet", "YunYueSama")
-    + " 提供 Q 版设定参考。封面参考了 "
-    + source(
-        "https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/7e7a888845877b30314d36a7f274dc3bd6f330b1/images/base-six-views.png",
-        "xiaoweigen 的基础六视图",
-    )
-    + "。</p><p>封面、分享图和项目介绍头图按 "
-    + source(
-        "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans",
-        "CC BY-NC-SA 4.0",
-    )
-    + " 共享，使用时请署名，仅限非商业用途，改编作品以相同方式共享。</p>"
-    + source(
-        "https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/7e7a888845877b30314d36a7f274dc3bd6f330b1/NOTICE.md",
-        "完整署名与来源",
-    )
-    + "</section>"
-)
+body = head("memory", "更新日志")
+body += '<ol class="releases">'
+for entry in history(DATA):
+    when = local_time(entry)
+    url = gh + "/actions/runs/" + str(int(entry["id"]))
+    body += f"""<li id="update-{int(entry["id"])}">
+    <article><div class="release-byline">
+    <time datetime="{when.isoformat()}" title="北京时间">{when:%Y 年 %m 月 %d 日　%H:%M}</time>
+    <a href="{E(url)}" aria-label="查看{when:%m月%d日 %H:%M}发布记录">发布记录 {ic("external")}</a>
+    </div><h2>{E(entry["title"])}</h2>
+    <p>{E(entry["text"])}</p></article></li>"""
+body += "</ol>"
 write("updates/index.html", "更新日志", body, 1)
 body = (
     head("social", "提交资源")

@@ -44,6 +44,12 @@ jobs:
             mkdir -p /tmp/catalog-store/data
             cp data/*.json /tmp/catalog-store/data/
           fi
+          mkdir -p /tmp/catalog-before
+          for name in catalog last-run; do
+            if [[ -f /tmp/catalog-store/data/$name.json ]]; then
+              cp /tmp/catalog-store/data/$name.json /tmp/catalog-before/
+            fi
+          done
           cp -f data/taxonomy.json /tmp/catalog-store/data/taxonomy.json
       - name: Refresh discovery without model requests
         if: github.event_name == 'workflow_dispatch' && inputs.discovery_only
@@ -67,9 +73,11 @@ jobs:
           GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
           BING_SITE_VERIFICATION: ${{ vars.BING_SITE_VERIFICATION }}
           BAIDU_SITE_VERIFICATION: ${{ vars.BAIDU_SITE_VERIFICATION }}
-          SITE_URL: ${{ vars.SITE_URL }}
+          DISCOVERY_ONLY: ${{ inputs.discovery_only }}
         run: |
+          export SITE_URL="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
           python scripts/sync_catalog.py /tmp/catalog-store/data
+          python scripts/releases.py /tmp/catalog-store/data /tmp/catalog-before
           python -m unittest discover -s tests
           python scripts/build.py --data /tmp/catalog-store/data
       - name: Save validated catalog

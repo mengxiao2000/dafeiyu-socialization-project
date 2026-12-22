@@ -166,10 +166,10 @@
       more.textContent='+'+(keys.length-3);tags.append(more);
     }
     tags.append(kind);
-    const metric=find('em'),star=find('.star');
+    const metric=find('.bottom em');
     metric.textContent=d.delta==null?'待采集':(d.delta>0?'+':'')+d.delta.toLocaleString('en-US');
     metric.title=d.since?'自 '+d.since.slice(0,10)+' 起的星标净变化':'等待下一次快照';
-    find('.bottom span').replaceChildren(star,d.stars?.toLocaleString('en-US')??'待核实',metric);
+    find('.bottom .star-count').textContent=d.stars?.toLocaleString('en-US')??'待核实';
     return el;
   }
   function parseSearch(value) {

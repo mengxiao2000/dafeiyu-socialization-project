@@ -8,11 +8,11 @@ import re
 
 BRAND = "大肥鱼社会化计划"
 SIZE = 36
-HOME = "大肥鱼插件大全与养成指南｜DeepSeek Harness"
+HOME = BRAND + " · Dafeiyu Socialization Project"
 SECTIONS = {
     "guides": "第一次养大肥鱼，从设定称呼、建立共同记忆到开启主动聊天，按步骤选择合适的插件。",
     "taxonomy": "从人格、记忆、情感、学习、自主、社会和表达七个维度，理解养成项目能给互动带来哪些变化。",
-    "updates": "查看图鉴最近的收录、历史检索与每月复核记录，了解仓库筛选标准和 README 引用方法。",
+    "updates": "按时间查看大肥鱼社会化计划的每次发布，回顾新收录的项目、功能改进和日常维护。",
     "submit": "推荐与大肥鱼、鲸鱼娘或 DeepSeek Harness 陪伴有关的开源项目，也可以提交纠错或移除申请。",
 }
 TOPICS = {
@@ -146,7 +146,7 @@ def feature(x, cats):
 def metadata(base, rel, title, desc, project=None, links=()):
     esc = lambda x: html.escape(x, quote=True)
     url = base + "/" + rel.removesuffix("index.html")
-    full = title + " · " + BRAND
+    full = title if rel == "index.html" else title + " · " + BRAND
     image = base + "/assets/share.jpg?v=friendship"
     tags = [
         f"<title>{esc(full)}</title>",

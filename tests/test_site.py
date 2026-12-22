@@ -133,10 +133,14 @@ class SiteTests(unittest.TestCase):
             self.assertLess(len(home.encode()), 160000)
             self.assertTrue((out / "assets/share.jpg").is_file())
             self.assertTrue((out / "assets/friendship.webp").is_file())
-            self.assertIn('class="journey"', home)
-            for topic in ("start", "life", "memory", "chat"):
-                self.assertIn(f'href="topics/{topic}/index.html"', home)
-            self.assertIn("CC BY-NC-SA 4.0", (out / "updates/index.html").read_text())
+            self.assertNotIn('class="journey"', home)
+            self.assertNotIn('href="topics/start/', home)
+            self.assertIn('class="star-count"', home)
+            self.assertIn("CC BY-NC-SA 4.0", (out / "taxonomy/index.html").read_text())
+            log = (out / "updates/index.html").read_text()
+            self.assertNotIn("插画与角色设定", log)
+            self.assertGreaterEqual(log.count("<article>"), 12)
+            self.assertEqual(log.count("<article>"), log.count("<time "))
             for page in pages:
                 doc = page.read_text()
                 self.assertNotIn("<script>alert(9)", doc)
