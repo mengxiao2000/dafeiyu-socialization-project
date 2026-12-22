@@ -1,0 +1,31 @@
+{
+  "started_at": "2026-12-22T04:41:48+00:00",
+  "as_of": "2026-12-22T04:48:36+00:00",
+  "total": 1477,
+  "screened": 1477,
+  "detailed": 500,
+  "outcomes": {
+    "hold": 85,
+    "accept": 356,
+    "reject": 791,
+    "exclude": 9
+  },
+  "reasons": {
+    "insufficient_evidence": 42,
+    "verified": 356,
+    "unrelated": 45,
+    "out_of_scope": 99,
+    "utility": 555,
+    "cosmetic": 92,
+    "unclear": 18,
+    "unavailable": 12,
+    "no_readme": 12,
+    "duplicate": 2,
+    "fork": 4,
+    "archived": 3,
+    "uncertain_ecosystem": 1
+  },
+  "pending": 236,
+  "before": 28,
+  "after": 384
+}
