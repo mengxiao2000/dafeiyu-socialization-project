@@ -21,6 +21,8 @@
 - **想知道她如何养成习惯？** 从[学习](https://mengxiao2000.github.io/dafeiyu-socialization-lab/?category=learning)里找能根据反馈改变选择的项目。
 - **想让她有自己的作息？** 逛逛[自主](https://mengxiao2000.github.io/dafeiyu-socialization-lab/?category=agency)，了解哪些项目能让她自行安排活动、写日记或主动联系你。
 
+可以直接搜[主动找我聊天](https://mengxiao2000.github.io/dafeiyu-socialization-lab/?q=主动找我聊天)或[记住我的喜好](https://mengxiao2000.github.io/dafeiyu-socialization-lab/?q=记住我的喜好)。想同时满足几个条件，可以用空格分开，例如“桌宠 语音”。粘贴 GitHub 仓库链接可以精确定位项目。
+
 ## 收录标准
 
 项目需要属于 DeepSeek Harness 或大肥鱼社区，文档也要能说明它怎样直接参与养成。比如，她会记住你们相处的经历、因为日记里的心情改变明天的计划，或在你摸头时做出回应。仅有 DSH 接口、通用日志检索或编程任务交接功能的工具不收录。

@@ -158,7 +158,7 @@ def write(
     doc = f'''<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(title)} · Dafeiyu Socialization Lab · 大肥鱼社会化实验室</title><meta name="description" content="{E(desc)}"><meta property="og:title" content="{E(title)} · Dafeiyu Socialization Lab · 大肥鱼社会化实验室"><meta property="og:description" content="{E(desc)}">
-{canonical}<link rel="icon" href="{root}assets/lab.svg"><link rel="stylesheet" href="{root}assets/style.css"><script src="{root}assets/app.js" defer></script></head>
+{canonical}<link rel="icon" href="{root}assets/lab.svg"><link rel="stylesheet" href="{root}assets/style.css?v=3"><script src="{root}assets/app.js?v=3" defer></script></head>
 <body><header><div class="wrap top"><a class="brand" href="{root}index.html">{sprite("lab", root)}<b>Dafeiyu <span>Socialization Lab</span></b></a>
 <nav>{nav}</nav><div class="actions"><a class="saved" href="{root}index.html?saved=1" aria-label="我的收藏">{ic("bookmark")}<span>我的收藏</span></a>
 <a class="cta" href="{root}submit/index.html">{ic("plus")}提交资源</a></div></div></header>
@@ -215,8 +215,18 @@ def card(x):
     since = x.get("star_window_start")
     metric = f"{delta:+,}" if delta else ("0" if delta == 0 else "待采集")
     period = f"自 {since[:10]} 起的星标净变化" if since else "等待下一次快照"
+    proof = list(
+        dict.fromkeys([x["admission"]["quote"]] + [e["quote"] for e in x["evidence"]])
+    )
     words = " ".join(
-        [name, original, x["repo"], x["description_zh"], x.get("focus", "")]
+        [
+            name,
+            original,
+            x["repo"],
+            x["description_zh"],
+            x.get("focus", ""),
+            types[x["resource_type"]],
+        ]
         + [cats[k]["label"] for k in labels]
         + [dims[k]["label"] for k in x["dimensions"]]
     )
@@ -224,9 +234,9 @@ def card(x):
     if len(labels) > 3:
         tags += f'<span class="more" title="{"、".join(cats[k]["label"] for k in labels[3:])}">+{len(labels) - 3}</span>'
     stars = f"{ic('star')}{x['stars']:,}" if x.get("stars") is not None else "待核实"
-    return f'''<article class="item" data-id="{x["id"]}" data-name="{E(name)}" data-search="{E(words)}" data-tags="{" ".join(labels)}" data-dims="{" ".join(x["dimensions"])}" data-type="{x["resource_type"]}" data-date="{E(x.get("last_checked_at") or "")}" data-stars="{x.get("stars") or 0}" data-delta="{delta if delta is not None else ""}">
+    return f'''<article class="item" data-id="{x["id"]}" data-name="{E(name)}" data-search="{E(words)}" data-scene="{E(x["admission"]["scene"])}" data-proof="{E(json.dumps(proof, ensure_ascii=False))}" data-tags="{" ".join(labels)}" data-dims="{" ".join(x["dimensions"])}" data-type="{x["resource_type"]}" data-date="{E(x.get("last_checked_at") or "")}" data-stars="{x.get("stars") or 0}" data-delta="{delta if delta is not None else ""}">
 <div class="itemhead"><div class="avatar {pic}">{sprite(pic)}</div><div class="identitytext"><h3><a href="{detail(x)}">{E(name)}</a></h3><small>{E(x["repo"].split("/")[0])}</small></div>{bookmark(x)}</div>
-<p class="original" dir="auto">{E(original)}</p><div class="tags">{tags}<span class="kind">{types[x["resource_type"]]}</span></div>
+<p class="original" dir="auto">{E(original)}<span class="match" hidden></span></p><div class="tags">{tags}<span class="kind">{types[x["resource_type"]]}</span></div>
 <div class="bottom"><span title="GitHub Stars">{stars}<em title="{E(period)}">{metric}</em></span><button class="compare" aria-pressed="false">{ic("plus")}对比</button></div></article>'''
 
 
@@ -282,14 +292,16 @@ body = f"""<main><section class="hero"><div class="sea"></div><div class="wrap s
 <div class="intro">
 <h1>大肥鱼<span>社会化实验室</span></h1>
 <p><span>从记住第一句话，到交上第一个朋友。</span><br>探索大肥鱼的养成插件与开源项目。</p>
-<label class="searchbox">{ic("search")}<input type="search" id="search" aria-label="搜索资源" placeholder="搜索仓库、功能或使用场景…"><kbd>/</kbd></label></div>
+<label class="searchbox">{ic("search")}<input type="search" id="search" aria-label="搜索资源" placeholder="想让她做什么？也可以搜仓库名" aria-describedby="search-help"><kbd>/</kbd></label>
+<div class="examples" aria-label="搜索示例"><span>试试</span><button>主动找我聊天</button><button>记住我的喜好</button><button>写日记</button></div>
+<span id="search-help" class="visually-hidden">可输入仓库名、GitHub 链接或常见养成场景。用空格组合多个条件。</span></div>
 <div class="pod"><img class="whale" src="assets/whale-researcher.webp" alt="鲸鱼娘用放大镜观察小鲸鱼，面前摊着一本观察笔记" width="1536" height="1024" fetchpriority="high"></div>
 </div></section>
 <div class="wrap catalog"><div class="tabs" aria-label="功能分类">{tabs}</div>
 <section id="resources"><div class="toolbar"><h2><span id="heading">全部资源</span><span id="count" aria-live="polite">{len(projects)}</span></h2>
 <button id="reset" hidden>重置筛选</button><div class="filters">{typebox}{sortbox}
 <div class="layout"><button aria-label="网格视图" data-view="grid" aria-pressed="true">{ic("grid")}</button><button aria-label="列表视图" data-view="list" aria-pressed="false">{ic("list")}</button></div></div></div>
-<p id="hot-note" hidden>{E(sort_note)}</p><div id="items">{"".join(map(card, ordered))}</div>
+<p id="hot-note" hidden>{E(sort_note)}</p><p id="match-note" hidden></p><div id="items">{"".join(map(card, ordered))}</div>
 <div id="empty" hidden>{sprite("lab")}<h3></h3><button class="cta" id="clear">查看全部资源</button></div></section>
 <div class="tray" hidden><span></span><button id="show" class="cta">七维对比</button><button id="cancel" aria-label="清空对比">{ic("close")}</button></div>
 <dialog><div class="dialoghead"><h2>七维功能对比</h2><button aria-label="关闭对比">{ic("close")}</button></div><div class="scroll"><table><thead></thead><tbody>{"".join(f'<tr data-dim="{k}"><th>{v["label"]}</th></tr>' for k, v in dims.items())}</tbody></table></div><p>✓ 有文档依据　— 尚未确认</p><a href="taxonomy/index.html">了解分类方法 {ic("right")}</a></dialog>

@@ -208,3 +208,13 @@ details summary{color:var(--blue);cursor:pointer}
 @media(max-width:370px){.tabs button{font-size:13px;gap:4px}.tabs .sprite{width:19px;height:19px}.layout button{width:28px}}
 
 @supports (content-visibility:auto){.item{content-visibility:auto;contain-intrinsic-block-size:auto 252px}.rows .item{contain-intrinsic-block-size:auto 106px}}
+.examples{display:flex;align-items:center;gap:13px;margin-top:12px;font-size:13px;color:#566e89}
+.examples button{color:#245da0;line-height:25px;border-bottom:1px solid transparent}
+.examples button:hover,.examples [aria-pressed=true]{color:#004ec4;border-color:currentColor}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#match-note{font-size:14px;margin:0 0 16px;color:#466789;overflow-wrap:anywhere}
+.match{display:block;background:#eef6ff;color:#24548e;border-radius:7px;padding:7px 10px;margin-top:10px;white-space:normal;font-size:13px;line-height:1.65}
+#resources{scroll-margin-top:14px}
+@media(max-width:790px){.examples{gap:10px;font-size:12px;margin-top:7px}}
+@media(max-width:650px){.scene{height:292px}.searchbox{bottom:60px}.examples{position:absolute;left:0;bottom:18px;gap:14px;font-size:13px}}
+@media(max-width:359px){.examples{gap:9px;font-size:12px}}
