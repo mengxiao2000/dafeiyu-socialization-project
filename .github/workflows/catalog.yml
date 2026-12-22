@@ -64,6 +64,9 @@ jobs:
         run: python scripts/metadata.py /tmp/catalog-store/data
       - name: Validate and build
         env:
+          GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
+          BING_SITE_VERIFICATION: ${{ vars.BING_SITE_VERIFICATION }}
+          BAIDU_SITE_VERIFICATION: ${{ vars.BAIDU_SITE_VERIFICATION }}
           SITE_URL: ${{ vars.SITE_URL }}
         run: |
           python scripts/sync_catalog.py /tmp/catalog-store/data

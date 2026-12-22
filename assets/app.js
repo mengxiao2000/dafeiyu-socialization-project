@@ -21,7 +21,9 @@
     b.title = saved ? '取消收藏' : '收藏资源';
   });
   paint();
-  $$('[data-save]').forEach(b => b.onclick = () => {
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('[data-save]');
+    if(!b)return;
     const id = b.dataset.save;
     const had = favorites.has(id);
     if (had) favorites.delete(id);
@@ -31,17 +33,17 @@
       toast(had ? '已取消收藏' : '已加入我的收藏');
     } catch { toast('浏览器未允许存储，本次收藏仅在当前页有效'); }
     paint();
-    if ($('#items')) update();
+    if ($('#items') && saved) update(true);
   });
   window.addEventListener('pageshow', e => {
     if (e.persisted) {
       favorites = read();
       paint();
-      if ($('#items')) update();
+      if ($('#items') && saved) update(true);
     }
   });
   if (!$('#items')) return;
-  const items = $('#items'), cards = [...items.children], tabs = $$('[data-cat]');
+  const items = $('#items'), tabs = $$('[data-cat]');
   const search = $('#search'), type = $('#type'), sort = $('#sort');
   const params = new URLSearchParams(location.search);
   let cat = tabs.find(t => t.dataset.cat === params.get('category'))?.dataset.cat || 'all';
@@ -78,16 +80,86 @@
     ['自主', /自主(?:行动|生活)?|自己安排(?:生活|活动|作息)?/, /自主|自己安排|独立生活|作息/],
     ['学习', /学习(?:成长)?|越聊越懂我|从反馈中学习/, /学习|反思|调整偏好|吸取经验|反馈.{0,6}调整/],
   ];
-  let order = cards;
-  const index = cards.map(el => {
-    const d = el.dataset;
-    const snippets = [d.scene, el.querySelector('.original').textContent, ...JSON.parse(d.proof), d.search];
-    return {el, snippets, text: snippets.map(normalize)};
-  });
+  const {root,files} = items.dataset, size=Number(items.dataset.size);
+  const home=new URL(root || './',location.href);
+  const route=n=>new URL(n===1?'index.html':'page/'+n+'/index.html',home);
+  // Filtering can move between /page/n/ and the project root without a reload.
+  // Keep navigation, icons and stylesheet references anchored to the initial document.
+  const base=document.createElement('base');
+  base.href=new URL('./',location.href).href;
+  document.head.prepend(base);
+  const originPage=Number(items.dataset.page);
+  const master=items.firstElementChild.cloneNode(true);
+  const catalog=new Map(), chosen=new Map(), dialog=$('dialog');
+  const messages=$('#load-state'), pager=$('#pager');
+  messages.parentNode.insertBefore(messages,items);
+  let page=Number(params.get('page'))||originPage, meta, index, generation=0;
+  const pending=new Map();
+  function load(n) {
+    if (!pending.has(n)) {
+      const req=fetch(new URL(files.split(' ')[n], home))
+        .then(r=>{if (!r.ok) throw Error(r.status);return r.json()})
+        .catch(e=>{pending.delete(n);throw e});
+      pending.set(n,req);
+    }
+    return pending.get(n);
+  }
+  async function prepare(withProofs) {
+    const [data,proofs]=await Promise.all([load(0),withProofs?load(1):null]);
+    if (!meta) {
+      meta=data;
+      for (const [repo,original,pic,tags,dims,type,stars,delta,since,date,added] of data.rows) {
+        const [owner,name]=repo.split('/'),id=repo.toLowerCase();
+        catalog.set(id,{id,name,repo,owner,original:original||'作者尚未填写仓库简介',pic,tags,dims,type,stars,delta,since,date,added});
+      }
+    }
+    if (withProofs && !index) {
+      index=[...catalog.values()].map(el=>{
+        const [scene,quotes,desc]=proofs[el.id];
+        const words=[el.repo,desc,meta.types[el.type],...el.tags.map(k=>meta.labels[k]),...el.dims.map(k=>meta.dims[k])].join(' ');
+        const snippets=[scene,el.original,...quotes,words];
+        return {el,snippets,text:snippets.map(normalize)};
+      });
+    }
+  }
+  function render(d, sample) {
+    const el=master.cloneNode(true), find=s=>el.querySelector(s);
+    Object.assign(el.dataset,{id:d.id,name:d.name,tags:d.tags.join(' '),dims:d.dims.join(' '),type:d.type,date:d.date,stars:d.stars||0,delta:d.delta??''});
+    find('.avatar').className='avatar '+d.pic;
+    find('.avatar img').src=new URL('assets/'+d.pic+'.svg',home);
+    find('h3 a').textContent=d.name;
+    find('h3 a').href=new URL('p/'+d.id.replace('/','--')+'/index.html',home);
+    find('small').textContent=d.owner;
+    find('.save').dataset.save=d.id;
+    find('.save').setAttribute('aria-label','收藏 '+d.name);
+    const hint=find('.match');
+    hint.textContent=sample||'';
+    hint.hidden=!sample;
+    find('.original').replaceChildren(d.original,hint);
+    const tags=find('.tags'),kind=find('.kind');
+    kind.textContent=meta.types[d.type];
+    tags.replaceChildren();
+    const keys=cat==='all'?d.tags:[cat,...d.tags.filter(k=>k!==cat)];
+    for (const k of keys) {
+      const tag=document.createElement('span');
+      tag.className='tag '+k;tag.textContent=meta.labels[k];tags.append(tag);
+    }
+    if (keys.length>3) {
+      const more=document.createElement('span');more.className='more';
+      more.title=keys.slice(3).map(k=>meta.labels[k]).join('、');
+      more.textContent='+'+(keys.length-3);tags.append(more);
+    }
+    tags.append(kind);
+    const metric=find('em'),star=find('.star');
+    metric.textContent=d.delta==null?'待采集':(d.delta>0?'+':'')+d.delta.toLocaleString('en-US');
+    metric.title=d.since?'自 '+d.since.slice(0,10)+' 起的星标净变化':'等待下一次快照';
+    find('.bottom span').replaceChildren(star,d.stars?.toLocaleString('en-US')??'待核实',metric);
+    return el;
+  }
   function parseSearch(value) {
     const q = normalize(value).replace(/^https?:\/\/github\.com\//,'').replace(/(?:\.git)?\/$|\.git$/,'');
     if (!q) return {q, terms:[]};
-    if (cards.some(el => el.dataset.id === q)) return {q, exact:true, terms:[]};
+    if (catalog.has(q)) return {q, exact:true, terms:[]};
     let remaining = q;
     const terms = [];
     if (!/^[a-z0-9_.-]+(?:\/[a-z0-9_.-]+)?$/.test(q) || /^(?:qq|memory|persona|wechat|emotion|bilibili|diary|voice|tts)$/.test(q)) {
@@ -105,7 +177,7 @@
     const results = new Map();
     if (!q) return results;
     for (const {el,text,snippets} of index) {
-      const {id,name} = el.dataset;
+      const {id,name} = el;
       if (exact && id !== q) continue;
       const direct = text.some(s => s.includes(q));
       let score = id === q || normalize(name) === q ? 1000 : id.includes(q) ? 200 : direct ? 100 : 0;
@@ -125,51 +197,63 @@
     }
     return results;
   }
-  function update() {
-    const parsed = parseSearch(search.value);
-    const query = parsed.q;
-    const results = searchResults(parsed);
-    const sorted = [...cards];
-    if (query && sort.value === 'default') sorted.sort((a,b) => (results.get(b)?.score || 0) - (results.get(a)?.score || 0));
-    if (sort.value === 'name') sorted.sort((a,b) => a.dataset.name.localeCompare(b.dataset.name,'zh-CN'));
-    if (sort.value === 'recent') sorted.sort((a,b) => b.dataset.date.localeCompare(a.dataset.date));
-    if (sort.value === 'stars') sorted.sort((a,b) => b.dataset.stars - a.dataset.stars);
-    const hot = sort.value === 'hot';
-    $('#hot-note').hidden = !hot;
-    items.classList.toggle('hot', hot);
-    if (hot) sorted.sort((a,b) => {
-      const delta = el => el.dataset.delta === '' ? -Infinity : Number(el.dataset.delta);
-      return delta(b) - delta(a) || b.dataset.stars - a.dataset.stars;
-    });
-    let count = 0;
-    if (sorted.some((el,i) => el !== order[i])) {
-      items.replaceChildren(...sorted);
-      order = sorted;
+  function pagination(total,options) {
+    pager.replaceChildren();
+    if (total<=1) return;
+    function link(n,label,rel) {
+      const a=document.createElement('a');
+      const url=route(options.size?1:n);
+      url.search=options;
+      if (options.size && n!==1) url.searchParams.set('page',n);
+      url.hash='resources';
+      a.href=url;a.dataset.page=n;a.textContent=label;
+      if (rel) a.rel=rel;
+      if (n===page) a.setAttribute('aria-current','page');
+      pager.append(a);
     }
-    sorted.forEach(el => {
-      const d = el.dataset;
-      const hide = (saved && !favorites.has(d.id)) ||
-        (cat !== 'all' && !d.tags.split(' ').includes(cat)) ||
-        (type.value !== 'all' && d.type !== type.value) ||
-        (!!query && !results.has(el));
-      if (hide !== el.hidden) el.hidden = hide;
-      if (!hide) {
-        count++;
-        const hint = el.querySelector('.match');
-        const sample = results.get(el)?.sample || '';
-        if (hint.textContent !== sample) hint.textContent = sample;
-        hint.hidden = !sample;
-      }
-      if (!el.hidden && (d.highlight || 'all') !== cat) {
-        el.dataset.highlight = cat;
-        const group = el.querySelector('.tags');
-        const tags = [...group.querySelectorAll('.tag')];
-        const ordered = d.tags.split(' ').map(k => tags.find(t => t.classList.contains(k)));
-        if (cat !== 'all') ordered.unshift(ordered.splice(d.tags.split(' ').indexOf(cat), 1)[0]);
-        group.prepend(...ordered);
-        if (ordered.length > 3) group.querySelector('.more').title = ordered.slice(3).map(t => t.textContent).join('、');
-      }
-    });
+    if (page>1) link(page-1,'上一页','prev');
+    let prev=0;
+    for(let n=1;n<=total;n++) {
+      if(n!==1 && n!==total && Math.abs(n-page)>2) continue;
+      if(n>prev+1) pager.append('…');
+      link(n,n);prev=n;
+    }
+    if (page<total) link(page+1,'下一页','next');
+  }
+  async function update(keep=false,scroll=false) {
+    const run=++generation;
+    if (keep!==true) page=1;
+    const useSearch=!!search.value.trim();
+    messages.hidden=false;
+    messages.textContent=useSearch?'正在检索全部项目和 README 引文…':'正在读取图鉴…';
+    try {
+      await prepare(useSearch);
+    } catch {
+      if(run!==generation) return;
+      messages.textContent='图鉴加载失败，仍可浏览当前页面。';
+      const retry=document.createElement('button');
+      retry.textContent='重新加载';retry.onclick=()=>update(true,scroll===true);
+      messages.append(retry);return;
+    }
+    if (run!==generation) return;
+    messages.hidden=true;
+    const parsed=parseSearch(search.value), query=parsed.q,results=searchResults(parsed);
+    const sorted=[...catalog.values()].filter(d=>
+      (!saved || favorites.has(d.id)) && (cat==='all'||d.tags.includes(cat)) &&
+      (type.value==='all'||type.value===d.type) && (!query||results.has(d)));
+    if (query && sort.value==='default') sorted.sort((a,b)=>results.get(b).score-results.get(a).score);
+    if (sort.value==='name') sorted.sort((a,b)=>a.name.localeCompare(b.name,'zh-CN'));
+    if (sort.value==='recent') sorted.sort((a,b)=>b.date.localeCompare(a.date));
+    if (sort.value==='added') sorted.sort((a,b)=>b.added.localeCompare(a.added));
+    if (sort.value==='stars') sorted.sort((a,b)=>b.stars-a.stars);
+    const hot=sort.value==='hot';
+    $('#hot-note').hidden=!hot;
+    items.classList.toggle('hot',hot);
+    if(hot) sorted.sort((a,b)=>((b.delta??-Infinity)-(a.delta??-Infinity))||b.stars-a.stars);
+    const count=sorted.length,total=Math.ceil(count/size);
+    page=Number.isInteger(page)?Math.max(1,Math.min(page,total)):1;
+    items.replaceChildren(...sorted.slice((page-1)*size,page*size).map(d=>render(d,results.get(d)?.sample)));
+    paint();tray();
     tabs.forEach(t => t.setAttribute('aria-pressed',t.dataset.cat === cat));
     $('.saved').classList.toggle('selected',saved);
     $('#heading').textContent = saved ? '我的收藏' : query && cat === 'all' ? '搜索结果' : tabs.find(t => t.dataset.cat === cat).textContent + '资源';
@@ -191,7 +275,24 @@
     if (saved) p.set('saved','1');
     $('#reset').hidden = !p.size;
     if (view !== 'grid') p.set('view',view);
-    try { history.replaceState(null,'',location.pathname + (p.size ? '?' + p : '')); } catch {}
+    pagination(total,p);
+    const url=route(p.size?1:page);
+    if (p.size && page>1) p.set('page',page);
+    url.search=p;
+    if(scroll===true || (run===1 && location.hash==='#resources'))url.hash='resources';
+    const current=p.size?1:page;
+    document.title=(current===1?'大肥鱼插件大全与养成指南｜DeepSeek Harness':'大肥鱼开源项目图鉴 · 第 '+current+' 页')+' · 大肥鱼社会化实验室';
+    const canonical=$('link[rel=canonical]');
+    if (canonical) canonical.href=new URL('./',route(current)).href;
+    try {history.replaceState(null,'',url);}catch{}
+    if(scroll===true || (run===1 && location.hash==='#resources')) $('#resources').scrollIntoView();
+  }
+  pager.onclick=e=>{
+    const a=e.target.closest('a');
+    if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+    if(!chosen.size && !meta) return;
+    e.preventDefault();page=Number(a.dataset.page||1);update(true,true);
+
   }
   function reset() {
     saved = false; cat = 'all'; sort.value = 'default'; type.value = 'all'; search.value = '';
@@ -201,7 +302,7 @@
     if (e.metaKey || e.ctrlKey) return;
     e.preventDefault();
     const next = !saved;
-    reset(); saved = next; update();
+    cat='all';sort.value='default';type.value='all';search.value='';saved=next;update();
   };
   $('#clear').onclick = $('#reset').onclick = reset;
   search.oninput = sort.onchange = type.onchange = update;
@@ -223,39 +324,39 @@
       e.preventDefault(); search.focus();
     }
   });
-  update();
-
-  const chosen = new Set(), dialog = $('dialog');
+  if (saved || search.value || cat!=='all' || type.value!=='all' || sort.value!=='default' || view!=='grid' || page!==originPage) update(true);
+  search.addEventListener('focus',()=>prepare(true).catch(()=>{}),{once:true});
   function tray() {
     $('.tray').hidden = !chosen.size;
     $('.tray span').textContent = '已选 ' + chosen.size + ' / 4';
     $('#show').disabled = chosen.size < 2;
     $('#show').textContent = chosen.size < 2 ? '再选一项对比' : '七维对比';
-    cards.forEach(el => {
+    [...items.children].forEach(el => {
       const btn = el.querySelector('.compare');
-      btn.setAttribute('aria-pressed',chosen.has(el));
-      btn.lastChild.nodeValue = chosen.has(el) ? '已选择' : '对比';
+      btn.setAttribute('aria-pressed',chosen.has(el.dataset.id));
+      btn.lastChild.nodeValue = chosen.has(el.dataset.id) ? '已选择' : '对比';
     });
   }
-  cards.forEach(el => el.querySelector('.compare').onclick = () => {
-    if (chosen.has(el)) chosen.delete(el);
+  items.onclick=e=>{
+    const el=e.target.closest('.compare')?.closest('.item');if(!el)return;
+    if (chosen.has(el.dataset.id)) chosen.delete(el.dataset.id);
     else if (chosen.size === 4) return toast('最多同时对比 4 个资源');
-    else chosen.add(el);
+    else chosen.set(el.dataset.id,el);
     tray();
-  });
+  };
   $('#cancel').onclick = () => { chosen.clear(); tray(); };
   $('#show').onclick = () => {
     const row = document.createElement('tr');
     row.innerHTML = '<th>养成维度</th>';
     $('thead').replaceChildren(row);
-    for (const el of chosen) {
+    for (const el of chosen.values()) {
       const head = document.createElement('th');
       head.append(el.querySelector('h3 a').cloneNode(true));
       row.append(head);
     }
     $$('tbody tr').forEach(tr => {
       tr.replaceChildren(tr.firstElementChild);
-      for (const el of chosen) {
+      for (const el of chosen.values()) {
         const has = el.dataset.dims.split(' ').includes(tr.dataset.dim);
         const cell = tr.insertCell();
         cell.textContent = has ? '✓' : '—';

@@ -6,6 +6,17 @@ from xml.sax.saxutils import escape as xml_escape
 from urllib.parse import urlsplit
 from sync_catalog import sync
 import admission
+import hashlib
+from visibility import (
+    HOME,
+    SIZE,
+    TOPICS,
+    SECTIONS,
+    metadata,
+    feature,
+    collections_for,
+    first_seen,
+)
 
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser()
@@ -96,6 +107,8 @@ if len(set(map(slug, projects))) != len(projects):
 if OUT.resolve() == (ROOT / "dist").resolve() and (OUT / "index.html").is_file():
     for page in (OUT / "p").glob("*--*/index.html"):
         page.unlink()
+    for page in (OUT / "page").glob("*/index.html"):
+        page.unlink()
     for filename in ("sitemap.xml", "robots.txt"):
         (OUT / filename).unlink(missing_ok=True)
 paths = {
@@ -129,6 +142,7 @@ def sprite(name, root=""):
 
 navs = [
     ("index.html", "资源图鉴"),
+    ("topics/index.html", "专题"),
     ("guides/index.html", "养成指南"),
     ("taxonomy/index.html", "分类方法"),
     ("updates/index.html", "更新日志"),
@@ -141,29 +155,30 @@ def write(
     title,
     body,
     depth=0,
-    desc="大肥鱼智能体养成资源图鉴，探索人格、记忆、情感、学习、自主、社会与表达。",
+    desc=None,
+    project=None,
+    links=(),
+    directory=False,
 ):
     root = "../" * depth
     nav = "".join(
-        f'<a {"aria-current=page" if rel == url or (depth == 2 and i == 0) else ""} href="{root + url}">{text}</a>'
+        f'<a {"aria-current=page" if rel == url or ((directory or project) and i == 0) or (rel.startswith("topics/") and i == 1) else ""} href="{root + url}">{text}</a>'
         for i, (url, text) in enumerate(navs)
     )
-    canonical = (
-        f'<link rel="canonical" href="{E(base + "/" + rel.removesuffix("index.html"))}">'
-        if base
-        else ""
+    head_tags = metadata(
+        base, rel, title, desc or SECTIONS[rel.split("/")[0]], project, links
     )
-    if depth:
+    if depth and not directory:
         body = f'<main class="wrap page"><a class="back" href="{root}index.html">{ic("back")} 返回图鉴</a>{body}</main>'
     doc = f'''<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{E(title)} · Dafeiyu Socialization Lab · 大肥鱼社会化实验室</title><meta name="description" content="{E(desc)}"><meta property="og:title" content="{E(title)} · Dafeiyu Socialization Lab · 大肥鱼社会化实验室"><meta property="og:description" content="{E(desc)}">
-{canonical}<link rel="icon" href="{root}assets/lab.svg"><link rel="stylesheet" href="{root}assets/style.css?v=3"><script src="{root}assets/app.js?v=3" defer></script></head>
+{head_tags}
+<link rel="icon" href="{root}assets/lab.svg"><link rel="stylesheet" href="{root}assets/style.css?v=4"><script src="{root}assets/app.js?v=4" defer></script></head>
 <body><header><div class="wrap top"><a class="brand" href="{root}index.html">{sprite("lab", root)}<b>Dafeiyu <span>Socialization Lab</span></b></a>
 <nav>{nav}</nav><div class="actions"><a class="saved" href="{root}index.html?saved=1" aria-label="我的收藏">{ic("bookmark")}<span>我的收藏</span></a>
 <a class="cta" href="{root}submit/index.html">{ic("plus")}提交资源</a></div></div></header>
 {body}
-<footer><div class="wrap"><div>大肥鱼社会化实验室 · Dafeiyu Socialization Lab<small>每天更新 · 开源项目图鉴</small></div><div><a href="{root}updates/index.html">审核记录</a><a href="{root}catalog.json">公开数据</a><a href="{E(gh)}">GitHub {ic("external")}</a></div></div></footer>
+<footer><div class="wrap"><div>大肥鱼社会化实验室 · Dafeiyu Socialization Lab<small>每天更新 · 开源项目图鉴</small></div><div><a href="{root}updates/index.html">审核记录</a><a href="{root}topics/index.html">养成专题</a><a href="{root}catalog.json">公开数据</a><a href="{E(gh)}">GitHub {ic("external")}</a></div></div></footer>
 <div id="toast" role="status" hidden></div></body></html>'''
     target = OUT / rel
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -215,26 +230,11 @@ def card(x):
     since = x.get("star_window_start")
     metric = f"{delta:+,}" if delta else ("0" if delta == 0 else "待采集")
     period = f"自 {since[:10]} 起的星标净变化" if since else "等待下一次快照"
-    proof = list(
-        dict.fromkeys([x["admission"]["quote"]] + [e["quote"] for e in x["evidence"]])
-    )
-    words = " ".join(
-        [
-            name,
-            original,
-            x["repo"],
-            x["description_zh"],
-            x.get("focus", ""),
-            types[x["resource_type"]],
-        ]
-        + [cats[k]["label"] for k in labels]
-        + [dims[k]["label"] for k in x["dimensions"]]
-    )
     tags = "".join(f'<span class="tag {k}">{cats[k]["label"]}</span>' for k in labels)
     if len(labels) > 3:
         tags += f'<span class="more" title="{"、".join(cats[k]["label"] for k in labels[3:])}">+{len(labels) - 3}</span>'
     stars = f"{ic('star')}{x['stars']:,}" if x.get("stars") is not None else "待核实"
-    return f'''<article class="item" data-id="{x["id"]}" data-name="{E(name)}" data-search="{E(words)}" data-scene="{E(x["admission"]["scene"])}" data-proof="{E(json.dumps(proof, ensure_ascii=False))}" data-tags="{" ".join(labels)}" data-dims="{" ".join(x["dimensions"])}" data-type="{x["resource_type"]}" data-date="{E(x.get("last_checked_at") or "")}" data-stars="{x.get("stars") or 0}" data-delta="{delta if delta is not None else ""}">
+    return f'''<article class="item" data-id="{x["id"]}" data-name="{E(name)}" data-tags="{" ".join(labels)}" data-dims="{" ".join(x["dimensions"])}" data-type="{x["resource_type"]}" data-date="{E(x.get("last_checked_at") or "")}" data-stars="{x.get("stars") or 0}" data-delta="{delta if delta is not None else ""}">
 <div class="itemhead"><div class="avatar {pic}">{sprite(pic)}</div><div class="identitytext"><h3><a href="{detail(x)}">{E(name)}</a></h3><small>{E(x["repo"].split("/")[0])}</small></div>{bookmark(x)}</div>
 <p class="original" dir="auto">{E(original)}<span class="match" hidden></span></p><div class="tags">{tags}<span class="kind">{types[x["resource_type"]]}</span></div>
 <div class="bottom"><span title="GitHub Stars">{stars}<em title="{E(period)}">{metric}</em></span><button class="compare" aria-pressed="false">{ic("plus")}对比</button></div></article>'''
@@ -276,6 +276,7 @@ sortbox = select(
         "default": "默认排序",
         "hot": "最近热门",
         "stars": "星标最多",
+        "added": "最近收录",
         "recent": "最近检查",
         "name": "名称排序",
     },
@@ -301,12 +302,114 @@ body = f"""<main><section class="hero"><div class="sea"></div><div class="wrap s
 <section id="resources"><div class="toolbar"><h2><span id="heading">全部资源</span><span id="count" aria-live="polite">{len(projects)}</span></h2>
 <button id="reset" hidden>重置筛选</button><div class="filters">{typebox}{sortbox}
 <div class="layout"><button aria-label="网格视图" data-view="grid" aria-pressed="true">{ic("grid")}</button><button aria-label="列表视图" data-view="list" aria-pressed="false">{ic("list")}</button></div></div></div>
-<p id="hot-note" hidden>{E(sort_note)}</p><p id="match-note" hidden></p><div id="items">{"".join(map(card, ordered))}</div>
+<p id="hot-note" hidden>{E(sort_note)}</p><p id="match-note" hidden></p><div id="items"><!--cards--></div><p id="load-state" role="status" hidden></p><!--pager-->
 <div id="empty" hidden>{sprite("lab")}<h3></h3><button class="cta" id="clear">查看全部资源</button></div></section>
 <div class="tray" hidden><span></span><button id="show" class="cta">七维对比</button><button id="cancel" aria-label="清空对比">{ic("close")}</button></div>
 <dialog><div class="dialoghead"><h2>七维功能对比</h2><button aria-label="关闭对比">{ic("close")}</button></div><div class="scroll"><table><thead></thead><tbody>{"".join(f'<tr data-dim="{k}"><th>{v["label"]}</th></tr>' for k, v in dims.items())}</tbody></table></div><p>✓ 有文档依据　— 尚未确认</p><a href="taxonomy/index.html">了解分类方法 {ic("right")}</a></dialog>
 </div></main>"""
-write("index.html", "养成资源图鉴", body)
+
+
+def route(n):
+    return "index.html" if n == 1 else f"page/{n}/index.html"
+
+
+def pager(n, total, root):
+    numbers = sorted({1, total, *range(max(1, n - 2), min(total, n + 2) + 1)})
+    parts = []
+    if n > 1:
+        parts.append(f'<a rel="prev" href="{root + route(n - 1)}#resources">上一页</a>')
+    for i, num in enumerate(numbers):
+        if i and num > numbers[i - 1] + 1:
+            parts.append("<span>…</span>")
+        current = ' aria-current="page"' if n == num else ""
+        parts.append(f'<a{current} href="{root + route(num)}#resources">{num}</a>')
+    if n < total:
+        parts.append(f'<a rel="next" href="{root + route(n + 1)}#resources">下一页</a>')
+    return '<div id="pager" aria-label="资源分页">' + "".join(parts) + "</div>"
+
+
+def listing(x):
+    return [
+        x["repo"],
+        x.get("github_description"),
+        cover(x)[1],
+        categories(x),
+        x["dimensions"],
+        x["resource_type"],
+        x.get("stars"),
+        x.get("star_delta_7d"),
+        x.get("star_window_start"),
+        x["last_checked_at"],
+        first_seen(x),
+    ]
+
+
+def proof(x):
+    return [
+        x["admission"]["scene"],
+        list(
+            dict.fromkeys(
+                [x["admission"]["quote"]] + [e["quote"] for e in x["evidence"]]
+            )
+        ),
+        x["description_zh"] + " " + x.get("focus", ""),
+    ]
+
+
+def save_index(name, values):
+    raw = json.dumps(values, ensure_ascii=False, separators=(",", ":")).encode()
+    suffix = hashlib.sha256(raw).hexdigest()[:12]
+    (OUT / (name + ".json")).write_bytes(raw)
+    return name + ".json?v=" + suffix
+
+
+OUT.mkdir(parents=True, exist_ok=True)
+cards_file = save_index(
+    "cards",
+    {
+        "labels": {k: v["label"] for k, v in cats.items()},
+        "dims": {k: v["label"] for k, v in dims.items()},
+        "types": types,
+        "rows": [listing(x) for x in ordered],
+    },
+)
+search_file = save_index("proofs", {x["id"]: proof(x) for x in ordered})
+total = (len(ordered) + SIZE - 1) // SIZE
+for n in range(1, total + 1):
+    root = "../../" if n > 1 else ""
+    section = ordered[(n - 1) * SIZE : n * SIZE]
+    landing = (
+        body.replace('src="assets/', f'src="{root}assets/')
+        .replace('href="taxonomy/', f'href="{root}taxonomy/')
+        .replace(
+            'id="items"',
+            f'id="items" data-root="{root}" data-page="{n}" data-size="{SIZE}" data-files="{cards_file} {search_file}"',
+        )
+    )
+    grid = (
+        "".join(card(x) for x in section)
+        .replace('src="assets/', f'src="{root}assets/')
+        .replace('href="p/', f'href="{root}p/')
+    )
+    landing = landing.replace("<!--cards-->", grid).replace(
+        "<!--pager-->", pager(n, total, root)
+    )
+    title = HOME if n == 1 else f"大肥鱼开源项目图鉴 · 第 {n} 页"
+    desc = f"按使用场景查找 {len(projects):,} 个大肥鱼、鲸鱼娘与 DeepSeek Harness 开源项目，比较长期记忆、主动聊天、桌宠互动等能力，查看原始简介和文档依据。"
+    if n > 1:
+        desc = (
+            f"资源图鉴第 {n} 页，从 {section[0]['repo']} 到 {section[-1]['repo']}。"
+            + desc
+        )
+    write(
+        route(n),
+        title,
+        landing,
+        2 if n > 1 else 0,
+        desc,
+        links=[(x["repo"], detail(x)) for x in section],
+        directory=True,
+    )
 
 
 def source(url, text):
@@ -316,6 +419,56 @@ def source(url, text):
 def block(title, body):
     return f'<section class="panel"><h2>{E(title)}</h2>{body}</section>'
 
+
+groups = collections_for(projects, catalog["updated_at"])
+
+
+def topic_link(k, prefix):
+    pic, title, desc, _, _ = TOPICS[k]
+    return f'<a class="subject" href="{prefix}{k}/index.html">{sprite(pic, prefix + "../")}<h2>{title}</h2><p>{desc}</p><b>浏览专题 {ic("right")}</b></a>'
+
+
+intro = "从第一次设置昵称，到她主动发来一条消息，按你想体验的相处方式找项目。"
+write(
+    "topics/index.html",
+    "大肥鱼养成专题",
+    f'<div class="title">{sprite("lab", "../")}<h1>大肥鱼养成专题</h1></div><p class="lead">{intro}</p><div class="subjects">'
+    + "".join(topic_link(k, "") for k in TOPICS)
+    + "</div>",
+    1,
+    intro,
+    links=[(val[1], "topics/" + k + "/index.html") for k, val in TOPICS.items()],
+)
+for k, (pic, title, intro, advice, query) in TOPICS.items():
+    group = groups[k]
+    visible = group[:24]
+    body = f'<div class="title">{sprite(pic, "../../")}<h1>{title}</h1></div><p class="lead">{intro}</p>'
+    body += block(
+        "怎么看这份榜单" if k in ("new", "hot") else "怎么挑选",
+        f'<p>{advice}</p><a href="../../{E("guides/index.html" if k == "start" else "index.html" + query)}">{"查看分步养成指南" if k == "start" else "去图鉴筛选和对比"} {ic("right")}</a>',
+    )
+    note = f"共 {len(group):,} 项" + ("，展示前 24 项" if len(group) > 24 else "")
+    if k not in ("new", "hot"):
+        note += " · 按 GitHub 星标排序"
+    body += f'<div class="subjecthead"><h2>相关项目</h2><small>{note}</small></div><div class="picks">'
+    for x in visible:
+        metric = f"{x['stars'] or 0:,} ★"
+        if k == "hot":
+            metric = f"{x['star_delta_7d']:+,} ★ · 自 {(x.get('star_window_start') or '')[:10]}"
+        if k == "new":
+            metric = first_seen(x)[:10] + " 收录"
+        body += f'<a class="pick" href="../../{detail(x)}"><small>{E(x["repo"].split("/")[0])} · {E(metric)}</small><h3>{E(cover(x)[0])}</h3><p>{E(x["admission"]["scene"])}</p></a>'
+    if not group:
+        body += "<p>这期暂无符合条件的项目，可以看看其他专题。</p>"
+    body += '</div><a class="back" href="../index.html">查看全部养成专题 →</a>'
+    write(
+        "topics/" + k + "/index.html",
+        title,
+        body,
+        2,
+        intro,
+        links=[(x["repo"], detail(x)) for x in visible],
+    )
 
 for x in projects:
     name, pic = cover(x)
@@ -355,7 +508,21 @@ for x in projects:
     {block("文档证据", f"<ul>{evidence}</ul>")}
     {tips}</div>
     <aside>{block("七维功能档案", ds + '<p>未确认表示当前文档证据不足。</p><a href="../../taxonomy/index.html">查看分类依据 →</a>')}{block("资源信息", info)}</aside></div>"""
-    write(detail(x), name, body, 2, x["description_zh"])
+    related = [
+        k
+        for k in ("chat", "memory", "life", "desktop", "messaging", "start", "plugins")
+        if x in groups[k]
+    ]
+    if related:
+        body += block(
+            "相关养成专题",
+            "".join(
+                f'<a class="guide" href="../../topics/{k}/index.html">{TOPICS[k][1]} {ic("right")}</a>'
+                for k in related[:3]
+            ),
+        )
+    title = f"{name}｜{feature(x, cats)} · {x['repo'].split('/')[0]}"
+    write(detail(x), title, body, 2, x["description_zh"], project=x)
 refs = [
     ("Park et al. (2023) · Generative Agents", "https://arxiv.org/abs/2304.03442"),
     (
@@ -588,6 +755,11 @@ shutil.copytree(ROOT / "assets", OUT / "assets", dirs_exist_ok=True)
     json.dumps({**catalog, "projects": projects}, ensure_ascii=False, indent=2)
 )
 if base:
+    # Public proof of control limited to this GitHub Pages project path.
+    key = (ROOT / "data/indexnow.txt").read_text().strip()
+    if not re.fullmatch("[a-f0-9]{32}", key):
+        raise ValueError("Invalid public IndexNow key")
+    (OUT / (key + ".txt")).write_text(key)
     urls = [base + "/" + x.removesuffix("index.html") for x in pages]
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'

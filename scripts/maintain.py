@@ -633,6 +633,11 @@ def main():
             result = classify(doc, tax)
             if result["decision"] == "accept":
                 item = apply_approval(basis, result, url, tax)
+                item["first_listed_at"] = (
+                    (old or {}).get("first_listed_at")
+                    or (old or {}).get("last_checked_at")
+                    or NOW()
+                )
                 if old and old["id"] != item["id"]:
                     known.pop(old["id"], None)
                 known[item["id"]] = item

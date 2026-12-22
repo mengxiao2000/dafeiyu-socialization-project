@@ -9,6 +9,8 @@ ROOT = Path(__file__).resolve().parents[1]
 def sync(catalog):
     notes = json.loads((ROOT / "data/synopses.json").read_text())
     for x in catalog["projects"]:
+        if x.get("last_checked_at") and x.get("status") == "approved":
+            x.setdefault("first_listed_at", x["last_checked_at"])
         x["name"] = x["repo"].split("/", 1)[1]
         # v1.0 already recorded separate README evidence for both dimensions.
         if x.get("taxonomy_version") == "1.0":

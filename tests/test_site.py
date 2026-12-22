@@ -1,6 +1,10 @@
 """Offline checks of review decisions, publication boundaries and generated links."""
 
 import json
+import math
+import re
+import xml.etree.ElementTree as ET
+from visibility import SIZE, TOPICS, collections_for, metadata
 import subprocess
 import sys
 import unittest
@@ -106,15 +110,76 @@ class SiteTests(unittest.TestCase):
             self.assertIn('data-cat="learning"', home)
             self.assertNotIn('data-cat="growth"', home)
             pages = list(out.rglob("*.html"))
-            self.assertEqual(len(pages), len(public) + 5)
+            self.assertEqual(
+                len(pages),
+                len(public) + 5 + len(TOPICS) + math.ceil(len(public) / SIZE),
+            )
+            titles = set()
+            canonical = set()
+            cards = []
+            sitemap = {
+                node.text for node in ET.parse(out / "sitemap.xml").findall(".//{*}loc")
+            }
+            self.assertEqual(
+                len(json.loads((out / "cards.json").read_text())["rows"]), len(public)
+            )
+            self.assertEqual(
+                set(json.loads((out / "proofs.json").read_text())),
+                {x["id"] for x in public},
+            )
+            self.assertLess(len(home.encode()), 160000)
+            self.assertTrue((out / "assets/share.jpg").is_file())
             for page in pages:
                 doc = page.read_text()
                 self.assertNotIn("<script>alert(9)", doc)
+                title = re.search(r"<title>(.*?)</title>", doc)[1]
+                self.assertNotIn(title, titles)
+                titles.add(title)
+                ld = json.loads(
+                    re.search(
+                        r'<script type="application/ld\+json">(.*?)</script>', doc
+                    )[1]
+                )
+                canonical.add(re.search(r'<link rel="canonical" href="(.*?)"', doc)[1])
+                self.assertIn(ld["url"], canonical)
+                self.assertIn('property="og:image"', doc)
+                self.assertEqual(doc.count("<h1>"), 1)
+                ids = re.findall('class="item" data-id="(.*?)"', doc)
+                self.assertLessEqual(len(ids), SIZE)
+                cards.extend(ids)
                 parser = Links()
                 parser.feed(doc)
                 for url in parser.urls:
                     dest = (page.parent / url).resolve()
                     self.assertTrue(out in dest.parents and dest.is_file(), (page, url))
+            self.assertEqual(sitemap, canonical)
+            self.assertCountEqual(cards, [x["id"] for x in public])
             self.assertEqual(
                 (out / "sitemap.xml").read_text().count("<loc>"), len(pages)
+            )
+
+
+class VisibilityTests(unittest.TestCase):
+    def test_weekly_window_uses_first_listing(self):
+        sample = json.loads((ROOT / "data/catalog.json").read_text())["projects"][0]
+        a = dict(sample, first_listed_at="2026-12-15", last_checked_at="2026-12-22")
+        b = dict(sample, first_listed_at="2026-12-16", last_checked_at="2026-12-22")
+        self.assertEqual(collections_for([a, b], "2026-12-22")["new"], [b])
+
+    def test_verification_scope(self):
+        with patch.dict("os.environ", {"GOOGLE_SITE_VERIFICATION": "a_test-value"}):
+            self.assertIn(
+                'content="a_test-value"',
+                metadata(
+                    "https://example.com/project", "index.html", "title", "summary"
+                ),
+            )
+            self.assertNotIn(
+                'content="a_test-value"',
+                metadata(
+                    "https://example.com/project",
+                    "topics/index.html",
+                    "title",
+                    "summary",
+                ),
             )

@@ -6,7 +6,9 @@
 <p align="center"><strong>Dafeiyu Socialization Lab</strong></p>
 <p align="center">
   <a href="https://mengxiao2000.github.io/dafeiyu-socialization-lab/"><b>浏览资源图鉴</b></a> ·
-  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-lab/?sort=hot">最近热门</a> ·
+  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-lab/topics/">养成专题</a> ·
+  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-lab/topics/hot/">最近热门</a> ·
+  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-lab/topics/new/">本周新收录</a> ·
   <a href="https://mengxiao2000.github.io/dafeiyu-socialization-lab/guides/">养成指南</a> ·
   <a href="https://github.com/mengxiao2000/dafeiyu-socialization-lab/issues/new?template=resource.yml">推荐项目</a>
 </p>
