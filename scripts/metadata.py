@@ -1,9 +1,9 @@
 """Public About text and a daily time series of GitHub star counts."""
 
 import datetime as dt
-import json
 import sys
 from pathlib import Path
+from bulk_github import snapshot_lookup
 from maintain import github, ghpath, json_io, NOW
 
 
@@ -74,7 +74,7 @@ if __name__ == "__main__":
     data = Path(sys.argv[1])
     catalog = json_io(data / "catalog.json")
     history = json_io(data / "star-history.json") or {}
-    count = refresh(catalog, history, NOW())
+    count = refresh(catalog, history, NOW(), snapshot_lookup(catalog))
     if not count:
         raise RuntimeError("No public metadata available")
     print("Refreshed", count, "repositories")

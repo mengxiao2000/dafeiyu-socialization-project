@@ -206,3 +206,5 @@ details summary{color:var(--blue);cursor:pointer}
 .original{white-space:pre-line}
 @media(max-width:650px){.tabs{grid-template-columns:repeat(4,1fr);gap:7px}.tabs button{height:43px;flex-direction:row;gap:6px;font-size:14px}.tabs button:first-child img{margin:0}}
 @media(max-width:370px){.tabs button{font-size:13px;gap:4px}.tabs .sprite{width:19px;height:19px}.layout button{width:28px}}
+
+@supports (content-visibility:auto){.item{content-visibility:auto;contain-intrinsic-block-size:auto 252px}.rows .item{contain-intrinsic-block-size:auto 106px}}

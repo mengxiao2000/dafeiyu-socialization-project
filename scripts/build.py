@@ -420,6 +420,25 @@ body = head("memory", "更新日志") + block(
     "目录快照 · " + catalog["updated_at"],
     f'<p>当前公开 {len(projects)} 个资源，其中 {approved} 个通过文档双审，{len(projects) - approved} 个等待复核。</p><a href="../catalog.json">下载公开数据 →</a>',
 )
+batch = read("backfill.json") if (DATA / "backfill.json").exists() else None
+if batch:
+    counts = batch["outcomes"]
+    progress = (
+        f"还剩 {batch['pending']:,} 项等待详细审核，下轮接着处理。"
+        if batch["pending"]
+        else "历史队列已处理完成，现按日检查新增和变更。"
+    )
+    body += block(
+        "历史项目集中审核",
+        f"""<p>从 {batch["before"]} 个已收录项目出发，初筛 {batch["screened"]:,} 个历史候选，其中 {batch["detailed"]:,} 个进入了逐项审核并得到结论。{progress}</p>
+    <div class="row"><span>双审通过并新增收录</span><b>{counts.get("accept", 0):,}</b></div>
+    <div class="row"><span>与收录范围不符</span>{counts.get("reject", 0):,}</div>
+    <div class="row"><span>资料或证据不足，暂缓收录</span>{counts.get("hold", 0):,}</div>
+    <div class="row"><span>重复、分叉或已归档</span>{counts.get("exclude", 0):,}</div>
+    <div class="row"><span>等待详细审核</span>{batch["pending"]:,}</div>
+    <p>初筛参考仓库简介和 README 摘录。逐项审核按七个维度核对原文，通过复核的项目才会公开。</p>"""
+        + source(gh + "/blob/catalog-data/data/backfill.json", "查看本轮统计"),
+    )
 if run:
     body += block(
         "最近一次维护",
@@ -441,16 +460,16 @@ if (DATA / "discovery.json").exists():
         rows += f"<tr><th>{E(line['group'])}</th><td>{E(line['q'])}</td><td>{line['page']}</td><td>{result}</td></tr>"
     body += block(
         "最近一次检索",
-        f"""<p>{E(report["at"][:16].replace("T", " "))} UTC · 去重后发现 {report["unique"]:,} 个仓库，新增候选 {report["new_candidates"]:,} 个。队列里还有 {report["pending"]:,} 个项目等待初审。检索请求失败 {report["errors"]} 次。</p>
+        f"""<p>{E(report["at"][:16].replace("T", " "))} UTC · 去重后发现 {report["unique"]:,} 个仓库，新增候选 {report["new_candidates"]:,} 个。队列里还有 {report["pending"]:,} 个项目待审核。检索请求失败 {report["errors"]} 次。</p>
     <details><summary>展开检索词和本轮返回数</summary><p>GitHub 返回仓库，npm 返回包。同一仓库可能命中多次，表内数字不能直接相加。</p><div class="scroll"><table class="audit"><thead><tr><th>来源或方向</th><th>检索词</th><th>页码</th><th>返回数</th></tr></thead><tbody>{rows}</tbody></table></div></details>""",
     )
 body += block(
     "项目从哪里来",
-    "<p>每天检索 GitHub 的仓库名称、描述、主题和 README，补充 npm 包里标明的 GitHub 仓库及社区投稿。按仓库地址去重，检查时再用 GitHub 仓库编号识别改名项目。</p><p>每条 GitHub 检索先取最近更新的 100 项，每天额外轮查最多 7 页历史结果。单个检索式最多可访问前 1,000 项。npm 每条只查前 100 个包。站外教程、私有仓库和缺少关键词的项目可能遗漏。候选项目需要审核后才会出现在图鉴里。</p>",
+    "<p>每天检索 GitHub 的仓库名称、描述、主题和 README，补充 npm 包里标明的 GitHub 仓库及社区投稿。按仓库地址去重，检查时再用 GitHub 仓库编号识别改名项目。</p><p>日常模式按上次检索时间查找新推送。每条 GitHub 检索每页取 100 项，最多 10 页，npm 每条查前 100 个包。已处理的项目有新提交时才重新进入候选范围。站外教程、私有仓库和缺少关键词的项目可能遗漏。候选项目需要审核后才会出现在图鉴里。</p>",
 )
 body += block(
     "审核如何进行",
-    "<p>GitHub Actions 每天北京时间 10:17 计划运行，实际启动可能延迟。每天同步已收录项目的原始简介和星标。每轮最多深入检查 35 个仓库，对最多 12 个新增或有变更的项目尝试审核。DeepSeek Flash 先按七维框架分类，再通过另一次独立请求核对证据。程序检查引用是否来自指定提交的 README。文档证据不足的项目暂缓收录，网络或模型异常时保留已有快照。</p><p>审核依据为项目文档，未做安装测试。</p>",
+    "<p>GitHub Actions 每天北京时间 10:17 计划运行，实际启动可能延迟。每天同步已收录项目的原始简介和星标。历史集中审核每天最多详审 500 项。完成后切换为日常增量模式，每轮最多检查 80 个仓库，对其中最多 50 个项目尝试审核。DeepSeek Flash 先按七维框架分类，再通过另一次独立请求核对证据。程序检查引用是否来自指定提交的 README。文档证据不足的项目暂缓收录，网络或模型异常时保留已有快照。</p><p>审核依据为项目文档，未做安装测试。</p>",
 )
 body += block(
     "名称与插画",

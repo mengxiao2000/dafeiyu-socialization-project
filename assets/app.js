@@ -54,6 +54,7 @@
   }
   function update() {
     const query = search.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    const exact = query.length === 1 && cards.some(el => el.dataset.id === query[0]);
     const sorted = [...cards];
     if (sort.value === 'name') sorted.sort((a,b) => a.dataset.name.localeCompare(b.dataset.name,'zh-CN'));
     if (sort.value === 'recent') sorted.sort((a,b) => b.dataset.date.localeCompare(a.dataset.date));
@@ -71,9 +72,10 @@
       el.hidden = (saved && !favorites.has(d.id)) ||
         (cat !== 'all' && !d.tags.split(' ').includes(cat)) ||
         (type.value !== 'all' && d.type !== type.value) ||
-        !query.every(q => d.search.toLowerCase().includes(q));
-      if (!el.hidden) {
-        count++;
+        (exact ? d.id !== query[0] : !query.every(q => d.search.toLowerCase().includes(q)));
+      if (!el.hidden) count++;
+      if (!el.hidden && (d.highlight || 'all') !== cat) {
+        el.dataset.highlight = cat;
         const group = el.querySelector('.tags');
         const tags = [...group.querySelectorAll('.tag')];
         const ordered = d.tags.split(' ').map(k => tags.find(t => t.classList.contains(k)));

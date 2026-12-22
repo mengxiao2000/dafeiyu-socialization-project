@@ -65,7 +65,13 @@ def scan(github, get_json, previous, submitted, delay=2.2):
         "submissions": len(submitted),
     }
 
-    def add(name, source, description=""):
+    since = previous.get("incremental_since")
+    if since:
+        report["incremental_since"] = since
+        report["mode"] = "incremental"
+        report["next"] = {}
+
+    def add(name, source, description="", pushed=None):
         if (
             not name
             or not REPO_RE.fullmatch(name)
@@ -76,6 +82,8 @@ def scan(github, get_json, previous, submitted, delay=2.2):
         hit = candidates.setdefault(
             name.lower(), {"repo": name, "sources": [], "fish": False}
         )
+        if pushed and pushed > hit.get("pushed_at", ""):
+            hit["pushed_at"] = pushed
         if source not in hit["sources"]:
             hit["sources"].append(source)
         hit["fish"] |= bool(FISH.search(name + " " + description))
@@ -86,13 +94,18 @@ def scan(github, get_json, previous, submitted, delay=2.2):
     offset = previous.get("offset", 0) % len(QUERIES)
     keys = list(QUERIES)
     historical = [
-        k for k in keys[offset:] + keys[:offset] if report["next"].get(k, 1) > 1
+        k
+        for k in keys[offset:] + keys[:offset]
+        if not since and report["next"].get(k, 1) > 1
     ][:7]
     report["offset"] = (keys.index(historical[-1]) + 1) % len(keys) if historical else 0
-    for k, page in [(k, 1) for k in keys] + [
-        (k, report["next"][k]) for k in historical
-    ]:
+    pages = [(k, 1) for k in keys] + [(k, report["next"][k]) for k in historical]
+    for k, page in pages:
         q = QUERIES[k] + " archived:false fork:false"
+        if since:
+            q += " pushed:>=" + dt.datetime.fromisoformat(since).strftime(
+                "%Y-%m-%dT%H:%M:%SZ"
+            )
         row = {"source": "GitHub", "group": k, "q": q, "page": page}
         report["queries"].append(row)
         try:
@@ -119,8 +132,15 @@ def scan(github, get_json, previous, submitted, delay=2.2):
                 if not any(
                     r.get(f) for f in ("archived", "private", "fork", "disabled")
                 ):
-                    add(r["full_name"], k, r.get("description") or "")
-            if not row["incomplete"]:
+                    add(
+                        r["full_name"],
+                        k,
+                        r.get("description") or "",
+                        r.get("pushed_at"),
+                    )
+            if since and page * 100 < min(total, 1000):
+                pages.append((k, page + 1))
+            if not since and not row["incomplete"]:
                 if total <= 100:
                     report["next"][k] = 1
                 elif page > 1:
@@ -154,4 +174,10 @@ def scan(github, get_json, previous, submitted, delay=2.2):
             row["error"] = type(exc).__name__
     report["unique"] = len(candidates)
     report["errors"] = sum("error" in row for row in report["queries"])
+    if (
+        since
+        and not report["errors"]
+        and not any(x.get("incomplete") for x in report["queries"])
+    ):
+        report["incremental_since"] = report["at"]
     return candidates, report
