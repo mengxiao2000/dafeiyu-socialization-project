@@ -52,7 +52,8 @@ class SiteTests(unittest.TestCase):
             data = Path(tmp).resolve()
             out = data / "site"
             catalog = json.loads((ROOT / "data/catalog.json").read_text())
-            catalog["projects"][0]["name"] = "<script>alert(9)</script>"
+            catalog["projects"][0]["analysis_signature"] = "changed"
+            catalog["projects"][0]["description_zh"] = "<script>alert(9)</script>"
             catalog["projects"][1]["status"] = "hold"
             for name, value in (("catalog", catalog), ("taxonomy", TAX)):
                 (data / (name + ".json")).write_text(json.dumps(value))
