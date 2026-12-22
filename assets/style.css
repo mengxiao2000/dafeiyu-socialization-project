@@ -30,7 +30,7 @@ nav [aria-current]:after{content:"";position:absolute;bottom:0;left:6%;width:88%
 .sea,.hero:after{position:absolute;inset:0;z-index:-1}
 .sea{background:url(sea.svg) center bottom/auto 100% repeat-x}
 .hero:after{content:"";background:linear-gradient(90deg,#dbf2ffcf 8%,#d5efffc9 33%,transparent 65%);mask-image:linear-gradient(black 65%,#0008 85%,transparent)}
-.scene{position:relative;display:flex;align-items:center;height:clamp(300px,23.8vw,354px);padding-bottom:2.6%}
+.scene{position:relative;display:flex;align-items:center;height:clamp(300px,23.8vw,354px);padding-bottom:clamp(22px,2.6vw,42px)}
 .intro{z-index:1}
 h1{font-size:clamp(38px,3.7vw,56px);line-height:1.22;font-weight:850;letter-spacing:.01em;color:#0d2a55}
 .intro p{color:#375879;font-size:clamp(15px,1.25vw,18px);margin:12px 0 25px;letter-spacing:.025em}
@@ -95,6 +95,7 @@ select{appearance:none;height:100%;padding:0 33px 0 34px}
 .item p{color:#50617a;margin:16px 0;line-height:1.75;font-size:14px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .tags{margin-top:auto;gap:7px;flex-wrap:wrap}
 .tag,.kind,.more{font-size:12px;line-height:24px;color:var(--t,#627089);background:var(--pale,#f2f5f9);border-radius:6px;padding:0 9px;font-weight:550}
+.tag:nth-child(n+4){display:none}
 .kind{margin-left:auto}
 .bottom{border-top:1px solid #eaf0f7;padding:12px 0;margin-top:17px;color:#5a6d87;font:500 13px/1.5 "Helvetica Neue","PingFang SC",sans-serif;justify-content:space-between}
 .bottom span{gap:5px}
@@ -168,7 +169,7 @@ nav{order:3;width:100%;height:48px;justify-content:space-around;gap:0}
 .hero:after{background:linear-gradient(95deg,#dcf5ffdc,transparent)}
 .scene{height:246px;align-items:flex-start;padding-top:37px}
 .intro{width:100%}.intro h1{font-size:clamp(22px,5.7vw,32px)}.intro p{max-width:52vw;word-break:keep-all;font-size:clamp(11px,3.25vw,13px);margin:9px 0 0;line-height:1.7}
-h1 .spark{display:none}.pod{width:36vw;top:51px;right:-1%;bottom:auto;max-width:166px}
+h1 .spark{display:none}.pod{width:36vw;top:46px;right:-1%;bottom:auto;max-width:148px}
 .pod .spark:first-child{--size:2px;left:-13%}.pod .spark:nth-child(2){display:none}
 .searchbox{position:absolute;bottom:50px;width:100%;height:46px;gap:9px;padding:0 13px;border-radius:10px}
 kbd{display:none}.catalog{padding:18px 0 36px}.tabs{gap:3px}

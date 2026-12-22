@@ -202,7 +202,7 @@ def card(x):
         + [dims[k]["label"] for k in x["dimensions"]]
     )
     tags = "".join(
-        f'<span class="tag {k}">{cats[k]["label"]}</span>' for k in labels[:3]
+        f'<span class="tag {k}">{cats[k]["label"]}</span>' for k in labels
     )
     if len(labels) > 3:
         tags += f'<span class="more" title="{"、".join(cats[k]["label"] for k in labels[3:])}">+{len(labels) - 3}</span>'

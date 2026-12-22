@@ -64,7 +64,15 @@
         (cat !== 'all' && !d.tags.split(' ').includes(cat)) ||
         (type.value !== 'all' && d.type !== type.value) ||
         !query.every(q => d.search.toLowerCase().includes(q));
-      if (!el.hidden) count++;
+      if (!el.hidden) {
+        count++;
+        const group = el.querySelector('.tags');
+        const tags = [...group.querySelectorAll('.tag')];
+        const ordered = d.tags.split(' ').map(k => tags.find(t => t.classList.contains(k)));
+        if (cat !== 'all') ordered.unshift(ordered.splice(d.tags.split(' ').indexOf(cat), 1)[0]);
+        group.prepend(...ordered);
+        if (ordered.length > 3) group.querySelector('.more').title = ordered.slice(3).map(t => t.textContent).join('、');
+      }
       if (items.children[i] !== el) items.insertBefore(el,items.children[i]);
     });
     tabs.forEach(t => t.setAttribute('aria-pressed',t.dataset.cat === cat));
