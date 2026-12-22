@@ -1,1 +1,677 @@
-{}
+{
+  "tigerhour/dsh_graph-horses": {
+    "checked_at": "2026-12-22T02:40:46+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "next_check_at": "2027-01-05T02:40:46.986113+00:00"
+  },
+  "lifan-builds/agent-autofill": {
+    "checked_at": "2026-12-22T02:40:52+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "next_check_at": "2027-01-05T02:40:52.743672+00:00"
+  },
+  "freesupersun/dsh-sidebar-pin-memory": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "kanzakid/dsh-astrbot-memorybridge": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "fan56/dsh-topics-memory": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "windsander/mebular": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "username-1481472693/dsh-memagent": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "xthingillu-sketch/dsh-mnemos-continuity": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "atinyfurina/dsh-memory-triage": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "joblessjoe/deep-projects": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "plastic-labs/honcho": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "myx00x/dsh-context-steward": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "world-false/dsh-essence": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "thestreamcode/dsh-memory": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "wackyju2-beep/eventmem": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "oakcoderx/solopup-memory": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "yuanmaster-long/bubble-isle": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "s881009/dsh-agent-switch": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "ddt2501/dsh-arupa": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "eastwu310/dsh-chiyo-persona-constraints": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "wufeng0105/dsh-enhance": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "anwesc/dsh-gezhi": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "ye1xiaotian/dsh-momotalk-ui": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "britneycode/dsh-fish-soul": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "realqiyan/personal-bot": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "feiyuwsg/dsh-shiguang-memory": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "feiyuwsg/dsh-shiguang-handover": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "dizzerwhx/dsh-personal-profile": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "xeonphi1/memlikehuman": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "jasperguwp/dsh-plugin-whale-soulmate": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "alchaincyf/nuwa-skill": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "leibnizzzcode/dsh-bailice-persona": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "thr33h/deepseek-harness-humanity": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "yangyangtai369/dsh-persona-lens": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "499596849-jpg/dsh-arc-fishperson": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "caticat/dsh-desk-pet": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "fangqiuci/feiyu-brain": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "hpyer/dsh-personal-workspace": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "feverzhong/dsh-plugin-persona-workbench": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "hangliangliang123/dsh-workday-countdown": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "morefreeze/dsh-plugin-rss-pal": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "sleeping-en/dsh-whale-soulheart": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "dafeiyu1342/lianxi": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "aicivilization/dsh-her": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "lshcoding/dsh-daybook": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "tao110531/dsh-a11y-companion": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "perrylink/dsh-policy-ledger": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "mumu1001ai-jpg/aram-mayhem-assistant": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "starcried/starlite-desktop": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "ziminli/dsh-genshin-themes": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "tong-yu-ha/dsh-bili-pocket": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "laoju188/dshoslink-connector": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "lh1314-china/dsh-cortex-agency": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "lovams/dsh-companion-qqbot": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "dabaicai001/starhub-fat-fish": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "tkingxiao/dsh-memu-memory": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "mghtprog/dsh-touchbar-companion": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "lovaxi/rubato_device": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "daiyun169/dsh-xiaokeai-pet": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "ipfans/dsh-prompt-hitchhiker": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "beijingwahw/dsh-companion-enterprise": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "hy-sde/dsh-browser": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "posttab/posttab-mcp": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "xingyuedanyang/dsh-puppet-memory": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "swswordholy-tech/agentschat": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "gitroomhq/postiz-agent": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "onefeedapi/dsh-onefeedapi": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "networktso/dsh-intentfirst-content-studio": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "takaki753-alone/raw-to-social": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "ihatepostingorg/ihateposting-agent": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "yixuan519lu/social-whale": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "hzlm124/humanities-workbench": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "schedurly/agents": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "chainbase-labs/agentkey": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "nicematrix-technologies/omnifire-dsh-plugin": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "abogitoff/fuxux-claude-plugin": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "juzpost/juzpost-agent": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "juzpost/dsh-juzpost": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "shlan28/dsh-achoverse-community": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "redfox-data/redfox-community-dsh": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "chiinsight/dsh-social-trace": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "coder9403/dsh-social-skills-archive": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "yuanstarstar/dsh-fish-friends": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "liuyuxuan6666/dsh-social-reach": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "thegabopacheco-sudo/dsh-plugin-content-calendar": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "publora-team/dsh-publora": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "bulkpublish/dsh-plugin-bulkpublish": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "minger-hsxz/shadow-garden-pages": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "123caiji/123caiji": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "bigpizzav3/codexplusplus": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "xsgzls711/desk-fish": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "yzfly/awesome-dsh-skills": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "qianyiai/kurocat": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "p0w3rd1n8/github-cn-finder": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "bruc3van/awesome-dsh-plugin-pro": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "zxr121/mydearfish": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "whyihaveyou/dsh-suite": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "sunshine1130/dsh-pet-live2d-lan": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "writecasually/deepseek-harness-plugins": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "mochi-fish/fish-sessionless": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "beiwater/awesome-world-execute-me": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "yh3gt6cg5da2/chinese_driver_test_subject2_simulator": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "abuluoshuai/dsh-scher": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "krishna3163/best-root-apps-for-android": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "dshworks/awesome-dsh-plugins": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "mubai0122/baicodex": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "path-of-agents/pob4agents": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "z-savior-66/codexplusplus": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "lijiaqi-ai-product-manager/dsh-agent-compare": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "lala318/dsh-onefish": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "ibmccf/dsh-fish-withu": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "swcmb/dsh-fish-tools": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "liyo-2/dsh-fish-travel": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "n5tar/dsh-chonky-fish": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "1838601405/dsh-fish-world": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "china-sanxiu/dsh-pet-fish": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "derekwanghuz/dsh-pet-blue-fish": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "a-big-fish/dsh-vice-timeline": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "mari23333/dsh-fish-tts": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "gongfpp/dsh-novel-fish": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "quan-robin/dsh-fish-core": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "fish-dsh/douyin-spark": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "britneycode/dsh-fish-soul-platforms": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "ywx1510763412/dsh-fish-distance": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "xinze404/dsh-fishpal": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "cokecodeclass/dsh-fish-tank": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "fationwu/dsh-fish-soul-patches": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "yoshinow/dsh-blue-fat-fish": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "zhangpan-soft/dsh-fish-mind-dafeiyu": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "k423charotte/dsh-fish-orb": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "dsh-fish/dsh-fish.github.io": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "fxyxl/dafeiyu-coo-figure": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "brownwork0930-a11y/dafeiyu-catalog": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "anrans/dafeiyu-butler": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "dafeiyu-wwll/dafeiyu-crossing": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "dafeiyu-muse/sonicroute-changelog": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "emily4027/dafeiyu-status": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "dafeiyu-ya/phantomvoice": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "qbclex/dafeiyu-toolbox": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "eweko17/dafeiyu": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "antang525/dafeiyu": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "dafeiyu-vwvw/anchor-frame-check": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "dafeiyu-ya/codex-android": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "xyb-666/dafeiyu-dm": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "dafeiyu-deepseek/spider-update": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "dupengair/dsh-dafeiyu": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "nakanotoyuta15/dafeiyu-home-web": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "373aa/dafeiyu-ai-local": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "ryanffy/deepseek-dafeiyu-pet": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "nakanotoyuta15/dafeiyu-home-android": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "sunlight-yu/dafeiyu-android": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "koda987/dafeiyu": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "yueyexing98-ux/dafeiyu": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "bianbian-666/codex-dafeiyu": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "hourz26/dsh-dafeiyu-companion": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "12245552359shsii-ops/dafeiyu-tools": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "cccjdbvn/dsh-bridge-to-world": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "magic-cloak57/dsh-world-home": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "lin-sky23333/cortico-world-dsh-pet-bubble": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "wruri520/dsh-world-qq-push": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "lianhui-k/dsh-world-plus": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "czh869452912/dsh-world-engine": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "yasaxiwind/dsh-focus-world": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "elswer/dsh-world-clock": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "world-false/dsh-phone": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "worldrouter/dsh-worldrouter": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "deepnoseedown/dsh-ai-world": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "zeray-world/dsh-image-slimmer": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "alont123/dsh-world-humanlike": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "macumes/dsh-world-budget": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "alont123/dsh-world-huiyi-alont1": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "mengxinsu/dsh-worldbook": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "world-geniuses/dsh-plugin-shop-accounts": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "alont123/dsh-world-humanlike-ds-alont1": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "mark-qtech/dsh-pixel-world": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "macrowang-tech/dsh-world": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "world-geniuses/dsh-rice-plugins": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "lingsi-world/dsh-recall": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "endlessstary/dsh-whale-heart": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "lin0306/mind": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "jinlingfang-lab/dsh-memory-atlas": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "lng-ux/dsh-nebula-mind": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "185183/dsh-neural-mind": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "jonah791/dsh-agent-emotion": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "ltxlong/dsh-session-kit": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "misakadengdeng/dsh-emotion": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "dodokeke/dsh-emotion-voice": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "morrisonex/vega-memory-architecture": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "yuxiangwu239-alt/dsh-moli-memory": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "panmaci4676/dsh-xinqi-live2d": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "iwanant/dsh-emotion-ball": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "wofeng3094172/dsh-hcem": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "ruiyuanyisu/dsh-seed-of-memory": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "linyt1416/dsh-memory-persona-affect": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "istarrydust/everwith": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "bixiangogo/dsh-espemotion-pool": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "ygc06/fishpet-release": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "kianajunjie/hippocampus_22": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "thatgfsj-dsh/dsh-emotion-analyzer": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "ordinarytu/dsh-emotion-engine": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "a2092776074-collab/dsh-emotion-self": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "xsy822/dsh-emotion-memory": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "anfreshman/dsh-skydive": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "kingcharleslzy-ai/deepfall": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "hkyukina/dsh-star-pet": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "gorwaywong/dsh-plugin-whale-maid": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "bitfound/dsh-pet-music": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "d2336074275/dsh-screen-pet": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "rethx03/dsh-desktop-bot": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "maris-x/dsh-shell-floatingball": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "genzai-project/dsh-genzai-sim-agi": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "a8chann/dsh-pet-live2d": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "memtensor/memmy-agent": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "sutera-diffusus/dsh-whale-musume": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "wanghaoxin659/claude-desktop-pet": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "h958661134/dsh-plugin-dot": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "jerry-hub26/dsh-claude-pet": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "whitsats/dsh-composer-pet": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "inficc/xiaohan-desktop-companion": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "blizardexe/dsh-plugin-naidanpet": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "suzuran0y/cute-partner": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "so1lab/so1_dafeiyu": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  },
+  "so1lab/dsh-pet-so1-interactions": {
+    "discovered_at": "2026-12-22T02:40:07+00:00"
+  }
+}
