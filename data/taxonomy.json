@@ -1,20 +1,112 @@
 {
- "version":"1.0",
- "categories":[
- {"id":"identity","label":"人格","title":"人格与身份","description":"人设、语言风格、自我模型与身份一致性","dimensions":["identity"]},
- {"id":"memory","label":"记忆","title":"记忆与连续性","description":"跨会话记忆、召回、归档、遗忘和迁移","dimensions":["memory"]},
- {"id":"affect","label":"情感","title":"情感与状态","description":"模拟心境、情感调节与状态变化","dimensions":["affect"]},
- {"id":"growth","label":"成长","title":"学习成长与自主生活","description":"学习、反思、兴趣发展、计划与主动行动","dimensions":["learning","agency"]},
- {"id":"social","label":"社会","title":"关系与社会性","description":"长期人机关系、群体互动与社会参与","dimensions":["relations"]},
- {"id":"expression","label":"表达","title":"感知与表达","description":"语音、视觉、非语言表达与多模态交互","dimensions":["expression"]}
- ],
- "dimensions":[
- {"id":"identity","label":"人格与身份","layer":"个体建构","definition":"角色身份、人格设定、稳定行为倾向或自我模型；仅改变外观不算。"},
- {"id":"memory","label":"记忆与连续性","layer":"个体建构","definition":"在交互中保存、召回、更新、压缩或迁移信息；仅增加上下文长度不算。"},
- {"id":"affect","label":"情感与状态","layer":"个体建构","definition":"模拟随事件或时间变化的情绪或内部状态；仅贴表情不算。"},
- {"id":"learning","label":"学习与成长","layer":"动态发展","definition":"依据经历和反馈形成持续性的知识、倾向或行为变化；定时动作本身不算。"},
- {"id":"agency","label":"自主性与行动","layer":"动态发展","definition":"在无即时用户指令时触发或组织活动、计划和探索；不代表真实意志。"},
- {"id":"relations","label":"关系与社会性","layer":"社会交互","definition":"面向特定交往对象或群体形成、维护或调节长期社会关系；仅提供消息通道不算。"},
- {"id":"expression","label":"感知与表达","layer":"社会交互","definition":"通过语音、视觉、文字、动作或具身界面获得情境信息、表达及交互；普通 UI 主题不算。"}
- ]
+  "version": "1.1",
+  "categories": [
+    {
+      "id": "identity",
+      "label": "人格",
+      "title": "人格与身份",
+      "description": "人设、语言风格、自我模型与身份一致性",
+      "dimensions": [
+        "identity"
+      ]
+    },
+    {
+      "id": "memory",
+      "label": "记忆",
+      "title": "记忆与连续性",
+      "description": "跨会话记忆、召回、归档、遗忘和迁移",
+      "dimensions": [
+        "memory"
+      ]
+    },
+    {
+      "id": "affect",
+      "label": "情感",
+      "title": "情感与状态",
+      "description": "模拟心境、情感调节与状态变化",
+      "dimensions": [
+        "affect"
+      ]
+    },
+    {
+      "id": "learning",
+      "label": "学习",
+      "title": "学习与成长",
+      "description": "通过经验、反思和反馈持续调整偏好或行为",
+      "dimensions": [
+        "learning"
+      ]
+    },
+    {
+      "id": "agency",
+      "label": "自主",
+      "title": "自主性与行动",
+      "description": "自行安排计划、主动探索或发起互动",
+      "dimensions": [
+        "agency"
+      ]
+    },
+    {
+      "id": "social",
+      "label": "社会",
+      "title": "关系与社会性",
+      "description": "长期人机关系、群体互动与社会参与",
+      "dimensions": [
+        "relations"
+      ]
+    },
+    {
+      "id": "expression",
+      "label": "表达",
+      "title": "感知与表达",
+      "description": "语音、视觉、非语言表达与多模态交互",
+      "dimensions": [
+        "expression"
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "identity",
+      "label": "人格与身份",
+      "layer": "个体建构",
+      "definition": "通过人设、语言风格和行为倾向维持稳定的角色身份。"
+    },
+    {
+      "id": "memory",
+      "label": "记忆与连续性",
+      "layer": "个体建构",
+      "definition": "保存和整理经历，在后续互动中召回、更新或迁移。"
+    },
+    {
+      "id": "affect",
+      "label": "情感与状态",
+      "layer": "个体建构",
+      "definition": "让心情或精力随事件和时间变化，并影响角色当下的反应。"
+    },
+    {
+      "id": "learning",
+      "label": "学习与成长",
+      "layer": "动态发展",
+      "definition": "根据经历或反馈调整之后的判断、偏好或行为。例如反复收到反馈后改变选片习惯。"
+    },
+    {
+      "id": "agency",
+      "label": "自主性与行动",
+      "layer": "动态发展",
+      "definition": "在无人即时指令时自行发起活动。例如按作息浏览视频、写日记、主动联系。"
+    },
+    {
+      "id": "relations",
+      "label": "关系与社会性",
+      "layer": "社会交互",
+      "definition": "区分交往对象，维护共同经历、关系记录或群体互动规则。"
+    },
+    {
+      "id": "expression",
+      "label": "感知与表达",
+      "layer": "社会交互",
+      "definition": "通过语音、文字、视觉、动作或桌面形象感知环境、表达状态。"
+    }
+  ]
 }

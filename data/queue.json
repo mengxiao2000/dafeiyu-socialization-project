@@ -208,14 +208,10 @@
     "fish": false
   },
   "britneycode/dsh-fish-soul": {
-    "discovered_at": "2026-12-22T02:40:07+00:00",
-    "sources": [
-      "社区 · 鱼插件",
-      "社区 · B站",
-      "人格 · 英文",
-      "记忆 · 中文"
-    ],
-    "fish": true
+    "checked_at": "2026-12-22T04:08:33+00:00",
+    "decision": "retry",
+    "reason": "ValueError",
+    "next_check_at": "2026-12-23T04:08:33.876834+00:00"
   },
   "realqiyan/personal-bot": {
     "discovered_at": "2026-12-22T02:40:07+00:00",
@@ -337,18 +333,10 @@
     "fish": false
   },
   "sleeping-en/dsh-whale-soulheart": {
-    "discovered_at": "2026-12-22T02:40:07+00:00",
-    "sources": [
-      "社区 · 大肥鱼",
-      "社区 · 鲸鱼",
-      "社区 · B站",
-      "记忆 · 中文",
-      "记忆 · 英文",
-      "社会 · 关系",
-      "社会 · 陪伴",
-      "表达 · 语音"
-    ],
-    "fish": true
+    "checked_at": "2026-12-22T04:07:49+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "next_check_at": "2026-12-25T04:07:49.404308+00:00"
   },
   "dafeiyu1342/lianxi": {
     "discovered_at": "2026-12-22T02:40:07+00:00",
@@ -356,15 +344,6 @@
       "记忆 · 中文",
       "情感 · 英文",
       "社会 · 陪伴"
-    ],
-    "fish": true
-  },
-  "aicivilization/dsh-her": {
-    "discovered_at": "2026-12-22T02:40:07+00:00",
-    "sources": [
-      "社区 · 鲸鱼娘",
-      "社会 · 陪伴",
-      "表达 · 桌宠"
     ],
     "fish": true
   },
@@ -1197,18 +1176,10 @@
     "discovered_at": "2026-12-22T02:40:07+00:00"
   },
   "endlessstary/dsh-whale-heart": {
-    "discovered_at": "2026-12-22T02:40:07+00:00",
-    "sources": [
-      "社区 · 大肥鱼",
-      "社区 · 鲸鱼",
-      "社区 · B站",
-      "人格 · 英文",
-      "记忆 · 中文",
-      "情感 · 英文",
-      "自主行动",
-      "社会 · 关系"
-    ],
-    "fish": true
+    "checked_at": "2026-12-22T04:07:58+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "next_check_at": "2026-12-25T04:07:58.832288+00:00"
   },
   "lin0306/mind": {
     "discovered_at": "2026-12-22T02:40:07+00:00"
@@ -1435,16 +1406,6 @@
       "记忆 · 英文"
     ],
     "fish": false
-  },
-  "sutera-diffusus/dsh-whale-musume": {
-    "discovered_at": "2026-12-22T02:40:07+00:00",
-    "sources": [
-      "社区 · 鲸鱼",
-      "表达 · 桌宠",
-      "表达 · 语音",
-      "npm · keywords:dsh-plugin 桌宠"
-    ],
-    "fish": true
   },
   "wanghaoxin659/claude-desktop-pet": {
     "discovered_at": "2026-12-22T02:40:07+00:00",
@@ -1811,17 +1772,10 @@
     "fish": false
   },
   "fatfishnet/dsh-fatfishdream-memory": {
-    "discovered_at": "2026-12-22T03:26:33+00:00",
-    "sources": [
-      "社区 · 大肥鱼",
-      "社区 · B站",
-      "记忆 · 中文",
-      "记忆 · 英文",
-      "情感 · 英文",
-      "社会 · 关系",
-      "npm · 大肥鱼"
-    ],
-    "fish": true
+    "checked_at": "2026-12-22T04:08:06+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "next_check_at": "2026-12-25T04:08:06.475794+00:00"
   },
   "ly-systems-lab/agent-ops-nexus": {
     "discovered_at": "2026-12-22T03:26:33+00:00",
@@ -1874,16 +1828,10 @@
     "fish": false
   },
   "weidows/dsh-whalechan-herself": {
-    "discovered_at": "2026-12-22T03:26:33+00:00",
-    "sources": [
-      "社区 · 大肥鱼",
-      "社区 · 鲸鱼娘",
-      "社区 · 鲸鱼",
-      "社区 · B站",
-      "人格 · 英文",
-      "社会 · 关系"
-    ],
-    "fish": true
+    "checked_at": "2026-12-22T04:08:12+00:00",
+    "decision": "retry",
+    "reason": "ValueError",
+    "next_check_at": "2026-12-23T04:08:12.852681+00:00"
   },
   "minger-hsxz/dsh-eminence": {
     "discovered_at": "2026-12-22T03:26:33+00:00",
@@ -2152,13 +2100,10 @@
     "fish": false
   },
   "verisw/dsh-skydive": {
-    "discovered_at": "2026-12-22T03:26:33+00:00",
-    "sources": [
-      "社区 · 鲸鱼娘",
-      "记忆 · 中文",
-      "社会 · 关系"
-    ],
-    "fish": true
+    "checked_at": "2026-12-22T04:09:00+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "next_check_at": "2027-01-05T04:09:00.687539+00:00"
   },
   "baikemark/amnesty-site": {
     "discovered_at": "2026-12-22T03:26:33+00:00",
@@ -4183,14 +4128,10 @@
     "fish": true
   },
   "liangmianya/dsh-whaley": {
-    "discovered_at": "2026-12-22T03:26:33+00:00",
-    "sources": [
-      "社区 · 鲸鱼",
-      "情感 · 中文",
-      "学习成长",
-      "社会 · 陪伴"
-    ],
-    "fish": true
+    "checked_at": "2026-12-22T04:08:38+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "next_check_at": "2027-01-05T04:08:38.050826+00:00"
   },
   "sjnole/dsh-whale-dream": {
     "discovered_at": "2026-12-22T03:26:33+00:00",
@@ -5309,17 +5250,6 @@
     ],
     "fish": false
   },
-  "yingning1991/dsh-pbyugujia": {
-    "discovered_at": "2026-12-22T03:26:33+00:00",
-    "sources": [
-      "社区 · B站",
-      "人格 · 英文",
-      "表达 · 语音",
-      "npm · dafeiyu",
-      "npm · 大肥鱼"
-    ],
-    "fish": true
-  },
   "angelky7/dsh-origin-bridge": {
     "discovered_at": "2026-12-22T03:26:33+00:00",
     "sources": [
@@ -5686,13 +5616,10 @@
     "fish": false
   },
   "kamasylvia/dsh-warp-prism": {
-    "discovered_at": "2026-12-22T03:26:33+00:00",
-    "sources": [
-      "人格 · 中文",
-      "人格 · 英文",
-      "npm · 大肥鱼"
-    ],
-    "fish": true
+    "checked_at": "2026-12-22T04:08:49+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "next_check_at": "2027-01-05T04:08:49.272317+00:00"
   },
   "wzn16/dsh-session-baton": {
     "discovered_at": "2026-12-22T03:26:33+00:00",
@@ -9383,15 +9310,6 @@
     "sources": [
       "npm · dafeiyu",
       "npm · 大肥鱼"
-    ],
-    "fish": true
-  },
-  "lilulj/dsh-dafeiyu-pet": {
-    "discovered_at": "2026-12-22T03:26:33+00:00",
-    "sources": [
-      "npm · dafeiyu",
-      "npm · 大肥鱼",
-      "npm · keywords:dsh-plugin 桌宠"
     ],
     "fish": true
   },
