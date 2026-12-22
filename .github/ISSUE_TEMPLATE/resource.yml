@@ -9,6 +9,18 @@ body:
       placeholder: https://github.com/owner/repo
     validations:
       required: true
+  - type: checkboxes
+    id: dimensions
+    attributes:
+      label: 涉及哪些养成维度？
+      options:
+        - label: 人格与身份
+        - label: 记忆与连续性
+        - label: 情感与状态
+        - label: 学习与成长
+        - label: 自主性与行动
+        - label: 关系与社会性
+        - label: 感知与表达
   - type: textarea
     id: evidence
     attributes:

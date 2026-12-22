@@ -54,6 +54,7 @@ class SiteTests(unittest.TestCase):
             catalog = json.loads((ROOT / "data/catalog.json").read_text())
             catalog["projects"][0]["analysis_signature"] = "changed"
             catalog["projects"][0]["description_zh"] = "<script>alert(9)</script>"
+            catalog["projects"][0]["github_description"] = "About <title> & 原文"
             catalog["projects"][1]["status"] = "hold"
             for name, value in (("catalog", catalog), ("taxonomy", TAX)):
                 (data / (name + ".json")).write_text(json.dumps(value))
@@ -72,6 +73,11 @@ class SiteTests(unittest.TestCase):
             )
             public = json.loads((out / "catalog.json").read_text())["projects"]
             self.assertNotIn(catalog["projects"][1]["id"], [p["id"] for p in public])
+            home = (out / "index.html").read_text()
+            self.assertIn("About &lt;title&gt; &amp; 原文", home)
+            self.assertIn('data-cat="agency"', home)
+            self.assertIn('data-cat="learning"', home)
+            self.assertNotIn('data-cat="growth"', home)
             pages = list(out.rglob("*.html"))
             self.assertEqual(len(pages), len(public) + 5)
             for page in pages:

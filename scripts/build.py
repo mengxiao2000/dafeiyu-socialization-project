@@ -14,7 +14,7 @@ parser.add_argument("--site-url", default=os.getenv("SITE_URL", ""))
 args = parser.parse_args()
 DATA, OUT = args.data, args.out
 base = args.site_url.rstrip("/")
-repo = os.getenv("GITHUB_REPOSITORY", "mengxiao2000/fishatlas")
+repo = os.getenv("GITHUB_REPOSITORY", "mengxiao2000/dafeiyu-socialization-lab")
 gh = "https://github.com/" + repo
 
 
@@ -128,7 +128,7 @@ def write(
     title,
     body,
     depth=0,
-    desc="大肥鱼智能体养成资源图鉴，探索人格、记忆、情感、成长、社会与表达。",
+    desc="大肥鱼智能体养成资源图鉴，探索人格、记忆、情感、学习、自主、社会与表达。",
 ):
     root = "../" * depth
     nav = "".join(
@@ -150,7 +150,7 @@ def write(
 <nav>{nav}</nav><div class="actions"><a class="saved" href="{root}index.html?saved=1" aria-label="我的收藏">{ic("bookmark")}<span>我的收藏</span></a>
 <a class="cta" href="{root}submit/index.html">{ic("plus")}提交资源</a></div></div></header>
 {body}
-<footer><div class="wrap"><div>大肥鱼社会化实验室 · Dafeiyu Socialization Lab<small>独立非官方项目。收录依据为公开文档，未经安装测试或独立安全审计。</small></div><div><a href="{root}updates/index.html">审核记录</a><a href="{root}catalog.json">公开数据</a><a href="{E(gh)}">GitHub {ic("external")}</a></div></div></footer>
+<footer><div class="wrap"><div>大肥鱼社会化实验室 · Dafeiyu Socialization Lab<small>每天更新 · 开源项目图鉴</small></div><div><a href="{root}updates/index.html">审核记录</a><a href="{root}catalog.json">公开数据</a><a href="{E(gh)}">GitHub {ic("external")}</a></div></div></footer>
 <div id="toast" role="status" hidden></div></body></html>'''
     target = OUT / rel
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -164,7 +164,7 @@ covers = {
     "scorp1o117/dsh-soul-md": "identity",
     "morgiana-v3/dsh-feed-the-seek": "affect",
     "wxy11117/dsh-memory": "memory",
-    "mochi-fish/dsh-fish": "growth",
+    "mochi-fish/dsh-fish": "learning",
     "aureth-labs/dsh-aurabot": "social",
     "chenkezhen480/dsh-world": "star",
     "cactusisland/dafeiyu": "book",
@@ -197,8 +197,13 @@ def status(x):
 def card(x):
     name, pic = cover(x)
     labels = categories(x)
+    original = x.get("github_description") or "作者尚未填写仓库简介"
+    delta = x.get("star_delta_7d")
+    since = x.get("star_window_start")
+    metric = f"{delta:+,}" if delta else ("0" if delta == 0 else "待采集")
+    period = f"自 {since[:10]} 起的星标净变化" if since else "等待下一次快照"
     words = " ".join(
-        [name, x["name"], x["repo"], x["description_zh"], x.get("focus", "")]
+        [name, original, x["repo"], x["description_zh"], x.get("focus", "")]
         + [cats[k]["label"] for k in labels]
         + [dims[k]["label"] for k in x["dimensions"]]
     )
@@ -206,10 +211,10 @@ def card(x):
     if len(labels) > 3:
         tags += f'<span class="more" title="{"、".join(cats[k]["label"] for k in labels[3:])}">+{len(labels) - 3}</span>'
     stars = f"{ic('star')}{x['stars']:,}" if x.get("stars") is not None else "待核实"
-    return f'''<article class="item" data-id="{x["id"]}" data-name="{E(name)}" data-search="{E(words)}" data-tags="{" ".join(labels)}" data-dims="{" ".join(x["dimensions"])}" data-type="{x["resource_type"]}" data-date="{E(x.get("last_checked_at") or "")}" data-stars="{x.get("stars") or 0}">
+    return f'''<article class="item" data-id="{x["id"]}" data-name="{E(name)}" data-search="{E(words)}" data-tags="{" ".join(labels)}" data-dims="{" ".join(x["dimensions"])}" data-type="{x["resource_type"]}" data-date="{E(x.get("last_checked_at") or "")}" data-stars="{x.get("stars") or 0}" data-delta="{delta if delta is not None else ""}">
 <div class="itemhead"><div class="avatar {pic}">{sprite(pic)}</div><div class="identitytext"><h3><a href="{detail(x)}">{E(name)}</a></h3><small>{E(x["repo"].split("/")[0])}</small></div>{bookmark(x)}</div>
-<p>{E(x["description_zh"])}</p><div class="tags">{tags}<span class="kind">{types[x["resource_type"]]}</span></div>
-<div class="bottom"><span title="GitHub Stars">{stars}</span><button class="compare" aria-pressed="false">{ic("plus")}对比</button></div></article>'''
+<p class="original" dir="auto">{E(original)}</p><div class="tags">{tags}<span class="kind">{types[x["resource_type"]]}</span></div>
+<div class="bottom"><span title="GitHub Stars">{stars}<em title="{E(period)}">{metric}</em></span><button class="compare" aria-pressed="false">{ic("plus")}对比</button></div></article>'''
 
 
 rank = list(covers)
@@ -246,14 +251,22 @@ sortbox = select(
     "资源排序",
     {
         "default": "默认排序",
+        "hot": "最近热门",
         "stars": "星标最多",
         "recent": "最近检查",
         "name": "名称排序",
     },
     "sort",
 )
+starts = [x["star_window_start"][:10] for x in projects if x.get("star_window_start")]
+first = min(starts) if starts else ""
+sort_note = (
+    f"按近 7 天 GitHub 星标净增量排序，增量相同时总星标高的在前。最早快照为 {first}，新收录项目从首次记录起算。"
+    if first
+    else "正在积累星标快照，暂按星标总数排序。"
+)
 body = f"""<main><section class="hero"><div class="sea"></div><div class="wrap scene">
-<div class="intro"><div class="eyebrow"><i></i>Open Source Field Guide</div>
+<div class="intro">
 <h1>大肥鱼<span>社会化实验室</span></h1>
 <p><span>从记住第一句话，到交上第一个朋友。</span><br>探索大肥鱼的养成插件与开源项目。</p>
 <label class="searchbox">{ic("search")}<input type="search" id="search" aria-label="搜索资源" placeholder="搜索仓库、功能或使用场景…"><kbd>/</kbd></label></div>
@@ -263,7 +276,7 @@ body = f"""<main><section class="hero"><div class="sea"></div><div class="wrap s
 <section id="resources"><div class="toolbar"><h2><span id="heading">全部资源</span><span id="count" aria-live="polite">{len(projects)}</span></h2>
 <button id="reset" hidden>重置筛选</button><div class="filters">{typebox}{sortbox}
 <div class="layout"><button aria-label="网格视图" data-view="grid" aria-pressed="true">{ic("grid")}</button><button aria-label="列表视图" data-view="list" aria-pressed="false">{ic("list")}</button></div></div></div>
-<div id="items">{"".join(map(card, ordered))}</div>
+<p id="hot-note" hidden>{E(sort_note)}</p><div id="items">{"".join(map(card, ordered))}</div>
 <div id="empty" hidden>{sprite("lab")}<h3></h3><button class="cta" id="clear">查看全部资源</button></div></section>
 <div class="tray" hidden><span></span><button id="show" class="cta">七维对比</button><button id="cancel" aria-label="清空对比">{ic("close")}</button></div>
 <dialog><div class="dialoghead"><h2>七维功能对比</h2><button aria-label="关闭对比">{ic("close")}</button></div><div class="scroll"><table><thead></thead><tbody>{"".join(f'<tr data-dim="{k}"><th>{v["label"]}</th></tr>' for k, v in dims.items())}</tbody></table></div><p>✓ 有文档依据　— 尚未确认</p><a href="taxonomy/index.html">了解分类方法 {ic("right")}</a></dialog>
@@ -304,10 +317,11 @@ for x in projects:
             ("审核状态", status(x)),
         ]
     )
+    tips = block("使用提示", f"<ul>{risks}</ul>") if risks else ""
     body = f"""<div class="title">{sprite(pic, "../../")}<h1>{E(name)}</h1>{bookmark(x)}</div>
     <div class="columns"><div>{block("使用场景", f"<p>{E(x['description_zh'])}</p><p class='tip'>{E(x['focus'])}</p>" + source(x["source_url"], x["repo"]))}
-    {block("文档证据", f"<p>{E(x['source_basis'])}</p><ul>{evidence}</ul>")}
-    {block("使用前须知", f"<ul>{risks}</ul><p>使用前请核对项目权限、依赖和数据存储方式。</p>")}</div>
+    {block("文档证据", f"<ul>{evidence}</ul>")}
+    {tips}</div>
     <aside>{block("七维功能档案", ds + '<p>未确认表示当前文档证据不足。</p><a href="../../taxonomy/index.html">查看分类依据 →</a>')}{block("资源信息", info)}</aside></div>"""
     write(detail(x), name, body, 2, x["description_zh"])
 refs = [
@@ -342,7 +356,7 @@ def head(pic, title):
 
 body = head("book", "分类方法") + block(
     "社会性智能体养成框架 · SACF v" + taxonomy["version"],
-    "<p>本站根据资源如何维持角色的连续性、推动成长和支持社会交互来分类。三个层次会相互影响。网站将学习与自主行动合并为「成长」，对比时仍分开显示。每个项目有一个主分类，其他有文档依据的维度也可以检索。</p><p>这套框架由本站综合设计，尚未经过系统的信度检验。</p>",
+    "<p>本站根据资源如何维持角色的连续性、推动成长和支持社会交互来分类。三个层次会相互影响。每个项目有一个主分类，也会出现在其他有文档依据的维度里。</p><p>学习看经历如何改变后续行为，自主看角色何时能自己发起行动。比如，每晚主动写日记属于自主。根据日记里的反馈调整下一次选择，则体现学习。</p>",
 )
 for layer in dict.fromkeys(d["layer"] for d in dims.values()):
     content = ""
@@ -369,9 +383,19 @@ guides = [
         ["identity", "expression"],
     ),
     (
-        "分清心情、成长与自主行动",
-        "如果你想让角色短暂地闹脾气，先看情感状态如何衰减。如果你希望它从反馈中改变习惯，查看项目是否记录反思并调整后续行为。定时写日记只说明它能自主行动。",
-        ["affect", "growth"],
+        "留意心情如何变化",
+        "同一个玩笑，角色今天和明天会作何反应？看看心情由什么事件触发，过多久会回到平常状态。",
+        ["affect"],
+    ),
+    (
+        "观察学习怎样改变选择",
+        "告诉她这次推荐的视频为什么不合口味。等下次再聊起同类内容，看看她是否用之前的反馈调整了选片习惯。",
+        ["learning"],
+    ),
+    (
+        "让她自己安排一天",
+        "试试让她按作息浏览视频、写日记或发起聊天。先了解每项活动的触发条件、频率和暂停方式。",
+        ["agency"],
     ),
     (
         "给社交设置边界",
@@ -379,7 +403,7 @@ guides = [
         ["social"],
     ),
 ]
-body = head("growth", "养成指南")
+body = head("learning", "养成指南")
 for title, desc, choices in guides:
     body += block(
         title,
@@ -426,11 +450,11 @@ body += block(
 )
 body += block(
     "审核如何进行",
-    "<p>GitHub Actions 每天北京时间 10:17 计划运行，实际启动可能延迟。每轮最多检查 35 个仓库，对最多 12 个新增或有变更的项目尝试审核。DeepSeek Flash 先按七维框架分类，再通过另一次独立请求核对证据。程序检查引用是否来自指定提交的 README。文档证据不足的项目暂缓收录，网络或模型异常时保留已有快照。</p><p>自动审核可能出错，无法验证软件的实际表现和安全性。</p>",
+    "<p>GitHub Actions 每天北京时间 10:17 计划运行，实际启动可能延迟。每天同步已收录项目的原始简介和星标。每轮最多深入检查 35 个仓库，对最多 12 个新增或有变更的项目尝试审核。DeepSeek Flash 先按七维框架分类，再通过另一次独立请求核对证据。程序检查引用是否来自指定提交的 README。文档证据不足的项目暂缓收录，网络或模型异常时保留已有快照。</p><p>审核依据为项目文档，未做安装测试。</p>",
 )
 body += block(
     "名称与插画",
-    "<p>仓库名沿用 GitHub 原始拼写。首批 24 条简介根据已核对的公开文档改写，后续项目及版本变动由模型撰写和复核。简介中的场景用于说明用法。</p><p>本站的鲸鱼娘插画由 AI 生成，借鉴社区常见的蓝发、头鳍、鲸尾和蓝白服饰。"
+    "<p>卡片展示作者在 GitHub 填写的仓库名与简介。详情页的使用场景根据公开文档编写。最近热门按近 7 天星标净增量排序，记录不足 7 天时从首次快照算起。</p><p>本站的鲸鱼娘插画由 AI 生成，借鉴社区常见的蓝发、头鳍、鲸尾和蓝白服饰。"
     + source("https://www.huxiu.com/article/4901833.html", "了解社区创作背景")
     + "</p>",
 )

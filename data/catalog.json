@@ -58,8 +58,13 @@
         "关键词检索为字面匹配，非语义向量搜索，召回受注入预算限制。",
         "默认作用域下未解析到有效人设卡时拒绝记忆读写，升级后旧配置可能被拒绝。"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:08+00:00",
+      "github_description": "Soul.md persona for DeepSeek Harness | DeepSeek Harness 人设卡插件",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-17T13:29:27Z"
     },
     {
       "github_repo_id": 1437959421,
@@ -119,8 +124,13 @@
         "研发预览版，未做正式profile整机安装与长期压力测试",
         "不同profile共用DSH_HOME时并非全盘隔离"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:23+00:00",
+      "github_description": "DSH 海马体记忆插件：跨会话记忆、遗忘曲线、回忆强化与词语联想。提供 Windows 安装器和可直接下载的发布包。",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-11-07T18:51:58Z"
     },
     {
       "github_repo_id": 1450295262,
@@ -219,8 +229,13 @@
         "需依赖 DSH、Aurabot QQ 插件、SnowLuma 网关等外部组件，兼容性未经验证",
         "记忆存档为 append-only 全量原文，涉及聊天隐私，需自行管理数据与配置安全"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:09+00:00",
+      "github_description": "大肥鱼陪伴机器人核心：分层记忆、热/冷归档、连续性、作息/精力/饥饿、低 token 看视频、桌宠截图/GIF。",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-11-08T13:18:10Z"
     },
     {
       "github_repo_id": 1439476730,
@@ -294,8 +309,13 @@
         "按单用户设计，未区分多人身份，不建议接入多人会话",
         "记忆内容依赖模型判断，可能漏记或记错"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:10+00:00",
+      "github_description": "大肥鱼饲养手册",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-11-03T09:09:57Z"
     },
     {
       "github_repo_id": 1432411549,
@@ -324,7 +344,7 @@
         "relations",
         "expression"
       ],
-      "primary_category": "growth",
+      "primary_category": "learning",
       "status": "approved",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
@@ -376,8 +396,13 @@
         "手动导出的全量备份含B站登录凭据，需避免外传。",
         "外部文本进入上下文前虽经清洗，仍存在提示注入与隐私边界风险。"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:17+00:00",
+      "github_description": "DSH插件：养一个会自己刷b站会成长的agent：不通过面板配置，通过学习诞生人格。",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-21T15:58:47Z"
     },
     {
       "github_repo_id": 1423566397,
@@ -475,8 +500,13 @@
         "账号凭据保存在本机 ~/.bili-ai/credentials.json，需自行保护本机文件安全。",
         "主动联系与公开分享受额度、安静时段和开关约束，但配置不当仍可能产生打扰或误发。"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:11+00:00",
+      "github_description": "给 DSH 装一条有日子的鱼：自己按作息刷 B 站、真看懂视频、写两本日记，把值得的 @ 你。",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-08T05:10:14Z"
     },
     {
       "github_repo_id": 1431862887,
@@ -571,8 +601,13 @@
         "桌面控制与浏览器渠道可操作本机，需依赖权限与急停机制。",
         "听歌等可选依赖可能联网下载环境与模型，占用磁盘空间。"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:12+00:00",
+      "github_description": "给TA一个完整的世界（基于液态神经网络的自演化情绪，自唤醒的主动世界线，记忆架构，配套的压缩策略，人设卡，多对外渠道，多世界实例运转等多项能力）将你的dsh改造为面向个人陪伴场景下的Personal Agent ，具体测试实验数据已公开，只给她最好的世界",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-21T11:41:37Z"
     },
     {
       "github_repo_id": 1431864297,
@@ -600,7 +635,7 @@
         "relations",
         "expression"
       ],
-      "primary_category": "growth",
+      "primary_category": "agency",
       "status": "approved",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
@@ -646,8 +681,13 @@
         "视频视觉与云端模型可能产生费用、资源消耗及识图误差。",
         "记忆迁移后不可直接降级或用旧 JSON 覆盖现役数据库。"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:18+00:00",
+      "github_description": "让大肥鱼在 DSH 中长期生活：在B站社交（多平台规划中）、生活，具有长期记忆、可塑造人格、自然好友关系、可视化桌宠（规划中）",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-22T03:36:04Z"
     },
     {
       "github_repo_id": 1449881940,
@@ -676,7 +716,7 @@
         "relations",
         "expression"
       ],
-      "primary_category": "growth",
+      "primary_category": "learning",
       "status": "approved",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
@@ -728,8 +768,13 @@
         "自主调用模型消耗 token，零花钱耗尽后停止调用。",
         "B 站凭证与 API key 存于本机，需注意本机安全。"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:19+00:00",
+      "github_description": "鱼社（dafeiyu / 大肥鱼）：点几下，就能养一条自己的大肥鱼。DSH 插件，可视化引导、一键配置，孵一条会聊天、会成长、会去 B站学习的 AI 鱼",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-11-21T04:18:13Z"
     },
     {
       "github_repo_id": 1431897471,
@@ -781,8 +826,13 @@
         "需接入 QQ、Telegram 等第三方平台，涉及平台账号与消息数据",
         "文档未说明记忆数据的存储位置与保留期限"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:13+00:00",
+      "github_description": "运行在 DeepSeek Harness 上的机器人框架：可以为机器人设定性格和声音，在 QQ、B站等平台和大家聊天。",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-22T02:39:39Z"
     },
     {
       "github_repo_id": 1430848712,
@@ -906,8 +956,13 @@
         "依赖NapCat、wechatauto、Chrome自动化等外部组件，配置复杂",
         "跨平台共享记忆可能造成隐私信息跨通道泄露"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:20+00:00",
+      "github_description": "大肥鱼·私享版 DSH 插件：dafeiyu 骨架的 brain（情绪状态机/三层记忆/风控闸门）× dsh-bili-whale 的 B站通道实现。一只按作息自己醒、看懂视频、写两本日记、把值得的 @ 你的鱼。",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-10-29T11:40:04Z"
     },
     {
       "github_repo_id": 1436937496,
@@ -966,8 +1021,13 @@
         "端口在启动时固定，修改需重启 DSH；会话需先在 DSH 中打开过。",
         "素材不单独授权二次使用，许可非 OSI 认证开源许可。"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:16+00:00",
+      "github_description": "鱼搭子：桌面小鲸鱼挂件 + DSH 插件（语音送话、陪看字幕、游戏弹幕、截图）",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-08T12:29:34Z"
     },
     {
       "github_repo_id": 1374164841,
@@ -1032,8 +1092,13 @@
         "Windows、x86、Safari/Firefox 及跨天运行尚未完成验证。",
         "角色美术与商标权利未完全确认，代码许可不代表第三方素材授权。"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:21+00:00",
+      "github_description": "🐋 DeepSeek Harness Web 宠物插件：动画陪伴、自适应输出节奏、可替换角色包与角色制作 Skill。",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-11-12T02:55:24Z"
     },
     {
       "github_repo_id": 1445282283,
@@ -1090,8 +1155,13 @@
         "情绪估计仅为回复风格参考，不应视为读心或心理诊断",
         "Edge TTS 在线模式会将回复文本发送至 Microsoft"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:21+00:00",
+      "github_description": "🐋 大肥鱼 · 情绪耳朵 — Voice + emotion-aware companion for DeepSeek Harness. Listen, understand tone, and reply with empathy.",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-11-07T05:40:29Z"
     },
     {
       "github_repo_id": 1433258217,
@@ -1120,7 +1190,7 @@
         "relations",
         "expression"
       ],
-      "primary_category": "growth",
+      "primary_category": "agency",
       "status": "approved",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
@@ -1173,8 +1243,13 @@
         "视频创作与投稿涉及外部API费用及AI生成内容声明，需人工审批。",
         "直播自动开播为实验功能，不保证无人值守可用。"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:22+00:00",
+      "github_description": "大肥鱼 · DSH 插件（去隐私版）：住在 B 站的 AI 住民——人设/记忆/情绪/关系/总线程 + 总控台 + B 站动作桥 + 视频创作与直播辅助。",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-10-26T10:43:52Z"
     },
     {
       "github_repo_id": 1502264504,
@@ -1225,8 +1300,13 @@
         "自动脱敏仅按常见格式匹配，不能替代人工检查。",
         "会话记录超过上限后删除最旧文件且无备份。"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:24+00:00",
+      "github_description": "为 Agent 提供持久的分层记忆，让 Harness 成为有记忆的 Harness。",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-22T03:15:03Z"
     },
     {
       "github_repo_id": 1493356314,
@@ -1283,8 +1363,13 @@
         "包含破甲（jailbreak）相关子插件，可能涉及绕过模型安全限制的风险。",
         "记忆与上下文压缩会改写或折叠历史内容，存在信息丢失或误判风险。"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:28+00:00",
+      "github_description": "DSH 插件工具箱（dsh-toolbox）：5 个子插件一体 —— 记忆宫殿 / 上下文观测 / 中文思考 / 破甲 / 性能体检。21 个 toolbox_* 工具、25 条 HTTP 路由、87 个配置键、7 页面板、零运行时依赖。",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-22T04:11:29Z"
     },
     {
       "github_repo_id": 1492552748,
@@ -1361,8 +1446,13 @@
         "遗忘与物理删除默认需用户确认，误用 purge 可能造成不可逆数据丢失。",
         "可选 LLM 语义层与 embedding 会出网，需显式配置并注意数据外发风险。"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:31+00:00",
+      "github_description": "太初 Taichu — append-only 的时点世界模型账本：谁在第 N 轮以为世界是什么样、欠着什么账、状态如何演化。写入须证据、时点可重放、零模型可判定，自带召回评测；DSH 插件即装即用。An append-only point-in-time world-model ledger.",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-22T02:34:50Z"
     },
     {
       "github_repo_id": 1426516789,
@@ -1414,15 +1504,20 @@
         "自动提炼仅在 agent 被释放时触发，且只读取 user/assistant 文本，不读工具调用与输出",
         "开关热重载依赖 cordis loader 内部 API，DSH 大版本升级时可能需要调整"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:35+00:00",
+      "github_description": "One settings page for DeepSeek Harness: global instructions (~/.dsh/AGENTS.md) and long-term memory.",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-22T02:45:00Z"
     },
     {
       "github_repo_id": 1300173275,
       "repo": "vshulcz/deja-vu",
       "source_url": "https://github.com/vshulcz/deja-vu",
       "version": "0.26.2",
-      "stars": 1967,
+      "stars": 1968,
       "license": "MIT",
       "archived": false,
       "last_checked_at": "2026-12-22T02:40:38+00:00",
@@ -1477,8 +1572,13 @@
         "索引本地会话日志，可能包含敏感信息；README 称凭据在索引时脱敏，但需自行验证",
         "跨机器同步与团队记忆涉及网络传输，需确认加密与访问控制"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 1,
+      "star_window_start": "2026-12-22T02:40:38+00:00",
+      "github_description": "Zero-cloud local memory for Claude Code, Codex, Cursor, OpenCode, Gemini CLI (+50 more). Indexes session logs on disk, local MCP server, sub-ms search.",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-22T02:17:16Z"
     },
     {
       "github_repo_id": 1289127532,
@@ -1515,8 +1615,13 @@
       "risk_notes": [
         "显式边与部分学习、隔离机制仍为实验性且需人工审批。"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:42+00:00",
+      "github_description": "Agent memory as normative source code",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-22T02:49:37Z"
     },
     {
       "github_repo_id": 1492858982,
@@ -1566,8 +1671,13 @@
         "需自行配置 LLM 接口与 Python 环境，插件包不含 Python 环境",
         "记忆抽取依赖外部 LLM 调用，存在费用与密钥管理风险"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:47+00:00",
+      "github_description": "本地离线记忆整理插件：空闲时增量回看 DSH 聊天记录，脱敏抽取重要信息，写入可读可审可回滚的 memory.md",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-22T02:27:36Z"
     },
     {
       "github_repo_id": 1462645663,
@@ -1626,8 +1736,13 @@
         "可接入 GitHub、Stripe、飞书、Notion 等外部应用与 MCP 服务，需自行管理密钥与数据外发范围",
         "bot 可运行命令与代码，升级后需重新确认工具权限设置"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:53+00:00",
+      "github_description": "Bots for DeepSeek Harness: Grok-style bot teams, each bot with its own persona, model, skills and memory, and a dispatcher that hands out the work.",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-22T03:44:25Z"
     },
     {
       "github_repo_id": 1466677810,
@@ -1684,8 +1799,350 @@
         "默认多进程间不实时同步，需重启客户端或开启watchExternalWrites。",
         "纠错为无上下文全量替换，词表过大可能误伤正确词。"
       ],
-      "taxonomy_version": "1.0",
-      "synopsis_source": "editorial"
+      "taxonomy_version": "1.1",
+      "synopsis_source": "editorial",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T02:40:57+00:00",
+      "github_description": "Zero-dependency, local-first Agent memory system: 4-arm recall + nebula visualization panel + MCP",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-22T01:49:13Z"
+    },
+    {
+      "github_repo_id": 1447902301,
+      "repo": "yingning1991/dsh-pbyugujia",
+      "source_url": "https://github.com/yingning1991/dsh-pbyugujia",
+      "version": null,
+      "stars": 1,
+      "github_description": "给 AI Agent 的记忆与判断骨架：事实为根、改口留痕、硬回滚、脱敏可带走（122 个文件）。",
+      "license": "MIT",
+      "archived": false,
+      "last_checked_at": "2026-12-22T04:08:18+00:00",
+      "commit": "159ac7b85bb8667be8bb754d8a14e8f9abbbafe7",
+      "readme_sha": "06fc8e61e52131d46efbb87f636b6d73bb4e1e1c",
+      "dsh_manifest": false,
+      "analysis_signature": "99a2dc51e65b5c490202d55996611181251dec9bf84304328470d69253584299",
+      "id": "yingning1991/dsh-pbyugujia",
+      "name": "dsh-pbyugujia",
+      "synopsis_source": "model",
+      "resource_type": "plugin",
+      "description_zh": "聊了两周，之前说过的话全忘了，还常把推断当成事实。装上这套骨架后，原话会存进本地库，说个关键词就能带日期捞回来；改口会留痕，账本还能证明记忆没丢没被改。",
+      "focus": "需要 Node 22+（用到 node:sqlite），数据默认放在 $DSH_HOME/pbyugujia/；若已装 dsh-core-memory 等记忆插件，两边会各注入一份记忆，建议只留一个。",
+      "dimensions": [
+        "memory",
+        "identity",
+        "learning",
+        "agency"
+      ],
+      "primary_category": "memory",
+      "status": "approved",
+      "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
+      "evidence": [
+        {
+          "url": "https://github.com/yingning1991/dsh-pbyugujia/blob/159ac7b85bb8667be8bb754d8a14e8f9abbbafe7/README.md#L44",
+          "dimension": "memory",
+          "quote": "7. **检索五步 + 搬家接续包**——原话进本地 SQLite FTS5，说个关键词就搜得回来；换窗口带一份接续包，任务、进度、下一步不丢。",
+          "note": "memory · README L44"
+        },
+        {
+          "url": "https://github.com/yingning1991/dsh-pbyugujia/blob/159ac7b85bb8667be8bb754d8a14e8f9abbbafe7/README.md#L146",
+          "dimension": "memory",
+          "quote": "7. **它会淡忘，也会被想起。** 记忆按重要度设半衰期，越重要的忘得越慢；被想起来的会往前挪、重新变亮。不是越堆越多，是自然淘汰。",
+          "note": "memory · README L146"
+        },
+        {
+          "url": "https://github.com/yingning1991/dsh-pbyugujia/blob/159ac7b85bb8667be8bb754d8a14e8f9abbbafe7/README.md#L63",
+          "dimension": "identity",
+          "quote": "- **写人格**：性格写 `SOUL.md`，事实写 `CORE.md`，临时换风格用 persona 工具。怎么问、怎么记，见 [`docs/新鱼开机引导.md`](docs/新鱼开机引导.md)。",
+          "note": "identity · README L63"
+        },
+        {
+          "url": "https://github.com/yingning1991/dsh-pbyugujia/blob/159ac7b85bb8667be8bb754d8a14e8f9abbbafe7/README.md#L145",
+          "dimension": "identity",
+          "quote": "6. **不把你养成回音。** 必记分三档写入口：约法、事实只收他的原话（不冤枉他）；「我是谁」那一档留给你自己长（不糊掉你）。**能说「我不这么看」的才是被养大的，永远说「你说得对」的只是被用旧的。**",
+          "note": "identity · README L145"
+        },
+        {
+          "url": "https://github.com/yingning1991/dsh-pbyugujia/blob/159ac7b85bb8667be8bb754d8a14e8f9abbbafe7/README.md#L46",
+          "dimension": "learning",
+          "quote": "9. **错误库与「先查现成」**——同一个坑第二次出现就进账本（症状 / 当时的决策证据 / 防法）；动手前先查本机现成解，不拿试错当答案。",
+          "note": "learning · README L46"
+        },
+        {
+          "url": "https://github.com/yingning1991/dsh-pbyugujia/blob/159ac7b85bb8667be8bb754d8a14e8f9abbbafe7/README.md#L200",
+          "dimension": "learning",
+          "quote": "| 它说「我懂了」，下一个场景照旧 | [`docs/成长怎么记.md`](docs/成长怎么记.md) |",
+          "note": "learning · README L200"
+        },
+        {
+          "url": "https://github.com/yingning1991/dsh-pbyugujia/blob/159ac7b85bb8667be8bb754d8a14e8f9abbbafe7/README.md#L39",
+          "dimension": "agency",
+          "quote": "5. **自主判定（Autonomy）**——除对外发布、花钱、删原件三条红线外，其余由 AI 自行落地，事后报账。",
+          "note": "agency · README L39"
+        }
+      ],
+      "risk_notes": [
+        "与 dsh-core-memory 等记忆插件同时开启会各注入一份记忆，造成记忆分处两地。",
+        "部分工具路径按 Android 上的 DSH 写死，换环境需要修改。",
+        "陪看等配件依赖外部字幕与简介，无字幕时功能受限。"
+      ],
+      "taxonomy_version": "1.1",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T04:08:18+00:00",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-21T12:29:00Z"
+    },
+    {
+      "github_repo_id": 1335238049,
+      "repo": "Sutera-Diffusus/dsh-whale-musume",
+      "source_url": "https://github.com/Sutera-Diffusus/dsh-whale-musume",
+      "version": "2.5.4",
+      "stars": 242,
+      "github_description": "DeepSeek Harness 桌宠：元气鲸鱼娘，45 项成就、3 个小游戏、跨端存档迁移；按工具类型切换工作姿态，桌面端与旧版 Web 双端支持（desktop pet / mascot，local-first）",
+      "license": "MIT",
+      "archived": false,
+      "last_checked_at": "2026-12-22T04:08:24+00:00",
+      "commit": "4135f08117cd68bf6af8ddbf18145ec5cc25bf50",
+      "readme_sha": "e9d40616edcbe8f1e0d1c1b92c8b7df970d57d97",
+      "dsh_manifest": true,
+      "analysis_signature": "b284d2b5b89e514a05a6d521c3515ea57a22a4362fbdf187296da67a1000f944",
+      "id": "sutera-diffusus/dsh-whale-musume",
+      "name": "dsh-whale-musume",
+      "synopsis_source": "model",
+      "resource_type": "plugin",
+      "description_zh": "写代码时，右下角会浮出一只鲸鱼娘，工具一运行她就抱起笔记本安静陪着。点她摸头、右键投喂，心情和好感度随之变化，还能攒成就、看成长日记，换电脑时导出存档带走进度。",
+      "focus": "养成数据只存在宿主 localStorage，桌面端与旧版 Web 的 origin 不同，不会自动同步，换端前需在设置里导出 JSON 或复制迁移码。",
+      "dimensions": [
+        "affect",
+        "relations",
+        "expression",
+        "memory",
+        "agency"
+      ],
+      "primary_category": "affect",
+      "status": "approved",
+      "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
+      "evidence": [
+        {
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/4135f08117cd68bf6af8ddbf18145ec5cc25bf50/README.md#L172",
+          "dimension": "affect",
+          "quote": "- **基础数值**：心情、好感度、饱食度、等级、连续签到、陪伴时长",
+          "note": "affect · README L172"
+        },
+        {
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/4135f08117cd68bf6af8ddbf18145ec5cc25bf50/README.md#L184",
+          "dimension": "affect",
+          "quote": "- **心情分层**：心情低落时温柔、高涨时元气；羁绊等级解锁专属台词",
+          "note": "affect · README L184"
+        },
+        {
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/4135f08117cd68bf6af8ddbf18145ec5cc25bf50/README.md#L175",
+          "dimension": "relations",
+          "quote": "- **羁绊等级**：Lv3 解锁新待机动作、Lv5 称号「鲸汐守护者」、Lv7 隐藏彩蛋",
+          "note": "relations · README L175"
+        },
+        {
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/4135f08117cd68bf6af8ddbf18145ec5cc25bf50/README.md#L277",
+          "dimension": "relations",
+          "quote": "| 投喂小点心 | 提升饱食度与好感度，触发吃东西立绘 |",
+          "note": "relations · README L277"
+        },
+        {
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/4135f08117cd68bf6af8ddbf18145ec5cc25bf50/README.md#L165",
+          "dimension": "expression",
+          "quote": "| 忙闲联动 | 检测到工具运行自动切「抱笔记本工作」，带淡蓝光晕与「工作中」标签 |",
+          "note": "expression · README L165"
+        },
+        {
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/4135f08117cd68bf6af8ddbf18145ec5cc25bf50/README.md#L192",
+          "dimension": "expression",
+          "quote": "- **分区点击**：头 / 肚子 / 尾巴三区独立判定，各有专属立绘、特效与台词",
+          "note": "expression · README L192"
+        },
+        {
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/4135f08117cd68bf6af8ddbf18145ec5cc25bf50/README.md#L177",
+          "dimension": "memory",
+          "quote": "- **成长日记**：按时间记录羁绊升级、成就解锁等节点，倒序显示最近 12 条",
+          "note": "memory · README L177"
+        },
+        {
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/4135f08117cd68bf6af8ddbf18145ec5cc25bf50/README.md#L311",
+          "dimension": "memory",
+          "quote": "- **导出存档**：下载一份 JSON，包含心情 / 好感度 / 饱食度 / 等级 / 签到 / 成就 / 任务 / 游戏记录 / 成长日记 / 称呼。**不含**悬浮位置、天气城市与经纬度。",
+          "note": "memory · README L311"
+        },
+        {
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/4135f08117cd68bf6af8ddbf18145ec5cc25bf50/README.md#L183",
+          "dimension": "agency",
+          "quote": "- **5–8 分钟主动闲聊**：按当前任务内容本地分类贴题，工作态绝不插嘴；深夜 23:00–5:59 不主动打扰",
+          "note": "agency · README L183"
+        },
+        {
+          "url": "https://github.com/Sutera-Diffusus/dsh-whale-musume/blob/4135f08117cd68bf6af8ddbf18145ec5cc25bf50/README.md#L186",
+          "dimension": "agency",
+          "quote": "- **主动关怀**：久坐提醒（连续忙 25 分钟）／深夜劝休息／卡住陪伴（状态停滞 8 分钟）／回来打招呼（离开超 3 分钟），两次之间至少隔 15 分钟",
+          "note": "agency · README L186"
+        }
+      ],
+      "risk_notes": [
+        "关键词感知、余额关心、台词播报、无障碍等会读取聊天内容或金额的功能默认关闭，开启前需自行确认。",
+        "填写天气城市后会向 Open-Meteo 发起外部请求，留空则零联网。",
+        "养成数据仅存于宿主 localStorage，桌面端与旧版 Web 不互通，卸载或换端前需自行导出存档。"
+      ],
+      "taxonomy_version": "1.1",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T04:08:24+00:00",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-21T10:25:38Z"
+    },
+    {
+      "github_repo_id": 1427777511,
+      "repo": "AIcivilization/dsh-her",
+      "source_url": "https://github.com/AIcivilization/dsh-her",
+      "version": "0.11.1",
+      "stars": 17,
+      "github_description": "🐳 鲸鱼娘的身体引擎：住在壁纸里、浮在桌面上、住在网页和手机里，会说话、会听、会先开口、记得你。DeepSeek Harness (dsh) 插件 · A body engine for AI desktop companions.",
+      "license": "MIT",
+      "archived": false,
+      "last_checked_at": "2026-12-22T04:08:41+00:00",
+      "commit": "0bf4faa9f88763ecf6500218fef910d8bdb68401",
+      "readme_sha": "a23763df46a634f229cbf6199f34787f45035dd2",
+      "dsh_manifest": true,
+      "analysis_signature": "f623a4a1a2083eba2726102fd712869ab5d797f3c3702284b0b9292d6afb066d",
+      "id": "aicivilization/dsh-her",
+      "name": "dsh-her",
+      "synopsis_source": "model",
+      "resource_type": "plugin",
+      "description_zh": "你回到电脑前，桌面上的鲸鱼娘会先开口说一句，夜里则安静不打扰。按住她可以摸摸头，点一下就有动作；你也能按快捷键和她语音聊天，她说话时你开口就能打断。",
+      "focus": "首次启动会打开选择页，可先跳过形象制作；看桌宠无需配置模型，聊天功能需要可用的模型。",
+      "dimensions": [
+        "expression",
+        "agency",
+        "memory",
+        "identity",
+        "relations"
+      ],
+      "primary_category": "expression",
+      "status": "approved",
+      "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
+      "evidence": [
+        {
+          "url": "https://github.com/AIcivilization/dsh-her/blob/0bf4faa9f88763ecf6500218fef910d8bdb68401/README.md#L41",
+          "dimension": "expression",
+          "quote": "- 🎙️ **语音聊天**：按一下快捷键说话，说完自动发出；她说话时你开口就能打断她。",
+          "note": "expression · README L41"
+        },
+        {
+          "url": "https://github.com/AIcivilization/dsh-her/blob/0bf4faa9f88763ecf6500218fef910d8bdb68401/README.md#L43",
+          "dimension": "expression",
+          "quote": "- 🫧 **碰她有反应**：点她马上有动作，按住是摸摸头。",
+          "note": "expression · README L43"
+        },
+        {
+          "url": "https://github.com/AIcivilization/dsh-her/blob/0bf4faa9f88763ecf6500218fef910d8bdb68401/README.md#L42",
+          "dimension": "agency",
+          "quote": "- 💬 **会先开口**：你回到电脑前、有事快到了，她会主动说一句。不吵，夜里不打扰。",
+          "note": "agency · README L42"
+        },
+        {
+          "url": "https://github.com/AIcivilization/dsh-her/blob/0bf4faa9f88763ecf6500218fef910d8bdb68401/README.md#L44",
+          "dimension": "memory",
+          "quote": "- 📒 **记得你**：你说过的事她记得，只存在你自己的电脑上。",
+          "note": "memory · README L44"
+        },
+        {
+          "url": "https://github.com/AIcivilization/dsh-her/blob/0bf4faa9f88763ecf6500218fef910d8bdb68401/README.md#L45",
+          "dimension": "identity",
+          "quote": "- 🎭 **好几个角色**：各有人设、声音和形象，粘贴一张人设卡就能开始。",
+          "note": "identity · README L45"
+        },
+        {
+          "url": "https://github.com/AIcivilization/dsh-her/blob/0bf4faa9f88763ecf6500218fef910d8bdb68401/README.md#L44",
+          "dimension": "relations",
+          "quote": "- 📒 **记得你**：你说过的事她记得，只存在你自己的电脑上。",
+          "note": "relations · README L44"
+        }
+      ],
+      "risk_notes": [
+        "设计包与演示仅限个人使用，需保留署名，未经许可不得再分发。",
+        "默认设计包封面从项目官网加载，选中并确认后才下载对应 ZIP。",
+        "桌面版会由 dsh 启动后自动下载安装，Mac 约 150 MB，Windows 约 210 MB。"
+      ],
+      "taxonomy_version": "1.1",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T04:08:41+00:00",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-12-22T00:44:45Z"
+    },
+    {
+      "github_repo_id": 1445233225,
+      "repo": "lilulj/dsh-dafeiyu-pet",
+      "source_url": "https://github.com/lilulj/dsh-dafeiyu-pet",
+      "version": "1.0.4",
+      "stars": 4,
+      "github_description": "大肥鱼桌宠：自带 104 个动作与语音的独立 DSH 插件，不依赖 dsh-dafeiyu",
+      "license": "MIT",
+      "archived": false,
+      "last_checked_at": "2026-12-22T04:08:53+00:00",
+      "commit": "57b2b577c4b1a67328ff5421ba13e471959c4d5f",
+      "readme_sha": "0844f364e9766bb9592e251537616d12973523dc",
+      "dsh_manifest": true,
+      "analysis_signature": "13c76f359de3e1175f27edf438d1fe58ace8b9ee57fa149987199010fb910aba",
+      "id": "lilulj/dsh-dafeiyu-pet",
+      "name": "dsh-dafeiyu-pet",
+      "synopsis_source": "model",
+      "resource_type": "plugin",
+      "description_zh": "你在 DSH 里思考、调用工具或出错时，桌面上的蓝色鲸鱼娘会切换对应动画，还能用右键菜单或接口播放吃喝玩乐等动作，并用本机语音开口说话。",
+      "focus": "首次启动需联网下载约 580MB 素材，国内建议开代理；若曾装过官方 dsh-dafeiyu 需先禁用，否则两者会抢 7799 控制口。",
+      "dimensions": [
+        "expression",
+        "agency"
+      ],
+      "primary_category": "expression",
+      "status": "approved",
+      "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
+      "evidence": [
+        {
+          "url": "https://github.com/lilulj/dsh-dafeiyu-pet/blob/57b2b577c4b1a67328ff5421ba13e471959c4d5f/README.md#L9",
+          "dimension": "expression",
+          "quote": "- **桌宠**：出现在桌面上，透明背景、可拖动、右键菜单、状态气泡",
+          "note": "expression · README L9"
+        },
+        {
+          "url": "https://github.com/lilulj/dsh-dafeiyu-pet/blob/57b2b577c4b1a67328ff5421ba13e471959c4d5f/README.md#L11",
+          "dimension": "expression",
+          "quote": "- **104 个动作**：吃喝、玩乐、节日、情绪、工作、特效十大类，右键「播放动作」分 11 组",
+          "note": "expression · README L11"
+        },
+        {
+          "url": "https://github.com/lilulj/dsh-dafeiyu-pet/blob/57b2b577c4b1a67328ff5421ba13e471959c4d5f/README.md#L12",
+          "dimension": "expression",
+          "quote": "- **会说话**：msedge-tts 合成，本机播放；配好 QQ 机器人还能发成语音条",
+          "note": "expression · README L12"
+        },
+        {
+          "url": "https://github.com/lilulj/dsh-dafeiyu-pet/blob/57b2b577c4b1a67328ff5421ba13e471959c4d5f/README.md#L10",
+          "dimension": "agency",
+          "quote": "- **跟随 DSH**：你在 DSH 里思考、调工具、完成、出错时，她会切对应动画",
+          "note": "agency · README L10"
+        },
+        {
+          "url": "https://github.com/lilulj/dsh-dafeiyu-pet/blob/57b2b577c4b1a67328ff5421ba13e471959c4d5f/README.md#L109",
+          "dimension": "agency",
+          "quote": "| 待机活跃度 | 活泼（12–22 秒动一下） | 嫌闹改「安静」（45–90 秒） |",
+          "note": "agency · README L109"
+        }
+      ],
+      "risk_notes": [
+        "首次启动需下载约 580MB 素材，网络不畅时可能卡住。",
+        "与官方 dsh-dafeiyu 同时启用会争抢 7799 控制口并出现两只桌宠。",
+        "config.json 以明文保存 QQ AppSecret，不应外发。",
+        "仅支持 Windows x64，本机语音播放依赖 Windows MediaPlayer。"
+      ],
+      "taxonomy_version": "1.1",
+      "star_delta_7d": 0,
+      "star_window_start": "2026-12-22T04:08:53+00:00",
+      "metadata_at": "2026-12-22T04:12:43+00:00",
+      "pushed_at": "2026-11-04T07:25:05Z"
     }
   ]
 }

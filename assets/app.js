@@ -45,6 +45,7 @@
   const search = $('#search'), type = $('#type'), sort = $('#sort');
   const params = new URLSearchParams(location.search);
   let cat = tabs.find(t => t.dataset.cat === params.get('category'))?.dataset.cat || 'all';
+  if (params.get('category') === 'growth') cat = 'learning';
   let saved = params.get('saved') === '1';
   let view = params.get('view') === 'list' ? 'list' : 'grid';
   search.value = params.get('q') || '';
@@ -57,6 +58,13 @@
     if (sort.value === 'name') sorted.sort((a,b) => a.dataset.name.localeCompare(b.dataset.name,'zh-CN'));
     if (sort.value === 'recent') sorted.sort((a,b) => b.dataset.date.localeCompare(a.dataset.date));
     if (sort.value === 'stars') sorted.sort((a,b) => b.dataset.stars - a.dataset.stars);
+    const hot = sort.value === 'hot';
+    $('#hot-note').hidden = !hot;
+    items.classList.toggle('hot', hot);
+    if (hot) sorted.sort((a,b) => {
+      const delta = el => el.dataset.delta === '' ? -Infinity : Number(el.dataset.delta);
+      return delta(b) - delta(a) || b.dataset.stars - a.dataset.stars;
+    });
     let count = 0;
     sorted.forEach((el,i) => {
       const d = el.dataset;

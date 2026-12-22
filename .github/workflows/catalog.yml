@@ -14,7 +14,7 @@ on:
     paths-ignore: ['README.md']
 
 concurrency:
-  group: fishatlas-catalog
+  group: dafeiyu-catalog
   cancel-in-progress: false
 
 permissions:
@@ -57,6 +57,11 @@ jobs:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-flash' }}
         run: python scripts/maintain.py --data /tmp/catalog-store/data --max-reviews 12 --max-inspect 35
+      - name: Refresh original descriptions and daily star counts
+        if: github.event_name != 'push' && !inputs.discovery_only
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/metadata.py /tmp/catalog-store/data
       - name: Validate and build
         env:
           SITE_URL: ${{ vars.SITE_URL }}
