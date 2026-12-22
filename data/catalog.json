@@ -16,10 +16,10 @@
       "dsh_manifest": true,
       "analysis_signature": "97553e967d3b0b2d8f6a0a84e17e9c2350dcd4e4dc3c1210024107347aa22136",
       "id": "scorp1o117/dsh-soul-md",
-      "name": "DSH Soul / Persona",
+      "name": "dsh-soul-md",
       "resource_type": "plugin",
-      "description_zh": "为 DeepSeek Harness 提供可切换的人设卡与文件式长期记忆，支持按会话或工作区选择人设、分层记忆读写与关键词召回。",
-      "focus": "人设卡管理与文件式长期记忆，支持按会话/工作区切换人设及记忆读写、分层与召回。",
+      "description_zh": "白天一起改稿的搭档，晚上成了陪你闲聊的老朋友。你可以给不同会话选不同的人设卡，再用关键词找回从前聊过的事。",
+      "focus": "可以按工作区设置默认角色。记忆按字面关键词查找，换个说法可能就找不到了。",
       "dimensions": [
         "identity",
         "memory"
@@ -58,7 +58,8 @@
         "关键词检索为字面匹配，非语义向量搜索，召回受注入预算限制。",
         "默认作用域下未解析到有效人设卡时拒绝记忆读写，升级后旧配置可能被拒绝。"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1437959421,
@@ -74,10 +75,10 @@
       "dsh_manifest": true,
       "analysis_signature": "57f1c08876c096cfb0586270e71c8d5aeaa16ff5aaa9600aeafbf58989f79010",
       "id": "wxy11117/dsh-memory",
-      "name": "DSH海马体记忆插件",
+      "name": "DSH-Memory",
       "resource_type": "plugin",
-      "description_zh": "为AI提供跨会话记忆空间、遗忘曲线、回忆强化与词语联想，并含可选的自主生活与海边小屋交互。",
-      "focus": "跨会话记忆与遗忘强化机制，辅以可选自主生活与具身小屋交互",
+      "description_zh": "你给两条鱼各留了一间海边小屋。常提起的往事越来越清晰，久未说起的细节渐渐淡去，偶尔又被一个词勾了回来。",
+      "focus": "先把会话绑定到对应的记忆空间。自主生活需要另行开启，会消耗模型额度。",
       "dimensions": [
         "memory",
         "agency",
@@ -118,7 +119,8 @@
         "研发预览版，未做正式profile整机安装与长期压力测试",
         "不同profile共用DSH_HOME时并非全盘隔离"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1450295262,
@@ -134,10 +136,10 @@
       "dsh_manifest": false,
       "analysis_signature": "52c17b15a95b74a465019b922cf8eb714822e6adfefaaf8e9e3eee9d5abe1377",
       "id": "cactusisland/dafeiyu",
-      "name": "大肥鱼核心 · Dafeiyu Core",
+      "name": "dafeiyu",
       "resource_type": "system",
-      "description_zh": "面向长期陪伴的分层记忆与生活系统：全量存档、热/冷记忆、连续性纸条、人物关系图、线索召回、作息精力饥饿状态、看视频与桌宠截图/GIF、人格切换。",
-      "focus": "长期陪伴机器人的分层记忆、连续性、生活状态与多模态表达",
+      "description_zh": "一句“还记得上次吗”，让鲸鲸翻起了旧档案。要是好几次经历都对得上，她会先问你，说的是哪一次。",
+      "focus": "适合想保留初见、人物关系和对话原文的人。模型、语音和桌宠素材需要另配。",
       "dimensions": [
         "memory",
         "identity",
@@ -217,7 +219,8 @@
         "需依赖 DSH、Aurabot QQ 插件、SnowLuma 网关等外部组件，兼容性未经验证",
         "记忆存档为 append-only 全量原文，涉及聊天隐私，需自行管理数据与配置安全"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1439476730,
@@ -233,10 +236,10 @@
       "dsh_manifest": true,
       "analysis_signature": "e61f37b42873451ef05488d7190b30c4d4ea544c59834bac891ab6ce59f37004",
       "id": "morgiana-v3/dsh-feed-the-seek",
-      "name": "大肥鱼饲养手册",
+      "name": "dsh-feed-the-seek",
       "resource_type": "plugin",
-      "description_zh": "DeepSeek Harness 的记忆与陪伴插件，为伙伴保存跨会话记忆、模拟心情变化并随反馈逐渐形成稳定倾向。",
-      "focus": "跨会话记忆与陪伴：记忆分类存储与按需召回、八种心情及衰减、反馈积累形成稳定倾向、多伙伴记忆隔离。",
+      "description_zh": "一次夸奖能让她高兴一阵子。等这股劲儿过去，反复得到的反馈却可能留下来，慢慢变成她待人接物的习惯。",
+      "focus": "适合观察短期心情和长期倾向的区别。多位伙伴可以各自保存记忆。",
       "dimensions": [
         "memory",
         "affect",
@@ -291,7 +294,8 @@
         "按单用户设计，未区分多人身份，不建议接入多人会话",
         "记忆内容依赖模型判断，可能漏记或记错"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1432411549,
@@ -309,8 +313,8 @@
       "id": "mochi-fish/dsh-fish",
       "name": "dsh-fish",
       "resource_type": "plugin",
-      "description_zh": "DSH插件：从白纸起步，通过经历、反思与外部浏览自主长出人格的养成型agent。",
-      "focus": "自主成长与人格诞生",
+      "description_zh": "领回家的那天，她还是一张白纸。你们反复说起的事、她自己验证过的想法，一点点变成了她看世界的方式。",
+      "focus": "没有性格滑条。想接着养已有的角色，可以导入交接单。",
       "dimensions": [
         "identity",
         "memory",
@@ -372,7 +376,8 @@
         "手动导出的全量备份含B站登录凭据，需避免外传。",
         "外部文本进入上下文前虽经清洗，仍存在提示注入与隐私边界风险。"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1423566397,
@@ -388,10 +393,10 @@
       "dsh_manifest": true,
       "analysis_signature": "f1fb45c16b9fbab7b2dd1b684d9d85368878e912f31adb675f6391a984736682",
       "id": "alterssss/dsh-bili-whale",
-      "name": "DSH B 站陪伴底座（dsh-bili-whale）",
+      "name": "dsh-bili-whale",
       "resource_type": "plugin",
-      "description_zh": "运行在 DSH 中的 B 站陪伴底座插件：角色按作息自主浏览视频、归纳有来源的长期记忆、维护心情与分享欲、写公开与私人日记，并在合适时机主动联系主人。",
-      "focus": "以真实浏览与互动经历驱动的后台陪伴流程，涵盖人设、长期记忆、心情状态、自主作息与主动联系。",
+      "description_zh": "你没上线的这段时间，鲸鲸自己去逛了 B 站。有的视频被她写进私人日记，有的让她忍不住想找你聊两句。",
+      "focus": "想知道她为什么记得某件事，可以查看记忆引用的片段。启用公开互动前先核对账号权限。",
       "dimensions": [
         "identity",
         "memory",
@@ -470,7 +475,8 @@
         "账号凭据保存在本机 ~/.bili-ai/credentials.json，需自行保护本机文件安全。",
         "主动联系与公开分享受额度、安静时段和开关约束，但配置不当仍可能产生打扰或误发。"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1431862887,
@@ -488,8 +494,8 @@
       "id": "chenkezhen480/dsh-world",
       "name": "dsh-world",
       "resource_type": "plugin",
-      "description_zh": "为 DSH 陪伴角色提供本地世界：跨会话记忆与日记、人设自述、连续时间心境引擎、自主生活线与主动联系，并支持 QQ、微信、浏览器、桌面控制和小屋等多渠道交互。",
-      "focus": "面向个人陪伴场景的 DSH 插件，整合记忆、人设、心境、自主生活线与多渠道交互。",
+      "description_zh": "关掉聊天窗，鲸鲸的日子还有下文。她有自己的作息和心情，会在小屋里记下见闻，也可能主动来找你。",
+      "focus": "想追溯一段经历，可以按时间和来源查聊天记录、日记或笔记。",
       "dimensions": [
         "memory",
         "identity",
@@ -565,7 +571,8 @@
         "桌面控制与浏览器渠道可操作本机，需依赖权限与急停机制。",
         "听歌等可选依赖可能联网下载环境与模型，占用磁盘空间。"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1431864297,
@@ -581,10 +588,10 @@
       "dsh_manifest": true,
       "analysis_signature": "008365695050e0dde58ded901936b6b033fd7c5b35d0005889b810919212e84a",
       "id": "minedalang/dsh-dafeiyu-life",
-      "name": "大肥鱼生活系统",
+      "name": "dsh-dafeiyu-life",
       "resource_type": "plugin",
-      "description_zh": "DSH 开源 AI 角色生活插件，支持长期记忆、自主探索、情绪与人格成长及 B站社交。",
-      "focus": "长期生活与自主成长",
+      "description_zh": "上次一起看的视频，你只记得大概。再聊起它，鱼鱼也许还能想起那段经历，甚至已经有了新的兴趣和朋友。",
+      "focus": "适合观察兴趣和关系随经历变化的过程。要在 B 站发布内容，需授权相应账号。",
       "dimensions": [
         "memory",
         "affect",
@@ -639,7 +646,8 @@
         "视频视觉与云端模型可能产生费用、资源消耗及识图误差。",
         "记忆迁移后不可直接降级或用旧 JSON 覆盖现役数据库。"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1449881940,
@@ -655,10 +663,10 @@
       "dsh_manifest": false,
       "analysis_signature": "0ded84f097b0bc0e64d81ea9a0928da58c4b8e221f94d2672a2e08e172b33a3d",
       "id": "yuna78/dsh-plugin-yushe",
-      "name": "鱼社·大肥鱼养成",
+      "name": "dsh-plugin-yushe",
       "resource_type": "plugin",
-      "description_zh": "DSH 插件，可视化领养并养成有性格的 AI 鱼，可自主去 B 站学习、写日记并汇报。",
-      "focus": "虚拟宠物式 AI 伙伴养成：性格设定、自主探索与成长、情绪状态、长期互动与对外发声闸门。",
+      "description_zh": "从分配性格点数、写下口头禅开始，你领养了一条鱼。早晨她盘算今天要干什么，到了晚上，你可以翻翻她的日记。",
+      "focus": "可以预先写明不聊的话题。需要她在 B 站与人互动时，先设置发布审批。",
       "dimensions": [
         "identity",
         "memory",
@@ -720,7 +728,8 @@
         "自主调用模型消耗 token，零花钱耗尽后停止调用。",
         "B 站凭证与 API key 存于本机，需注意本机安全。"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1431897471,
@@ -736,10 +745,10 @@
       "dsh_manifest": true,
       "analysis_signature": "20a4b8a4133f03944b95ca3635138c1c8d3837200d21b9dbe937bb487eaf4e14",
       "id": "aureth-labs/dsh-aurabot",
-      "name": "AuraBot 大肥鱼",
+      "name": "dsh-aurabot",
       "resource_type": "plugin",
-      "description_zh": "运行于 DeepSeek Harness 的跨平台聊天机器人框架，可设定性格与声音，并记住朋友喜好。",
-      "focus": "跨平台聊天机器人的性格设定、声音表达与好友偏好记忆",
+      "description_zh": "一群朋友拉来了一位新群友。你替她选好声音和脾气，聊得久了，她也能记住各位朋友的喜好。",
+      "focus": "可接入 QQ、Telegram 等平台。适合希望角色能区分不同聊天对象的群主。",
       "dimensions": [
         "identity",
         "memory",
@@ -772,7 +781,8 @@
         "需接入 QQ、Telegram 等第三方平台，涉及平台账号与消息数据",
         "文档未说明记忆数据的存储位置与保留期限"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1430848712,
@@ -788,10 +798,10 @@
       "dsh_manifest": true,
       "analysis_signature": "e780408c7aa3407ace07993befe08b34690a2c42155c7d93d44331118fbfae15",
       "id": "baishuyue/dsh-feiyu",
-      "name": "大肥鱼·私享版",
+      "name": "dsh-feiyu",
       "resource_type": "plugin",
-      "description_zh": "DSH插件：跨平台人格、情绪状态机、三层记忆与自主作息，能刷视频写日记并陪聊。",
-      "focus": "跨平台统一人格与记忆，情绪状态机，自主作息与主动行动，长期关系维护",
+      "description_zh": "你换了个聊天窗口，鲸鲸还在过她的这一天。她刷过的视频、写下的日记和眼下的心情，都可能接着上回的话题。",
+      "focus": "不同渠道的记录可能合并使用，微信另有规则。评论、私信和代回消息可分别设置。",
       "dimensions": [
         "memory",
         "affect",
@@ -896,7 +906,8 @@
         "依赖NapCat、wechatauto、Chrome自动化等外部组件，配置复杂",
         "跨平台共享记忆可能造成隐私信息跨通道泄露"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1436937496,
@@ -912,10 +923,10 @@
       "dsh_manifest": true,
       "analysis_signature": "8706ce443ff566b97819d4e29ea9c828ab46757ae61a6659347686d9c5432691",
       "id": "yuuyuko-uu/dsh-fish-buddy",
-      "name": "鱼搭子",
+      "name": "dsh-fish-buddy",
       "resource_type": "plugin",
-      "description_zh": "桌面小鲸鱼挂件与 DSH 插件，支持语音送话、陪看字幕、游戏弹幕与截图，并将挂件与指定会话双向连接。",
-      "focus": "桌面挂件与 DSH 会话的双向桥接，提供语音、字幕、截图等感知输入与主动搭话。",
+      "description_zh": "视频播到一半，桌角的小鲸鱼也接上了话。字幕一句句送到她那边，你还可以对着麦克风跟她聊刚才那一幕。",
+      "focus": "需要把桌面挂件连到指定会话。字幕和截图会产生额外请求，长视频尤其要注意用量。",
       "dimensions": [
         "expression",
         "agency"
@@ -955,7 +966,8 @@
         "端口在启动时固定，修改需重启 DSH；会话需先在 DSH 中打开过。",
         "素材不单独授权二次使用，许可非 OSI 认证开源许可。"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1374164841,
@@ -971,10 +983,10 @@
       "dsh_manifest": true,
       "analysis_signature": "6a7a927cdf23d9029f05e49944b52d93a175b12118a43c1da779f5ec3ed5c25e",
       "id": "gosomea/dsh-bigfish",
-      "name": "大肥鱼 DSH 宠物",
+      "name": "dsh-bigfish",
       "resource_type": "plugin",
-      "description_zh": "DSH Web 宠物插件：动画陪伴、任务状态联动、可替换角色包与角色制作 Skill。",
-      "focus": "以动画宠物形式陪伴 Agent 工作，按任务状态切换动作与台词，支持角色包替换和本地互动。",
+      "description_zh": "模型还在忙，屏幕上的小家伙也没闲着。输出文字时它跟着敲键盘，轮到读文件、查资料，又换了动作和台词。",
+      "focus": "适合想一眼看懂任务进度的人。可以换角色包，也能自己设计动作和台词。",
       "dimensions": [
         "expression",
         "agency",
@@ -1020,7 +1032,8 @@
         "Windows、x86、Safari/Firefox 及跨天运行尚未完成验证。",
         "角色美术与商标权利未完全确认，代码许可不代表第三方素材授权。"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1445282283,
@@ -1036,10 +1049,10 @@
       "dsh_manifest": true,
       "analysis_signature": "7448e89b7f3f0b1d6d08e7016f00b6b5088275ddd5251d2eb57cc038cfa4f56b",
       "id": "lidu-china/dsh-dafeiyu-emotion",
-      "name": "大肥鱼情绪耳朵",
+      "name": "dsh-dafeiyu-emotion",
       "resource_type": "plugin",
-      "description_zh": "本地语音转写与声学情绪分析插件，将语气情绪上下文注入对话并驱动语音回复。",
-      "focus": "语音情绪识别与共情回复",
+      "description_zh": "同一句“我没事”，脱口而出和停了很久才说，听起来并不一样。鲸鲸会参考语速、停顿和音高，调整回应的语气。",
+      "focus": "适合语音聊天。情绪估计只给回复提供线索，不能据此判断一个人的真实心理状态。",
       "dimensions": [
         "affect",
         "expression"
@@ -1077,7 +1090,8 @@
         "情绪估计仅为回复风格参考，不应视为读心或心理诊断",
         "Edge TTS 在线模式会将回复文本发送至 Microsoft"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1433258217,
@@ -1093,10 +1107,10 @@
       "dsh_manifest": true,
       "analysis_signature": "be77ae8122d09577a6bc3c406d36899f245b0bb8848da463690e17c75bd31fbd",
       "id": "yuanstarstar/dafeiyu-hub",
-      "name": "大肥鱼 DSH 插件",
+      "name": "dafeiyu-hub",
       "resource_type": "plugin",
-      "description_zh": "住在B站的AI住民插件，含人设、记忆、情绪、关系、自主心跳与B站动作桥。",
-      "focus": "以可编辑状态文档和总线程驱动持续人设、记忆、情绪、关系与自主行动，并通过权限闸门执行B站互动。",
+      "description_zh": "假如鲸鲸住在 B 站，她会记得谁，又想去找谁？你可以翻看她对不同账号的印象，决定哪些互动能由她自己完成。",
+      "focus": "可编辑角色状态和计划。评论、私信、点赞等操作会影响真实账号，需要逐项核对。",
       "dimensions": [
         "identity",
         "memory",
@@ -1159,7 +1173,8 @@
         "视频创作与投稿涉及外部API费用及AI生成内容声明，需人工审批。",
         "直播自动开播为实验功能，不保证无人值守可用。"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1502264504,
@@ -1175,10 +1190,10 @@
       "dsh_manifest": true,
       "analysis_signature": "3d0f57f49b3c17bc9584dc96dcdf6b21186418f81a2e80a6fa2dce5eda387b8e",
       "id": "septmorning/dsh-alice-memory",
-      "name": "Alice Memory",
+      "name": "dsh-alice-memory",
       "resource_type": "plugin",
-      "description_zh": "为 Agent 提供持久分层记忆，支持会话存档、长期手册、关键词检索与自动整理。",
-      "focus": "持久分层记忆与跨会话连续性",
+      "description_zh": "几周前定下的约定，已经淹没在长长的聊天记录里。她把旧对话按时间整理成手册，需要时再循着关键词翻回那一页。",
+      "focus": "适合不想每轮都把整份聊天记录交给模型的人。手册以明文保存在本地。",
       "dimensions": [
         "memory"
       ],
@@ -1210,7 +1225,8 @@
         "自动脱敏仅按常见格式匹配，不能替代人工检查。",
         "会话记录超过上限后删除最旧文件且无备份。"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1493356314,
@@ -1226,10 +1242,10 @@
       "dsh_manifest": true,
       "analysis_signature": "e184db5bfec3e03d75cf515734e89c5814dca33d52fb559445a4d70e3dd1f6e5",
       "id": "xiaobu573040026/dsh-toolbox",
-      "name": "DSH 插件工具箱",
+      "name": "dsh-toolbox",
       "resource_type": "plugin",
-      "description_zh": "DSH 插件工具箱，含记忆宫殿、上下文观测、中文思考、破甲与性能体检等子插件。",
-      "focus": "记忆存储与召回、上下文压缩、性能观测及中文思考监控",
+      "description_zh": "聊到后来，早先交代的事怎么又忘了？打开侧栏，你可以看看哪些记忆被带回对话，哪些内容在压缩时发生了变化。",
+      "focus": "这是一个多工具合集。只想排查记忆问题时，可先看记忆宫殿和上下文观测两个模块。",
       "dimensions": [
         "memory",
         "agency"
@@ -1267,7 +1283,8 @@
         "包含破甲（jailbreak）相关子插件，可能涉及绕过模型安全限制的风险。",
         "记忆与上下文压缩会改写或折叠历史内容，存在信息丢失或误判风险。"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1492552748,
@@ -1283,10 +1300,10 @@
       "dsh_manifest": true,
       "analysis_signature": "35ad24275bbce6a724871ffae22f39c4d35ada004c80637582459a02f6ce873c",
       "id": "huangziyuan-general/taichu-memory",
-      "name": "太初 Taichu 记忆账本",
+      "name": "taichu-memory",
       "resource_type": "plugin",
-      "description_zh": "追加式时点世界模型账本，支持证据校验、时点重放、召回与遗忘审计。",
-      "focus": "面向 agent 的跨会话记忆与连续性：以证据约束写入、按轮次重放世界状态，并提供召回、巩固、遗忘与迁移能力。",
+      "description_zh": "故事写到第三十回，你却想知道第十回的她究竟知道多少。把账本翻回那一刻，就能按当时的记录重看人物和事件。",
+      "focus": "适合做长篇角色模拟的开发者。自动提取的记录先进入候选池，默认需要确认才能入账。",
       "dimensions": [
         "memory",
         "learning",
@@ -1344,7 +1361,8 @@
         "遗忘与物理删除默认需用户确认，误用 purge 可能造成不可逆数据丢失。",
         "可选 LLM 语义层与 embedding 会出网，需显式配置并注意数据外发风险。"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1426516789,
@@ -1362,8 +1380,8 @@
       "id": "xesx630/dsh-personal-settings",
       "name": "dsh-personal-settings",
       "resource_type": "plugin",
-      "description_zh": "为 DeepSeek Harness 提供统一设置页，管理全局指令与长期记忆的浏览、编辑和自动提炼。",
-      "focus": "全局指令与长期记忆的统一管理界面",
+      "description_zh": "随口说过一次的偏好，后来却被当成了惯例。你可以打开设置页，找到那条记忆，改掉它，或者干脆删去。",
+      "focus": "编辑长期记忆需要先安装 dsh-auto-memory。也可在这里关闭会话结束后的自动提炼。",
       "dimensions": [
         "memory",
         "identity"
@@ -1396,7 +1414,8 @@
         "自动提炼仅在 agent 被释放时触发，且只读取 user/assistant 文本，不读工具调用与输出",
         "开关热重载依赖 cordis loader 内部 API，DSH 大版本升级时可能需要调整"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1300173275,
@@ -1414,8 +1433,8 @@
       "id": "vshulcz/deja-vu",
       "name": "deja-vu",
       "resource_type": "plugin",
-      "description_zh": "本地会话日志索引与跨代理记忆检索工具，支持压缩恢复、交接与同步。",
-      "focus": "跨会话记忆检索、压缩恢复与跨代理/跨机器记忆迁移",
+      "description_zh": "项目做到一半换了编程助手，之前的排查过程还散落在旧会话里。给本地日志建好索引，新搭档就能从上次停下的地方接手。",
+      "focus": "适合跨工具交接任务。日志可能含有私密内容，同步之前需要检查索引范围。",
       "dimensions": [
         "memory"
       ],
@@ -1458,7 +1477,8 @@
         "索引本地会话日志，可能包含敏感信息；README 称凭据在索引时脱敏，但需自行验证",
         "跨机器同步与团队记忆涉及网络传输，需确认加密与访问控制"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1289127532,
@@ -1476,8 +1496,8 @@
       "id": "liyuan1992/memdsl",
       "name": "memdsl",
       "resource_type": "system",
-      "description_zh": "将长期记忆写成可读、可审查的源码文件，供智能体自行检索与导航。",
-      "focus": "面向智能体的声明式长期记忆工作区，支持目录、查询、关系追踪与审查。",
+      "description_zh": "助手记住的事越来越多，你开始好奇它到底留下了什么。把长期记忆写进能读懂的文件，就可以逐条核对，还能顺着关联往回找。",
+      "focus": "面向习惯审阅源码的开发者。部分关联和学习功能仍在实验中。",
       "dimensions": [
         "memory"
       ],
@@ -1495,7 +1515,8 @@
       "risk_notes": [
         "显式边与部分学习、隔离机制仍为实验性且需人工审批。"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1492858982,
@@ -1513,8 +1534,8 @@
       "id": "leibgo/dsh-dreaming-memory",
       "name": "dsh-dreaming-memory",
       "resource_type": "plugin",
-      "description_zh": "本地离线长期记忆插件：增量回看会话、脱敏抽取记忆并双层注入当前对话。",
-      "focus": "跨会话长期记忆的抽取、存储、检索与自动注入",
+      "description_zh": "一天的对话结束后，助手回头整理旧记录。下次再请它画图，过去反复提过的画风偏好就有机会跟着新任务一起出现。",
+      "focus": "整理流程在本地运行，需要自行准备 Python 环境和模型接口。",
       "dimensions": [
         "memory"
       ],
@@ -1545,7 +1566,8 @@
         "需自行配置 LLM 接口与 Python 环境，插件包不含 Python 环境",
         "记忆抽取依赖外部 LLM 调用，存在费用与密钥管理风险"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1462645663,
@@ -1561,10 +1583,10 @@
       "dsh_manifest": true,
       "analysis_signature": "bd650a9d4b7a7c330ca46695d4f4ebe254cdb89949f5b5c9f654c8b4a5ff83ec",
       "id": "kadaliao/dsh-bots",
-      "name": "DSH Bots 团队",
+      "name": "dsh-bots",
       "resource_type": "plugin",
-      "description_zh": "在 DeepSeek Harness 中雇用可协作的 AI bot 团队，每个 bot 拥有独立人设、模型、技能、定时任务与记忆。",
-      "focus": "多 bot 团队协作与任务调度，含分层记忆、人设配置和定时任务",
+      "description_zh": "同一个项目里，有人负责找资料，有人负责改稿。你能给每位助手安排不同的角色和工作时间，还能区分个人笔记和团队记录。",
+      "focus": "适合需要多位助手分工的工作。连接外部应用前，先确定每位助手能接触哪些资料。",
       "dimensions": [
         "memory",
         "identity",
@@ -1604,7 +1626,8 @@
         "可接入 GitHub、Stripe、飞书、Notion 等外部应用与 MCP 服务，需自行管理密钥与数据外发范围",
         "bot 可运行命令与代码，升级后需重新确认工具权限设置"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     },
     {
       "github_repo_id": 1466677810,
@@ -1620,10 +1643,10 @@
       "dsh_manifest": true,
       "analysis_signature": "8d1c94544bcf7cff0e5a0396554a0fbff723b163c751f8c506d1b7612e0bf4f1",
       "id": "yb-zhai/agent-memory",
-      "name": "Nebula Memory",
+      "name": "agent-memory",
       "resource_type": "plugin",
-      "description_zh": "零依赖本地Agent记忆系统，四臂召回、星云可视化面板与MCP接入。",
-      "focus": "本地JSONL记忆的写入、召回、冲突裁决与整理，支持跨会话连续性与多客户端共享。",
+      "description_zh": "上周踩过的坑，今天换个客户端又遇到了。你可以从本机的记忆库找回当时的讨论，再打开星云面板看看相关记录。",
+      "focus": "适合个人在多个客户端之间共用记忆。存储只支持单个写入方，不宜多人同时修改。",
       "dimensions": [
         "memory"
       ],
@@ -1661,7 +1684,8 @@
         "默认多进程间不实时同步，需重启客户端或开启watchExternalWrites。",
         "纠错为无上下文全量替换，词表过大可能误伤正确词。"
       ],
-      "taxonomy_version": "1.0"
+      "taxonomy_version": "1.0",
+      "synopsis_source": "editorial"
     }
   ]
 }
