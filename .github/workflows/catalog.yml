@@ -1,0 +1,81 @@
+name: Cultivation catalog
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2,14 * * *'
+  push:
+    branches: [main]
+    paths-ignore: ['README.md']
+
+concurrency:
+  group: fishatlas-catalog
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  issues: read
+
+jobs:
+  build:
+    timeout-minutes: 30
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - name: Open catalog data branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          if git ls-remote --exit-code --heads origin catalog-data >/dev/null; then
+            git fetch origin catalog-data
+            git worktree add --detach /tmp/catalog-store FETCH_HEAD
+          else
+            git worktree add --detach /tmp/catalog-store HEAD
+            git -C /tmp/catalog-store switch --orphan catalog-data-local
+            mkdir -p /tmp/catalog-store/data
+            cp data/*.json /tmp/catalog-store/data/
+          fi
+          cp -f data/taxonomy.json /tmp/catalog-store/data/taxonomy.json
+      - name: Autonomous evidence review
+        if: github.event_name != 'push'
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-flash' }}
+        run: python scripts/maintain.py --data /tmp/catalog-store/data --max-reviews 12 --max-inspect 35
+      - name: Validate and build
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          python -m unittest discover -s tests
+          python scripts/build.py --data /tmp/catalog-store/data
+      - name: Save validated catalog
+        run: |
+          git -C /tmp/catalog-store config user.name 'FishAtlas catalog bot'
+          git -C /tmp/catalog-store config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git -C /tmp/catalog-store add data
+          if ! git -C /tmp/catalog-store diff --cached --quiet; then
+            git -C /tmp/catalog-store commit -m "chore: refresh evidence-backed catalog"
+            git push origin "$(git -C /tmp/catalog-store rev-parse HEAD):refs/heads/catalog-data"
+          fi
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v5

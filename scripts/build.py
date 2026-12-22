@@ -1,0 +1,443 @@
+"""Build a portable directory of static pages from a validated public snapshot."""
+
+import argparse, html, json, os, re, shutil
+from pathlib import Path
+from xml.sax.saxutils import escape as xml_escape
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+parser = argparse.ArgumentParser()
+parser.add_argument("--data", type=Path, default=ROOT / "data")
+parser.add_argument("--out", type=Path, default=ROOT / "dist")
+parser.add_argument("--site-url", default=os.getenv("SITE_URL", ""))
+args = parser.parse_args()
+DATA, OUT = args.data, args.out
+base = args.site_url.rstrip("/")
+repo = os.getenv("GITHUB_REPOSITORY", "mengxiao2000/fishatlas")
+gh = "https://github.com/" + repo
+
+
+def read(name):
+    return json.loads((DATA / name).read_text(encoding="utf8"))
+
+
+def E(v):
+    return html.escape(str(v), quote=True)
+
+
+catalog = read("catalog.json")
+taxonomy = read("taxonomy.json")
+projects = [x for x in catalog["projects"] if x["status"] in ("seed", "approved")]
+cats = {c["id"]: c for c in taxonomy["categories"]}
+dims = {d["id"]: d for d in taxonomy["dimensions"]}
+types = {
+    "plugin": "插件",
+    "system": "综合系统",
+    "template": "人设模板",
+    "guide": "教程与研究",
+}
+
+
+def validate(x):
+    if (
+        not re.fullmatch(r"[a-z0-9_.-]+/[a-z0-9_.-]+", x["id"])
+        or x["id"] != x["repo"].lower()
+    ):
+        raise ValueError("Invalid repository")
+    if not set(x["dimensions"]) <= dims.keys() or not set(
+        cats[x["primary_category"]]["dimensions"]
+    ).intersection(x["dimensions"]):
+        raise ValueError("Invalid category")
+    if x["resource_type"] not in types:
+        raise ValueError("Invalid resource type")
+    for url in [x["source_url"]] + [e["url"] for e in x["evidence"]]:
+        u = urlsplit(url)
+        if u.scheme != "https" or not (
+            u.hostname == "github.com" or (u.hostname or "").endswith(".github.io")
+        ):
+            raise ValueError("Invalid source")
+    if x["status"] == "approved" and {e["dimension"] for e in x["evidence"]} != set(
+        x["dimensions"]
+    ):
+        raise ValueError("Missing evidence")
+
+
+for x in projects:
+    validate(x)
+if not projects or len({x["id"] for x in projects}) != len(projects):
+    raise ValueError("Empty or duplicate catalog")
+
+
+def slug(x):
+    return x["id"].replace("/", "--")
+
+
+def detail(x):
+    return "p/" + slug(x) + "/index.html"
+
+
+if len(set(map(slug, projects))) != len(projects):
+    raise ValueError("Duplicate URL")
+# Remove obsolete detail pages in our own output only.
+if OUT.resolve() == (ROOT / "dist").resolve() and (OUT / "index.html").is_file():
+    for page in (OUT / "p").glob("*--*/index.html"):
+        page.unlink()
+    for filename in ("sitemap.xml", "robots.txt"):
+        (OUT / filename).unlink(missing_ok=True)
+paths = {
+    "bookmark": "M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z",
+    "plus": "M12 5v14M5 12h14",
+    "search": "M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0Zm-2 5.5 5 5",
+    "down": "m6 9 6 6 6-6",
+    "right": "M4 12h16m-6-6 6 6-6 6",
+    "back": "M20 12H4m6-6-6 6 6 6",
+    "close": "M6 6l12 12M6 18 18 6",
+    "external": "M7 17 18 6M7 6h11v11",
+    "compare": "M10 5H3v14h7zM14 5h7v14h-7z",
+    "grid": "M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z",
+    "list": "M3 5h1m4 0h13M3 12h1m4 0h13M3 19h1m4 0h13",
+    "sort": "M8 20V4L4 8m12-4v16l4-4",
+    "filter": "M3 5h18l-7 8v5l-4 2v-7z",
+    "star": "m12 2 3 6.4 7 .9-5.1 4.9 1.3 7-6.2-3.5-6.2 3.5 1.3-7L2 9.3l7-.9Z",
+    "check": "m4 12 5 5L20 6",
+    "book": "M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5Q17 3 12 6v14",
+    "copy": "M9 9h12v12H9zM5 15H3V3h12v2",
+}
+
+
+def ic(key):
+    return f'<svg class="ic {key}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{paths[key]}"/></svg>'
+
+
+def sprite(name, root=""):
+    return f'<img class="sprite" src="{root}assets/{name}.svg" alt="">'
+
+
+navs = [
+    ("index.html", "资源图鉴"),
+    ("guides/index.html", "养成指南"),
+    ("taxonomy/index.html", "分类方法"),
+    ("updates/index.html", "更新日志"),
+]
+pages = []
+
+
+def write(
+    rel,
+    title,
+    body,
+    depth=0,
+    desc="大肥鱼智能体养成资源图鉴，探索人格、记忆、情感、成长、社会与表达。",
+):
+    root = "../" * depth
+    nav = "".join(
+        f'<a {"aria-current=page" if rel == url or (depth == 2 and i == 0) else ""} href="{root + url}">{text}</a>'
+        for i, (url, text) in enumerate(navs)
+    )
+    canonical = (
+        f'<link rel="canonical" href="{E(base + "/" + rel.removesuffix("index.html"))}">'
+        if base
+        else ""
+    )
+    if depth:
+        body = f'<main class="wrap page"><a class="back" href="{root}index.html">{ic("back")} 返回图鉴</a>{body}</main>'
+    doc = f'''<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{E(title)} · 鱼谱 FishAtlas</title><meta name="description" content="{E(desc)}"><meta property="og:title" content="{E(title)} · 鱼谱 FishAtlas"><meta property="og:description" content="{E(desc)}">
+{canonical}<link rel="icon" href="{root}assets/logo.svg"><link rel="stylesheet" href="{root}assets/style.css"><script src="{root}assets/app.js" defer></script></head>
+<body><header><div class="wrap top"><a class="brand" href="{root}index.html">{sprite("logo", root)}鱼谱 <b>FishAtlas</b></a>
+<nav>{nav}</nav><div class="actions"><a class="saved" href="{root}index.html?saved=1" aria-label="我的收藏">{ic("bookmark")}<span>我的收藏</span></a>
+<a class="cta" href="{root}submit/index.html">{ic("plus")}提交资源</a></div></div></header>
+{body}
+<footer><div class="wrap"><div>鱼谱 FishAtlas · 独立非官方图鉴<small>收录依据为公开文档，未经安装测试或独立安全审计。</small></div><div><a href="{root}updates/index.html">审核记录</a><a href="{root}catalog.json">公开数据</a><a href="{E(gh)}">GitHub {ic("external")}</a></div></div></footer>
+<div id="toast" role="status" hidden></div></body></html>'''
+    target = OUT / rel
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(doc, encoding="utf8")
+    pages.append(rel)
+
+
+# Short titles and illustrations for the founding collection. New projects inherit category art.
+covers = {
+    "alterssss/dsh-bili-whale": ("B站生活鲸鱼", "logo"),
+    "scorp1o117/dsh-soul-md": ("DSH Soul · 人设卡", "identity"),
+    "morgiana-v3/dsh-feed-the-seek": ("大肥鱼饲养手册", "affect"),
+    "wxy11117/dsh-memory": ("大肥鱼的记忆", "memory"),
+    "mochi-fish/dsh-fish": ("大肥鱼 · dsh-fish", "growth"),
+    "aureth-labs/dsh-aurabot": ("AuraBot · 大肥鱼", "social"),
+    "chenkezhen480/dsh-world": ("给鲸鲸一个世界", "star"),
+    "cactusisland/dafeiyu": ("Dafeiyu Core", "book"),
+    "lidu-china/dsh-dafeiyu-emotion": ("大肥鱼情绪耳朵", "expression"),
+    "yuanstarstar/dafeiyu-hub": ("大肥鱼 Hub", "logo"),
+}
+
+
+def cover(x):
+    return covers.get(x["id"], (x["name"], x["primary_category"]))
+
+
+def categories(x):
+    first = x["primary_category"]
+    return [first] + [
+        k
+        for k, v in cats.items()
+        if k != first and set(v["dimensions"]).intersection(x["dimensions"])
+    ]
+
+
+def bookmark(x):
+    return f'<button type="button" class="save" data-save="{x["id"]}" aria-label="收藏 {E(cover(x)[0])}" aria-pressed="false">{ic("bookmark")}</button>'
+
+
+def status(x):
+    return "文档双审通过" if x["status"] == "approved" else "初始收录，待复核"
+
+
+def card(x):
+    name, pic = cover(x)
+    labels = categories(x)
+    words = " ".join(
+        [name, x["name"], x["repo"], x["description_zh"], x.get("focus", "")]
+        + [cats[k]["label"] for k in labels]
+        + [dims[k]["label"] for k in x["dimensions"]]
+    )
+    tags = "".join(
+        f'<span class="tag {k}">{cats[k]["label"]}</span>' for k in labels[:3]
+    )
+    if len(labels) > 3:
+        tags += f'<span class="more" title="{"、".join(cats[k]["label"] for k in labels[3:])}">+{len(labels) - 3}</span>'
+    stars = f"{ic('star')}{x['stars']:,}" if x.get("stars") is not None else "待核实"
+    return f'''<article class="item" data-id="{x["id"]}" data-name="{E(name)}" data-search="{E(words)}" data-tags="{" ".join(labels)}" data-dims="{" ".join(x["dimensions"])}" data-type="{x["resource_type"]}" data-date="{E(x.get("last_checked_at") or "")}" data-stars="{x.get("stars") or 0}">
+<div class="itemhead"><div class="avatar {pic}">{sprite(pic)}</div><div class="identitytext"><h3><a href="{detail(x)}">{E(name)}</a></h3><small>{E(x["repo"])}</small></div>{bookmark(x)}</div>
+<p>{E(x["description_zh"])}</p><div class="tags">{tags}<span class="kind">{types[x["resource_type"]]}</span></div>
+<div class="bottom"><span title="GitHub Stars">{stars}</span><button class="compare" aria-pressed="false">{ic("plus")}对比</button></div></article>'''
+
+
+rank = list(covers)
+ordered = sorted(projects, key=lambda x: rank.index(x["id"]) if x["id"] in rank else 99)
+tabs = "".join(
+    f'<button data-cat="{k}" aria-pressed="{str(k == "all").lower()}">{sprite(k)}{v["label"]}</button>'
+    for k, v in {"all": {"label": "全部"}, **cats}.items()
+)
+
+
+def select(key, label, options, icon):
+    return (
+        f'<label class="select">{ic(icon)}<select id="{key}" aria-label="{label}">'
+        + "".join(f'<option value="{k}">{v}</option>' for k, v in options.items())
+        + f"</select>{ic('down')}</label>"
+    )
+
+
+typebox = select(
+    "type",
+    "资源类型",
+    {
+        "all": "全部类型",
+        **{
+            k: v
+            for k, v in types.items()
+            if any(x["resource_type"] == k for x in projects)
+        },
+    },
+    "filter",
+)
+sortbox = select(
+    "sort",
+    "资源排序",
+    {
+        "default": "默认排序",
+        "stars": "星标最多",
+        "recent": "最近检查",
+        "name": "名称排序",
+    },
+    "sort",
+)
+body = f"""<main><section class="hero"><div class="sea"></div><div class="wrap scene">
+<div class="intro"><h1>大肥鱼养成图鉴<i class="spark"></i></h1>
+<p>探索智能体的人格、记忆、<wbr>情感、成长、社会与表达</p>
+<label class="searchbox">{ic("search")}<input type="search" id="search" aria-label="搜索资源" placeholder="搜索资源名称、功能或仓库…"><kbd>/</kbd></label></div>
+<div class="pod" aria-hidden="true"><i class="spark"></i><i class="spark"></i><i class="spark"></i><img src="assets/spout.svg" class="spout" alt=""><img src="assets/whale.svg" alt="" class="whale"></div>
+</div></section>
+<div class="wrap catalog"><div class="tabs" aria-label="功能分类">{tabs}</div>
+<section id="resources"><div class="toolbar"><h2><span id="heading">全部资源</span><span id="count" aria-live="polite">{len(projects)}</span></h2>
+<button id="reset" hidden>重置筛选</button><div class="filters">{typebox}{sortbox}
+<div class="layout"><button aria-label="网格视图" data-view="grid" aria-pressed="true">{ic("grid")}</button><button aria-label="列表视图" data-view="list" aria-pressed="false">{ic("list")}</button></div></div></div>
+<div id="items">{"".join(map(card, ordered))}</div>
+<div id="empty" hidden>{sprite("logo")}<h3></h3><button class="cta" id="clear">查看全部资源</button></div></section>
+<div class="tray" hidden><span></span><button id="show" class="cta">七维对比</button><button id="cancel" aria-label="清空对比">{ic("close")}</button></div>
+<dialog><div class="dialoghead"><h2>七维功能对比</h2><button aria-label="关闭对比">{ic("close")}</button></div><div class="scroll"><table><thead></thead><tbody>{"".join(f'<tr data-dim="{k}"><th>{v["label"]}</th></tr>' for k, v in dims.items())}</tbody></table></div><p>✓ 有文档依据　— 尚未确认</p><a href="taxonomy/index.html">了解分类方法 {ic("right")}</a></dialog>
+</div></main>"""
+write("index.html", "大肥鱼养成图鉴", body)
+
+
+def source(url, text):
+    return f'<a target="_blank" rel="noopener noreferrer" href="{E(url)}">{E(text)} {ic("external")}</a>'
+
+
+def block(title, body):
+    return f'<section class="panel"><h2>{E(title)}</h2>{body}</section>'
+
+
+for x in projects:
+    name, pic = cover(x)
+    ds = "".join(
+        f'<div class="row"><span>{v["label"]}</span>'
+        + ("<b>有文档依据</b>" if k in x["dimensions"] else "未确认")
+        + "</div>"
+        for k, v in dims.items()
+    )
+    evidence = "".join(
+        f"<li>{source(e['url'], dims[e['dimension']]['label'] + ' · ' + e['note'].split(' · ')[-1] if 'dimension' in e else e['note'])}<blockquote>{E(e.get('quote', ''))}</blockquote></li>"
+        for e in x["evidence"]
+    )
+    risks = "".join(f"<li>{E(r)}</li>" for r in x.get("risk_notes", []))
+    info = "".join(
+        f'<div class="row"><span>{k}</span>{E(v if v is not None else "未核实")}</div>'
+        for k, v in [
+            ("资源类型", types[x["resource_type"]]),
+            ("主分类", cats[x["primary_category"]]["label"]),
+            ("清单版本", x.get("version")),
+            ("GitHub Stars", x.get("stars")),
+            ("许可证", x.get("license")),
+            ("检查日期", (x.get("last_checked_at") or "")[:10]),
+            ("审核状态", status(x)),
+        ]
+    )
+    body = f"""<div class="title">{sprite(pic, "../../")}<h1>{E(name)}</h1>{bookmark(x)}</div>
+    <div class="columns"><div>{block(x["name"], f"<p>{E(x['description_zh'])}</p><p>{E(x['focus'])}</p>" + source(x["source_url"], x["repo"]))}
+    {block("文档证据", f"<p>{E(x['source_basis'])}</p><ul>{evidence}</ul>")}
+    {block("使用前须知", f"<ul>{risks}</ul><p>使用前请核对项目权限、依赖和数据存储方式。</p>")}</div>
+    <aside>{block("七维功能档案", ds + '<p>未确认表示当前文档证据不足。</p><a href="../../taxonomy/index.html">查看分类依据 →</a>')}{block("资源信息", info)}</aside></div>"""
+    write(detail(x), name, body, 2, x["description_zh"])
+refs = [
+    ("Park et al. (2023) · Generative Agents", "https://arxiv.org/abs/2304.03442"),
+    (
+        "Wang et al. (2024) · Autonomous Agents Survey",
+        "https://doi.org/10.1007/s11704-024-40231-1",
+    ),
+    (
+        "Tseng et al. (2024) · Two Tales of Persona",
+        "https://aclanthology.org/2024.findings-emnlp.969/",
+    ),
+    (
+        "Hu et al. (2025) · Memory in the Age of AI Agents",
+        "https://arxiv.org/abs/2512.13564",
+    ),
+    (
+        "Guzman & Lewis (2020) · Human–Machine Communication",
+        "https://doi.org/10.1177/1461444819858691",
+    ),
+    ("Zhou et al. (2024) · SOTOPIA", "https://arxiv.org/abs/2310.11667"),
+    (
+        "Nickerson et al. (2013) · Taxonomy Development",
+        "https://doi.org/10.1057/ejis.2012.26",
+    ),
+]
+
+
+def head(pic, title):
+    return f'<div class="title">{sprite(pic, "../")}<h1>{title}</h1></div>'
+
+
+body = head("book", "分类方法") + block(
+    "社会性智能体养成框架 · SACF v" + taxonomy["version"],
+    "<p>鱼谱根据资源如何维持角色的连续性、推动成长和支持社会交互来分类。三个层次会相互影响。网站将学习与自主行动合并为「成长」，对比时仍分开显示。每个项目有一个主分类，其他有文档依据的维度也可以检索。</p><p>这套框架由鱼谱综合设计，尚未经过系统的信度检验。</p>",
+)
+for layer in dict.fromkeys(d["layer"] for d in dims.values()):
+    content = ""
+    for key, d in dims.items():
+        if d["layer"] != layer:
+            continue
+        cat = next(k for k, v in cats.items() if key in v["dimensions"])
+        content += f'<h3><a href="../index.html?category={cat}">{sprite(cat, "../")}{d["label"]} {ic("right")}</a></h3><p>{E(d["definition"].replace("；", "。"))}</p>'
+    body += block(layer, content)
+body += block(
+    "延伸阅读",
+    "<ul>" + "".join(f"<li>{source(url, name)}</li>" for name, url in refs) + "</ul>",
+)
+write("taxonomy/index.html", "分类方法", body, 1)
+guides = [
+    (
+        "让它记住上次聊过的事",
+        "先用虚构信息做一次跨会话测试。告诉角色一个偏好，新开会话后观察它能否在相关话题中主动想起。修改这条偏好，再看旧记录会不会被覆盖。安装前查清记忆存在哪里，能否导出和删除。",
+        ["memory"],
+    ),
+    (
+        "让角色保持自己的说话方式",
+        "选一张人设卡，写清称呼、语气和交流边界。分别在闲聊和任务场景里观察它如何回应。更换工作区后再试一次，检查角色设置是否隔离。",
+        ["identity", "expression"],
+    ),
+    (
+        "分清心情、成长与自主行动",
+        "如果你想让角色短暂地闹脾气，先看情感状态如何衰减。如果你希望它从反馈中改变习惯，查看项目是否记录反思并调整后续行为。定时写日记只说明它能自主行动。",
+        ["affect", "growth"],
+    ),
+    (
+        "给社交设置边界",
+        "先在测试会话中确认角色能区分不同对象。启用群聊前，检查私聊记忆是否隔离，主动消息是否需要确认，并保留一键停止外发的方式。",
+        ["social"],
+    ),
+]
+body = head("growth", "养成指南")
+for title, desc, choices in guides:
+    body += block(
+        title,
+        f"<p>{desc}</p>"
+        + "".join(
+            f'<a class="guide" href="../index.html?category={key}">{sprite(key, "../")}浏览{cats[key]["label"]}资源 {ic("right")}</a>'
+            for key in choices
+        ),
+    )
+write("guides/index.html", "养成指南", body, 1)
+run = read("last-run.json") if (DATA / "last-run.json").exists() else None
+approved = sum(x["status"] == "approved" for x in projects)
+body = head("memory", "更新日志") + block(
+    "目录快照 · " + catalog["updated_at"],
+    f'<p>当前公开 {len(projects)} 个资源，其中 {approved} 个通过文档双审，{len(projects) - approved} 个等待复核。</p><a href="../catalog.json">查看公开 JSON 数据 →</a>',
+)
+if run:
+    body += block(
+        "最近一次维护",
+        f"<p>{E(run['completed_at'].replace('T', ' ').split('+')[0])} UTC</p><p>检查 {run['inspected']} 项，尝试审核 {run['reviewed']} 项，更新记录 {run['changed']} 项，遇错暂缓 {run['deferred_errors']} 项。更新包括星标和检查时间等元数据变更。</p>"
+        + source(gh + "/actions/workflows/catalog.yml", "运行记录")
+        + "　"
+        + source(gh + "/commits/catalog-data/", "历次数据变更"),
+    )
+body += block(
+    "审核如何进行",
+    "<p>计划每 12 小时检索公开项目和投稿。模型先按七维框架分类，再由同一模型在独立请求中核对证据。程序检查引用是否来自指定提交的 README。文档证据不足的项目暂缓收录，网络或模型异常时保留已有快照。</p><p>自动审核可能出错，无法验证软件的实际表现和安全性。</p>",
+)
+write("updates/index.html", "更新日志", body, 1)
+body = (
+    head("social", "提交资源")
+    + block(
+        "推荐开源项目",
+        '<p>欢迎推荐与大肥鱼智能体养成相关的公开 GitHub 仓库。请写明它支持哪些养成功能，并附上 README 中的相关段落。自动审核只读取仓库的公开内容。</p><p>投稿会公开显示，请勿提交密钥、聊天记录或个人资料。提交后，项目会进入待核查队列。</p><a class="cta" href="'
+        + E(gh)
+        + '/issues/new?template=resource.yml">前往 GitHub 投稿 '
+        + ic("external")
+        + "</a>",
+    )
+    + block(
+        "反馈纠错",
+        "<p>发现描述错误、链接失效或需要申请移除时，请附上鱼谱详情页和相关公开依据。</p>"
+        + source(gh + "/issues/new", "提交纠错"),
+    )
+)
+write("submit/index.html", "提交资源", body, 1)
+shutil.copytree(ROOT / "assets", OUT / "assets", dirs_exist_ok=True)
+(OUT / "catalog.json").write_text(
+    json.dumps({**catalog, "projects": projects}, ensure_ascii=False, indent=2)
+)
+if base:
+    urls = [base + "/" + x.removesuffix("index.html") for x in pages]
+    (OUT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+        + "".join("<url><loc>" + xml_escape(u) + "</loc></url>" for u in urls)
+        + "</urlset>"
+    )
+    (OUT / "robots.txt").write_text(
+        "User-agent: *\nAllow: /\nSitemap: " + base + "/sitemap.xml\n"
+    )
+print(f"Built {len(pages)} HTML pages with {len(projects)} public resources.")

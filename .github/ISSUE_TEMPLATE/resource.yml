@@ -1,0 +1,18 @@
+name: 推荐养成资源
+description: 提交公开仓库，供 Agent 核查。
+labels: ["resource-submission"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub 仓库 URL
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 相关功能与公开证据
+      description: 不要填写私有记忆、聊天原文、凭证或个人资料。
+    validations:
+      required: true
