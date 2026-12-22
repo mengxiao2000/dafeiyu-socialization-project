@@ -173,12 +173,12 @@ def write(
     doc = f'''<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 {head_tags}
-<link rel="icon" href="{root}assets/lab.svg"><link rel="stylesheet" href="{root}assets/style.css?v=4"><script src="{root}assets/app.js?v=4" defer></script></head>
-<body><header><div class="wrap top"><a class="brand" href="{root}index.html">{sprite("lab", root)}<b>Dafeiyu <span>Socialization Lab</span></b></a>
+<link rel="icon" href="{root}assets/lab.svg"><link rel="stylesheet" href="{root}assets/style.css?v=5"><script src="{root}assets/app.js?v=5" defer></script></head>
+<body><header><div class="wrap top"><a class="brand" href="{root}index.html">{sprite("lab", root)}<b>Dafeiyu <span>Socialization Project</span></b></a>
 <nav>{nav}</nav><div class="actions"><a class="saved" href="{root}index.html?saved=1" aria-label="我的收藏">{ic("bookmark")}<span>我的收藏</span></a>
 <a class="cta" href="{root}submit/index.html">{ic("plus")}提交资源</a></div></div></header>
 {body}
-<footer><div class="wrap"><div>大肥鱼社会化实验室 · Dafeiyu Socialization Lab<small>每天更新 · 开源项目图鉴</small></div><div><a href="{root}updates/index.html">审核记录</a><a href="{root}topics/index.html">养成专题</a><a href="{root}catalog.json">公开数据</a><a href="{E(gh)}">GitHub {ic("external")}</a></div></div></footer>
+<footer><div class="wrap"><div>大肥鱼社会化计划 · Dafeiyu Socialization Project<small>每天更新 · <a href="{root}updates/index.html#art">插画署名与许可</a></small></div><div><a href="{root}updates/index.html">审核记录</a><a href="{root}topics/index.html">养成专题</a><a href="{root}catalog.json">公开数据</a><a href="{E(gh)}">GitHub {ic("external")}</a></div></div></footer>
 <div id="toast" role="status" hidden></div></body></html>'''
     target = OUT / rel
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -289,14 +289,28 @@ sort_note = (
     if first
     else "正在积累星标快照，暂按星标总数排序。"
 )
-body = f"""<main><section class="hero"><div class="sea"></div><div class="wrap scene">
+body = f"""<main><section class="hero" aria-labelledby="project-name">
+<div class="sea" aria-hidden="true"><div class="surf"></div></div>
+<div class="wrap scene">
 <div class="intro">
-<h1>大肥鱼<span>社会化实验室</span></h1>
-<p><span>从记住第一句话，到交上第一个朋友。</span><br>探索大肥鱼的养成插件与开源项目。</p>
+<h1 id="project-name">大肥鱼<span>社会化计划</span></h1>
+<p>从记住第一句话，到交上第一个朋友。<br><span>探索大肥鱼的养成插件与开源项目。</span></p>
+</div>
+<div class="finder">
 <label class="searchbox">{ic("search")}<input type="search" id="search" aria-label="搜索资源" placeholder="想让她做什么？也可以搜仓库名" aria-describedby="search-help"><kbd>/</kbd></label>
 <div class="examples" aria-label="搜索示例"><span>试试</span><button>主动找我聊天</button><button>记住我的喜好</button><button>写日记</button></div>
 <span id="search-help" class="visually-hidden">可输入仓库名、GitHub 链接或常见养成场景。用空格组合多个条件。</span></div>
-<div class="pod"><img class="whale" src="assets/whale-researcher.webp" alt="鲸鱼娘用放大镜观察小鲸鱼，面前摊着一本观察笔记" width="1536" height="1024" fetchpriority="high"></div>
+<div class="pod">
+<div class="drift" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><b></b><b></b><b></b><b></b></div>
+<img class="whale" src="assets/friendship.webp" alt="一只蓝色大肥鱼游出水面，变成好奇的鲸鱼娘，学着记日记，最后和新朋友击掌" width="1983" height="793" fetchpriority="high">
+<div class="journey" role="group" aria-label="跟着大肥鱼逛养成专题">
+<a href="topics/start/index.html" aria-label="初次见面，打开养成入门"><span>初次见面</span></a>
+<a href="topics/life/index.html" aria-label="探索世界，打开自主生活专题"><span>探索世界</span></a>
+<a href="topics/memory/index.html" aria-label="记住日常，打开长期记忆专题"><span>记住日常</span></a>
+<a href="topics/chat/index.html" aria-label="交个朋友，打开主动聊天专题"><span>交个朋友</span></a>
+</div>
+</div>
+<button type="button" class="motion" hidden aria-label="暂停动效" title="暂停动效"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M5 4h3v12H5zm7 0h3v12h-3z"/><path d="M6 3.5V16.5L16 10Z"/></svg></button>
 </div></section>
 <div class="wrap catalog"><div class="tabs" aria-label="功能分类">{tabs}</div>
 <section id="resources"><div class="toolbar"><h2><span id="heading">全部资源</span><span id="count" aria-live="polite">{len(projects)}</span></h2>
@@ -380,6 +394,7 @@ for n in range(1, total + 1):
     section = ordered[(n - 1) * SIZE : n * SIZE]
     landing = (
         body.replace('src="assets/', f'src="{root}assets/')
+        .replace('href="topics/', f'href="{root}topics/')
         .replace('href="taxonomy/', f'href="{root}taxonomy/')
         .replace(
             'id="items"',
@@ -726,11 +741,29 @@ body += block(
     "审核如何进行",
     "<p>GitHub Actions 每天北京时间 10:17 计划运行，实际启动可能延迟。每天同步已收录项目的原始简介和星标。日常每轮最多检查 80 个仓库，最多审核 50 个项目。每月将已有项目分摊到每日额度内复核。DeepSeek Flash 分别核实项目是否实现了大肥鱼等社区角色或支持 DSH，以及能否提供具体的角色养成体验。只在致谢里出现相关名称的项目不收录。通过后，再按七维框架分类，最后通过独立请求复核准入和分类证据。程序检查引用是否来自指定提交的 README。文档证据不足的项目暂缓收录，网络或模型异常时保留已有快照。</p><p>审核依据为项目文档，未做安装测试。</p>",
 )
-body += block(
-    "名称与插画",
-    "<p>卡片展示作者在 GitHub 填写的仓库名与简介。详情页的使用场景根据公开文档编写。最近热门按近 7 天星标净增量排序，记录不足 7 天时从首次快照算起。</p><p>本站的鲸鱼娘插画由 AI 生成，借鉴社区常见的蓝发、头鳍、鲸尾和蓝白服饰。"
-    + source("https://www.huxiu.com/article/4901833.html", "了解社区创作背景")
-    + "</p>",
+body += '<section class="panel" id="art"><h2>插画与角色设定</h2>' + (
+    "<p>《大肥鱼交朋友》画的是一只小鲸鱼从初识世界、记下日常到结交朋友的过程。本站使用 AI 辅助改编，新增成长阶段、水手服造型、动作与场景。</p><p>"
+    + source("https://space.bilibili.com/4456176", "上善无形")
+    + " 创作了鲸鱼娘原始形象，"
+    + source("https://www.pixiv.net/artworks/148186519", "ZipZipPipe")
+    + " 加入 DeepSeek 元素，"
+    + source("https://github.com/YunYueSama/codex-deepseek-pet", "YunYueSama")
+    + " 提供 Q 版设定参考。封面参考了 "
+    + source(
+        "https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/7e7a888845877b30314d36a7f274dc3bd6f330b1/images/base-six-views.png",
+        "xiaoweigen 的基础六视图",
+    )
+    + "。</p><p>封面、分享图和项目介绍头图按 "
+    + source(
+        "https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans",
+        "CC BY-NC-SA 4.0",
+    )
+    + " 共享，使用时请署名，仅限非商业用途，改编作品以相同方式共享。</p>"
+    + source(
+        "https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/7e7a888845877b30314d36a7f274dc3bd6f330b1/NOTICE.md",
+        "完整署名与来源",
+    )
+    + "</section>"
 )
 write("updates/index.html", "更新日志", body, 1)
 body = (

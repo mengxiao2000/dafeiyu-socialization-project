@@ -21,8 +21,11 @@ class Links(HTMLParser):
     def __init__(self):
         super().__init__()
         self.urls = []
+        self.headings = 0
 
     def handle_starttag(self, tag, attrs):
+        if tag == "h1":
+            self.headings += 1
         for key, value in attrs:
             if key in ("href", "src") and not urlsplit(value).scheme:
                 self.urls.append(urlsplit(value).path)
@@ -129,10 +132,17 @@ class SiteTests(unittest.TestCase):
             )
             self.assertLess(len(home.encode()), 160000)
             self.assertTrue((out / "assets/share.jpg").is_file())
+            self.assertTrue((out / "assets/friendship.webp").is_file())
+            self.assertIn('class="journey"', home)
+            for topic in ("start", "life", "memory", "chat"):
+                self.assertIn(f'href="topics/{topic}/index.html"', home)
+            self.assertIn("CC BY-NC-SA 4.0", (out / "updates/index.html").read_text())
             for page in pages:
                 doc = page.read_text()
                 self.assertNotIn("<script>alert(9)", doc)
                 title = re.search(r"<title>(.*?)</title>", doc)[1]
+                self.assertIn("大肥鱼社会化计划", title)
+                self.assertIn("Dafeiyu Socialization Project", doc)
                 self.assertNotIn(title, titles)
                 titles.add(title)
                 ld = json.loads(
@@ -143,12 +153,12 @@ class SiteTests(unittest.TestCase):
                 canonical.add(re.search(r'<link rel="canonical" href="(.*?)"', doc)[1])
                 self.assertIn(ld["url"], canonical)
                 self.assertIn('property="og:image"', doc)
-                self.assertEqual(doc.count("<h1>"), 1)
                 ids = re.findall('class="item" data-id="(.*?)"', doc)
                 self.assertLessEqual(len(ids), SIZE)
                 cards.extend(ids)
                 parser = Links()
                 parser.feed(doc)
+                self.assertEqual(parser.headings, 1)
                 for url in parser.urls:
                     dest = (page.parent / url).resolve()
                     self.assertTrue(out in dest.parents and dest.is_file(), (page, url))

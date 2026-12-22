@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 360" fill="#fff">
+ <defs>
+  <path id="cloud" d="M0 56Q3 38 21 39C22 26 33 21 43 24C50 -8 100 -8 106 26Q130 23 134 41Q158 39 163 56Q108 60 0 56Z"/>
+  <path id="shine" d="M0 -10Q1 -1 10 0Q1 1 0 10Q-1 1 -10 0Q-1 -1 0 -10"/>
+ </defs>
+ <use href="#cloud" x="21" y="60" opacity=".5"/><use href="#cloud" transform="translate(788 42)scale(.68)" opacity=".66"/>
+ <use href="#cloud" transform="translate(1359 116)scale(1.55)" opacity=".48"/>
+ <use href="#cloud" transform="translate(1165 110)scale(.66)" opacity=".56"/>
+ <use href="#shine" x="183" y="178"/><use href="#shine" x="914" y="98"/><use href="#shine" x="1470" y="63"/>
+ <path d="M0 269 Q120 212 266 272T570 291Q739 239 860 260T1150 263T1410 229T1600 190V360H0" fill="#8fd7fa" opacity=".35"/>
+ <path d="M0 285Q145 240 291 293T624 294T986 280T1274 286T1600 233V360H0" opacity=".45"/>
+ <g stroke="#fff" stroke-width="2" fill="none" opacity=".75">
+  <path d="M720 164 Q800 78 897 164T1120 88" stroke-dasharray="5 8" stroke-linecap="round"/>
+  <circle cx="134" cy="254" r="9"/><circle cx="148" cy="230" r="4"/><circle cx="1470" cy="123" r="9"/>
+ </g>
+</svg>

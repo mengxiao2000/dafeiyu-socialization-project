@@ -74,7 +74,7 @@ jobs:
           python scripts/build.py --data /tmp/catalog-store/data
       - name: Save validated catalog
         run: |
-          git -C /tmp/catalog-store config user.name 'Dafeiyu Socialization Lab'
+          git -C /tmp/catalog-store config user.name 'Dafeiyu Socialization Project'
           git -C /tmp/catalog-store config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git -C /tmp/catalog-store add data
           if ! git -C /tmp/catalog-store diff --cached --quiet; then

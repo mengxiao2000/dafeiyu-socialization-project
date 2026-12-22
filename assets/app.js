@@ -43,6 +43,22 @@
     }
   });
   if (!$('#items')) return;
+  const hero=$('.hero'), motion=$('.motion');
+  const motionKey='dafeiyu:pause-effects';
+  function setPaused(paused) {
+    hero.classList.toggle('still',paused);
+    motion.title=paused?'播放动效':'暂停动效';
+    motion.setAttribute('aria-label',motion.title);
+    motion.hidden=false;
+  }
+  let paused=false;
+  try { paused=localStorage.getItem(motionKey)==='1'; } catch {}
+  setPaused(paused);
+  motion.onclick=()=>{
+    paused=!paused;
+    setPaused(paused);
+    try { localStorage.setItem(motionKey,paused?'1':'0'); } catch {}
+  };
   const items = $('#items'), tabs = $$('[data-cat]');
   const search = $('#search'), type = $('#type'), sort = $('#sort');
   const params = new URLSearchParams(location.search);
@@ -281,7 +297,7 @@
     url.search=p;
     if(scroll===true || (run===1 && location.hash==='#resources'))url.hash='resources';
     const current=p.size?1:page;
-    document.title=(current===1?'大肥鱼插件大全与养成指南｜DeepSeek Harness':'大肥鱼开源项目图鉴 · 第 '+current+' 页')+' · 大肥鱼社会化实验室';
+    document.title=(current===1?'大肥鱼插件大全与养成指南｜DeepSeek Harness':'大肥鱼开源项目图鉴 · 第 '+current+' 页')+' · 大肥鱼社会化计划';
     const canonical=$('link[rel=canonical]');
     if (canonical) canonical.href=new URL('./',route(current)).href;
     try {history.replaceState(null,'',url);}catch{}

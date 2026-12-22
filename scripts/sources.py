@@ -60,7 +60,7 @@ def read_directory(entry):
         "https://api.github.com/repos/" + REGISTRY + "/git/blobs/" + sha,
         headers={
             "Accept": "application/vnd.github.raw+json",
-            "User-Agent": "Dafeiyu-Socialization-Lab",
+            "User-Agent": "Dafeiyu-Socialization-Project",
             "Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
         },
     )

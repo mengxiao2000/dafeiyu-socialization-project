@@ -26,7 +26,7 @@ def json_io(path, value=None):
 def get_json(url, headers=None, payload=None):
     raw = None if payload is None else json.dumps(payload, ensure_ascii=False).encode()
     h = {
-        "User-Agent": "Dafeiyu-Socialization-Lab/2.0",
+        "User-Agent": "Dafeiyu-Socialization-Project/2.0",
         "Accept": "application/json",
         **(headers or {}),
     }

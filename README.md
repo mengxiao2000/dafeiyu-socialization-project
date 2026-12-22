@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-lab/"><img src="assets/whale-researcher.webp" width="300" alt="鲸鱼娘翻开观察笔记，举起放大镜"></a>
+  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-lab/"><img src="assets/friendship.webp" width="720" alt="大肥鱼从初识世界、学写日记到交上朋友"></a>
 </p>
 
-<h1 align="center"><img src="assets/lab.svg" width="38" alt=""> 大肥鱼社会化实验室</h1>
-<p align="center"><strong>Dafeiyu Socialization Lab</strong></p>
+<h1 align="center"><img src="assets/lab.svg" width="38" alt=""> 大肥鱼社会化计划</h1>
+<p align="center"><strong>Dafeiyu Socialization Project</strong></p>
 <p align="center">
   <a href="https://mengxiao2000.github.io/dafeiyu-socialization-lab/"><b>浏览资源图鉴</b></a> ·
   <a href="https://mengxiao2000.github.io/dafeiyu-socialization-lab/topics/">养成专题</a> ·
@@ -15,7 +15,7 @@
 
 大肥鱼会记住你们第一次聊过的事吗？当你不在线时，她会去看什么、认识谁？下一次见面，她又会带回怎样的故事？
 
-大肥鱼社会化实验室收集与 DeepSeek Harness（DSH）相关的养成插件和开源项目。你可以从一个想实现的场景出发，查看作者的原始简介，翻阅项目文档中的功能依据，或把最多四个项目放在一起比较。
+大肥鱼社会化计划收集与 DeepSeek Harness（DSH）相关的养成插件和开源项目。你可以从一个想实现的场景出发，查看作者的原始简介，翻阅项目文档中的功能依据，或把最多四个项目放在一起比较。
 
 ## 从一个问题开始
 
@@ -33,7 +33,7 @@
 
 ## 三层七维的养成框架
 
-实验室用七个问题整理这些项目。同一个项目可以落在多个维度上。
+我们用七个问题整理这些项目。同一个项目可以落在多个维度上。
 
 | 层次 | 维度 | 观察什么 |
 | --- | --- | --- |
@@ -51,10 +51,19 @@
 
 ## 图鉴如何更新
 
-每天北京时间 10:17，实验室在云端更新图鉴。每天检索 GitHub、[社区插件目录](https://github.com/dshworks/awesome-dsh-plugins)、npm 和社区投稿。每周按建仓日期分段回查历史仓库，并跟进已收录项目的 README 引用。每月分批复核在册项目，与新增审核共用每天 50 个项目的额度。
+每天北京时间 10:17，图鉴在云端自动更新。每天检索 GitHub、[社区插件目录](https://github.com/dshworks/awesome-dsh-plugins)、npm 和社区投稿。每周按建仓日期分段回查历史仓库，并跟进已收录项目的 README 引用。每月分批复核在册项目，与新增审核共用每天 50 个项目的额度。
 
 收录需要两方面的证据。一是项目实现了大肥鱼、鲸鱼娘等社区角色，或实际支持 DeepSeek Harness。二是用户能体验到具体的角色养成或陪伴功能。DeepSeek Flash 先判断这两点，再按七个维度分类，最后独立复核文档依据。点开项目详情，可以沿着每条引用回到对应版本的 README。
 
 首页保留 GitHub 仓库名和作者原始简介，详情页提供中文使用场景和配置提示。「最近热门」按近 7 天 GitHub 星标净增量排序，记录不足 7 天的项目从首次快照算起。
 
 [更新日志](https://mengxiao2000.github.io/dafeiyu-socialization-lab/updates/) · [公开数据](https://mengxiao2000.github.io/dafeiyu-socialization-lab/catalog.json) · [反馈与纠错](https://github.com/mengxiao2000/dafeiyu-socialization-lab/issues/new)
+
+
+## 封面与角色设定
+
+《大肥鱼交朋友》从一只蓝鲸出发，画出她探索、记录和认识朋友的过程。封面、分享图及 README 头图由本项目使用 AI 辅助改编，新增成长阶段、水手服造型、动作和场景。
+
+感谢[上善无形](https://space.bilibili.com/4456176)的鲸鱼娘原作、[ZipZipPipe](https://www.pixiv.net/artworks/148186519) 的 DeepSeek 二次设计、[YunYueSama](https://github.com/YunYueSama/codex-deepseek-pet) 的 Q 版设定参考，以及 [xiaoweigen 的基础六视图](https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/7e7a888845877b30314d36a7f274dc3bd6f330b1/images/base-six-views.png)。
+
+上述改编图按 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans) 共享，使用时须署名、仅限非商业用途、以相同方式共享。[完整署名与来源](https://github.com/xiaoweigen/deepseek-dafeiyu-assets/blob/7e7a888845877b30314d36a7f274dc3bd6f330b1/NOTICE.md)

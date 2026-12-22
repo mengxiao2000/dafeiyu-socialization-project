@@ -31,7 +31,7 @@ def fetch_group(keys, docs):
         "https://api.github.com/graphql",
         data=payload,
         headers={
-            "User-Agent": "Dafeiyu-Socialization-Lab",
+            "User-Agent": "Dafeiyu-Socialization-Project",
             "Content-Type": "application/json",
             "Authorization": "Bearer " + os.environ["GITHUB_TOKEN"],
         },

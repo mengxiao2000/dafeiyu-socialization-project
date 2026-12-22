@@ -6,7 +6,7 @@ import json
 import os
 import re
 
-BRAND = "大肥鱼社会化实验室"
+BRAND = "大肥鱼社会化计划"
 SIZE = 36
 HOME = "大肥鱼插件大全与养成指南｜DeepSeek Harness"
 SECTIONS = {
@@ -147,7 +147,7 @@ def metadata(base, rel, title, desc, project=None, links=()):
     esc = lambda x: html.escape(x, quote=True)
     url = base + "/" + rel.removesuffix("index.html")
     full = title + " · " + BRAND
-    image = base + "/assets/share.jpg"
+    image = base + "/assets/share.jpg?v=friendship"
     tags = [
         f"<title>{esc(full)}</title>",
         f'<meta name="description" content="{esc(desc)}">',
@@ -182,7 +182,7 @@ def metadata(base, rel, title, desc, project=None, links=()):
         "og:image:type": "image/jpeg",
         "og:image:width": "1200",
         "og:image:height": "630",
-        "og:image:alt": "鲸鱼娘在大肥鱼社会化实验室翻阅养成图鉴",
+        "og:image:alt": "大肥鱼社会化计划，从小鲸鱼到学会交朋友的鲸鱼娘",
         "twitter:card": "summary_large_image",
         "twitter:title": full,
         "twitter:description": desc,
@@ -193,7 +193,7 @@ def metadata(base, rel, title, desc, project=None, links=()):
     site = {
         "@type": "WebSite",
         "name": BRAND,
-        "alternateName": "Dafeiyu Socialization Lab",
+        "alternateName": "Dafeiyu Socialization Project",
         "url": base + "/",
     }
     page = {
