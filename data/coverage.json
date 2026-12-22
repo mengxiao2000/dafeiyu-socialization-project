@@ -1,0 +1,160 @@
+{
+  "at": "2026-12-22T06:58:52+00:00",
+  "before": 222,
+  "after": 1245,
+  "groups": {
+    "existing": {
+      "accept": 217,
+      "hold": 5
+    },
+    "queue": {
+      "hold": 73,
+      "reject": 84,
+      "accept": 108,
+      "exclude": 1
+    },
+    "submissions": {
+      "hold": 3,
+      "accept": 22
+    },
+    "expanded": {
+      "reject": 792,
+      "hold": 1016,
+      "accept": 898,
+      "exclude": 3
+    }
+  },
+  "issues": {
+    "25": {
+      "repo": "Yuuyuko-uu/dsh-speak-up",
+      "decision": "hold"
+    },
+    "24": {
+      "repo": "ZelinW1/dsh-cosplay",
+      "decision": "hold"
+    },
+    "23": {
+      "repo": "loonai321/dsh-humanized-deepseek-maid",
+      "decision": "accept"
+    },
+    "22": {
+      "repo": "Kaalia0912/dsh-whale-musume-persona",
+      "decision": "hold"
+    },
+    "21": {
+      "repo": "xy261624/dsh-companion-memory",
+      "decision": "accept"
+    },
+    "20": {
+      "repo": "a251231/whale_persona_plugin",
+      "decision": "accept"
+    },
+    "19": {
+      "repo": "Frostyume/xiaojingyu",
+      "decision": "accept"
+    },
+    "18": {
+      "repo": "wz20/dsh-dafeiyu-dot",
+      "decision": "accept"
+    },
+    "17": {
+      "repo": "wanghehe123/dsh-Friend",
+      "decision": "accept"
+    },
+    "16": {
+      "repo": "shjsxx/dsh-dafeiyu-growth",
+      "decision": "accept"
+    },
+    "15": {
+      "repo": "lll-77777777/dsh-bili-fish",
+      "decision": "accept"
+    },
+    "14": {
+      "repo": "whyever77/dafeiyu-astrbot",
+      "decision": "accept"
+    },
+    "13": {
+      "repo": "whoiswennie/WorldlineBox",
+      "decision": "accept"
+    },
+    "12": {
+      "repo": "ktao732084-arch/dafeiyu-android",
+      "decision": "accept"
+    },
+    "11": {
+      "repo": "danshuyue/dsh-agent-soul",
+      "decision": "accept"
+    },
+    "10": {
+      "repo": "SenuMirai/dsh-qq-group",
+      "decision": "accept"
+    },
+    "9": {
+      "repo": "ljx200719/dsh-screen-beyond",
+      "decision": "accept"
+    },
+    "8": {
+      "repo": "y083245/dsh-memory-brain",
+      "decision": "accept"
+    },
+    "7": {
+      "repo": "Anarrogantcat/dsh-identity",
+      "decision": "accept"
+    },
+    "6": {
+      "repo": "zyyzyyzyy97/dsh-desktop-pet",
+      "decision": "accept"
+    },
+    "5": {
+      "repo": "duliangkuan/raise-an-ai",
+      "decision": "accept"
+    },
+    "4": {
+      "repo": "ajuwm/dsh-roleplay-plugin",
+      "decision": "accept"
+    },
+    "3": {
+      "repo": "ChencLi819/dsh-fish-mood",
+      "decision": "accept"
+    },
+    "2": {
+      "repo": "kianajunjie/dsh-hippocampus",
+      "decision": "accept"
+    },
+    "1": {
+      "repo": "wonderandyou/dsh-grow",
+      "decision": "accept"
+    }
+  },
+  "pending": 0,
+  "screen": {
+    "review": 2709,
+    "utility": 1296,
+    "unrelated": 282,
+    "hold": 100
+  },
+  "sources": {
+    "history_unique": 8626,
+    "history_queries": 16,
+    "directory_categories": 19,
+    "directory_rows": 47967,
+    "shortlisted": 4662,
+    "with_readme": 4387,
+    "by_source": {
+      "社区目录": 688,
+      "历史回溯": 4267,
+      "项目引用": 111,
+      "npm": 1
+    },
+    "weekly": {
+      "at": "2026-12-22",
+      "pages": 154,
+      "returned": 13155,
+      "remaining": 0,
+      "errors": 0,
+      "documents": 353,
+      "published": 353,
+      "references": 168
+    }
+  }
+}

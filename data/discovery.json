@@ -236,5 +236,25 @@
   "errors": 0,
   "new_candidates": 1266,
   "pending": 0,
-  "incremental_since": "2026-12-22T03:24:59+00:00"
+  "incremental_since": "2026-12-22T03:24:59+00:00",
+  "monthly": {
+    "month": "2026-12",
+    "total": 1245,
+    "reviewed": 1245,
+    "removed": 0,
+    "held": 0
+  },
+  "sources": {
+    "directory_rows": 47967,
+    "weekly": {
+      "at": "2026-12-22",
+      "pages": 154,
+      "returned": 13155,
+      "remaining": 0,
+      "errors": 0,
+      "documents": 353,
+      "published": 353,
+      "references": 168
+    }
+  }
 }
