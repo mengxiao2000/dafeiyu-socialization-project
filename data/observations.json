@@ -66,5 +66,52 @@
       }
     ],
     "partial": false
+  },
+  {
+    "day": "2026-12-24",
+    "at": "2026-12-24T03:44:18+08:00",
+    "run": 51422002658,
+    "total": 1248,
+    "added": 0,
+    "removed": 0,
+    "categories": {
+      "identity": 533,
+      "memory": 984,
+      "affect": 658,
+      "learning": 110,
+      "agency": 747,
+      "social": 446,
+      "expression": 548
+    },
+    "fresh": 1247,
+    "comparable": 1247,
+    "hot": [
+      {
+        "repo": "hillarybeasley8876-dot/antigravity-hakimi-theme",
+        "stars": 186,
+        "delta": 12
+      },
+      {
+        "repo": "PC2005-cloud/dsh-pet",
+        "stars": 7390,
+        "delta": 10
+      },
+      {
+        "repo": "Eas00000n/OpenFish",
+        "stars": 234,
+        "delta": 7
+      },
+      {
+        "repo": "flizzywine/dsh-tavern",
+        "stars": 2077,
+        "delta": 6
+      },
+      {
+        "repo": "lokicorvus/crosspet",
+        "stars": 858,
+        "delta": 4
+      }
+    ],
+    "partial": false
   }
 ]
