@@ -60,7 +60,7 @@ def summary(before, after, review=None):
     return "，".join(desc) + f"。当前收录 {len(new):,} 项。"
 
 
-def record(data, run_id, event, at, previous, commit=""):
+def record(data, run_id, event, at, previous, commit="", mode=None):
     file = data / "updates.json"
     rows = read(file, [])
     if any(int(x["id"]) == run_id for x in rows):
@@ -71,7 +71,16 @@ def record(data, run_id, event, at, previous, commit=""):
         review = None
     title = "每日图鉴更新" if event == "schedule" else "图鉴数据更新"
     text = summary(read(previous / "catalog.json", {"projects": []}), catalog, review)
-    if event == "push":
+    if mode == "resume":
+        title = "每日图鉴更新"
+        text = (
+            "已接续上次保存的审核结果，完成星标同步和快照归档。"
+            + f"共收录 {len(visible(catalog)):,} 个项目。"
+        )
+    elif mode == "partial":
+        title = "同步星标与仓库简介"
+        text = "本次审核中断，已保存元数据快照，未重复调用模型。"
+    elif event == "push":
         lines = commit.strip().splitlines()
         title = lines[0][:95] if lines else "网站更新"
         note = next(
@@ -111,4 +120,5 @@ if __name__ == "__main__":
         dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"),
         Path(sys.argv[2]),
         subprocess.check_output(["git", "log", "-1", "--format=%B"], text=True),
+        mode=os.getenv("MODE"),
     )

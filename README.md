@@ -9,6 +9,7 @@
   <a href="https://mengxiao2000.github.io/dafeiyu-socialization-project/topics/">养成专题</a> ·
   <a href="https://mengxiao2000.github.io/dafeiyu-socialization-project/topics/hot/">最近热门</a> ·
   <a href="https://mengxiao2000.github.io/dafeiyu-socialization-project/topics/new/">本周新收录</a> ·
+  <a href="https://mengxiao2000.github.io/dafeiyu-socialization-project/stats/">图鉴统计</a> ·
   <a href="https://mengxiao2000.github.io/dafeiyu-socialization-project/guides/">养成指南</a> ·
   <a href="https://github.com/mengxiao2000/dafeiyu-socialization-project/issues/new?template=resource.yml">推荐项目</a>
 </p>
@@ -56,6 +57,16 @@
 收录需要两方面的证据。一是项目实现了大肥鱼、鲸鱼娘等社区角色，或实际支持 DeepSeek Harness。二是用户能体验到具体的角色养成或陪伴功能。DeepSeek Flash 先判断这两点，再按七个维度分类，最后独立复核文档依据。点开项目详情，可以沿着每条引用回到对应版本的 README。
 
 首页保留 GitHub 仓库名和作者原始简介，详情页提供中文使用场景和配置提示。「最近热门」按近 7 天 GitHub 星标净增量排序，记录不足 7 天的项目从首次快照算起。
+
+## 每日观测
+
+[图鉴统计](https://mengxiao2000.github.io/dafeiyu-socialization-project/stats/)可以按日期查看在册数量、新增与停止展示的项目、七个维度的变化和星标增长榜。观测始于 2026 年 12 月 22 日。首日作为基线，缺测日留空。项目以 GitHub 仓库 ID 匹配，改名不算新增。恢复展示计入新增，一个项目可以归入多个维度。星标榜只比较相邻两次观测中都成功采集星标的项目。
+
+每天北京时间 10:17 启动更新，15:37 和 21:47 检查当天是否完成。审核结束后保存进度。若模型审核途中中断，当天只补同步仓库信息，统计页会标记该次记录。若数据已归档但发布失败，补跑只重新发布。
+
+[下载每日统计 CSV](https://mengxiao2000.github.io/dafeiyu-socialization-project/stats/daily.csv) · [统计数据 JSON](https://mengxiao2000.github.io/dafeiyu-socialization-project/stats/observations.json) · [逐日仓库快照](https://github.com/mengxiao2000/dafeiyu-socialization-project/tree/catalog-data/data/snapshots)
+
+每份压缩快照保留当时的仓库名、原始简介、分类、状态、星标和采集时间。解压后可在 `projects` 中按 `github_repo_id` 跟踪项目。`status` 为 `approved` 或 `seed` 的项目计入在册数量。`fresh` 为假表示当天未取得新的星标数，保留最近一次记录。
 
 [更新日志](https://mengxiao2000.github.io/dafeiyu-socialization-project/updates/) · [公开数据](https://mengxiao2000.github.io/dafeiyu-socialization-project/catalog.json) · [反馈与纠错](https://github.com/mengxiao2000/dafeiyu-socialization-project/issues/new)
 

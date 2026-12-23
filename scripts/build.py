@@ -7,6 +7,7 @@ from urllib.parse import urlsplit
 from sync_catalog import sync
 import admission
 from releases import history, local_time
+import observations
 import hashlib
 from visibility import (
     HOME,
@@ -146,6 +147,7 @@ navs = [
     ("topics/index.html", "专题"),
     ("guides/index.html", "养成指南"),
     ("taxonomy/index.html", "分类方法"),
+    ("stats/index.html", "统计"),
     ("updates/index.html", "更新日志"),
 ]
 pages = []
@@ -174,7 +176,7 @@ def write(
     doc = f'''<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 {head_tags}
-<link rel="icon" href="{root}assets/lab.svg"><link rel="stylesheet" href="{root}assets/style.css?v=6"><script src="{root}assets/app.js?v=6" defer></script></head>
+<link rel="icon" href="{root}assets/lab.svg"><link rel="stylesheet" href="{root}assets/style.css?v=7"><script src="{root}assets/app.js?v=6" defer></script></head>
 <body><header><div class="wrap top"><a class="brand" href="{root}index.html">{sprite("lab", root)}<b>Dafeiyu <span>Socialization Project</span></b></a>
 <nav>{nav}</nav><div class="actions"><a class="saved" href="{root}index.html?saved=1" aria-label="我的收藏">{ic("bookmark")}<span>我的收藏</span></a>
 <a class="cta" href="{root}submit/index.html">{ic("plus")}提交资源</a></div></div></header>
@@ -592,7 +594,7 @@ body += block(
 )
 body += block(
     "收录与更新方式",
-    "<p>每天北京时间 10:17，图鉴从 GitHub、社区插件目录、npm 和投稿中查找新项目，同步仓库简介和星标。每周补查历史仓库和项目引用，每月分批复核已收录项目。</p>"
+    "<p>每天北京时间 10:17 启动，15:37 和 21:47 检查是否需要补跑。图鉴从 GitHub、社区插件目录、npm 和投稿中查找新项目，同步仓库简介和星标。每周补查历史仓库和项目引用，每月分批复核已收录项目。</p>"
     "<p>DeepSeek Flash 先核实生态关联和具体养成场景，再分类并复核原文。详情页链接到对应版本的 README。审核依据为公开文档，每日最多检查 80 个仓库，其中最多 50 个进入模型审核。</p>"
     + source(gh + "/blob/catalog-data/data/discovery.json", "检索明细")
     + "　"
@@ -668,6 +670,58 @@ for title, desc, choices in guides:
         ),
     )
 write("guides/index.html", "养成指南", body, 1)
+days = observations.read(DATA / "observations.json", [])
+observations.export(OUT / "stats", days, cats)
+body = head("lab", "图鉴统计")
+if days:
+    labels = {k: v["label"] for k, v in cats.items()}
+    payload = json.dumps(dict(days=days, labels=labels), ensure_ascii=False).replace(
+        "<", r"\u003c"
+    )
+    options = "".join(
+        f'<option value="{d["day"]}">{d["day"]}</option>' for d in reversed(days)
+    )
+    metrics = "".join(
+        f'<option value="{k}">{E(v)}项目</option>' for k, v in labels.items()
+    )
+    body += f"""<div class="stats">
+    <div class="stat-controls"><label>观测日期 <select id="stat-day">{options}</select></label>
+    <a href="daily.csv" download>下载统计表 CSV {ic("external")}</a></div>
+    <p id="interval"></p>
+    <div id="totals" aria-live="polite"></div>
+    <div class="stat-grid">
+    <section class="sheet"><div class="stat-controls"><h2>收录趋势</h2>
+    <select id="metric" aria-label="趋势指标"><option value="total">全部项目</option><option value="added">新增项目</option><option value="removed">停止展示</option>{metrics}</select></div>
+    <div id="plot"></div><p id="plot-note"></p></section>
+    <section class="sheet"><h2>七个维度</h2><p>按首页分类统计，同一项目可计入多个维度。</p><div id="breakdown"></div></section>
+    </div>
+    <section class="sheet"><div class="stat-controls"><h2>星标增长榜</h2><a href="../topics/hot/index.html">近七天热门 {ic("right")}</a></div>
+    <p id="ranking-note"></p><ol id="ranking"></ol></section>
+    <section class="sheet"><h2>每日快照</h2>
+    <p>按北京时间归档。新增包括恢复展示的项目，首日仅作基线。点击日期查看当天统计，下载文件包含仓库简介、分类、状态和星标采集时间。</p>
+    <div class="snapshot-scroll"><table><thead><tr><th>日期</th><th>在册</th><th>新增</th><th>停止展示</th><th>星标已同步</th><th>数据文件</th></tr></thead><tbody>"""
+    for d in reversed(days):
+        day = d["day"]
+        path = (
+            "https://raw.githubusercontent.com/"
+            + repo
+            + "/catalog-data/data/snapshots/"
+            + day
+            + ".json.gz"
+        )
+        cells = "".join(
+            f"<td>{d[k] if d[k] is not None else '—'}</td>"
+            for k in ("total", "added", "removed", "fresh")
+        )
+        flag = "（审核中断）" if d["partial"] else ""
+        body += f'<tr><td><button data-day="{day}">{day}</button>{flag}</td>{cells}<td><a href="{E(path)}">JSON.gz</a></td></tr>'
+    body += f"""</tbody></table></div><div class="stat-links"><a href="observations.json">统计数据 JSON</a>
+    <a href="{E(gh)}/tree/catalog-data/data/snapshots">历史归档 {ic("external")}</a></div></section>
+    <script type="application/json" id="observations">{payload}</script>
+    <script src="../assets/stats.js" defer></script></div>"""
+else:
+    body += block("每日快照", "<p>首份观测记录归档后，这里会显示收录与星标变化。</p>")
+write("stats/index.html", "图鉴统计", body, 1)
 body = head("memory", "更新日志")
 body += '<ol class="releases">'
 for entry in history(DATA):

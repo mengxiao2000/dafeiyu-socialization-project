@@ -629,6 +629,15 @@ def main():
                 continue
             if reviews >= args.max_reviews:
                 continue
+            if not reviews and os.getenv("RESERVE_MODEL_BATCH") == "true":
+                from daily import checkpoint
+
+                checkpoint(
+                    data,
+                    "reserved",
+                    os.environ["OBSERVATION_DAY"],
+                    os.environ["GITHUB_RUN_ID"],
+                )
             reviews += 1
             result = classify(doc, tax)
             if result["decision"] == "accept":

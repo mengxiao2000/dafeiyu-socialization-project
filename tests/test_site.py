@@ -115,7 +115,7 @@ class SiteTests(unittest.TestCase):
             pages = list(out.rglob("*.html"))
             self.assertEqual(
                 len(pages),
-                len(public) + 5 + len(TOPICS) + math.ceil(len(public) / SIZE),
+                len(public) + 6 + len(TOPICS) + math.ceil(len(public) / SIZE),
             )
             titles = set()
             canonical = set()

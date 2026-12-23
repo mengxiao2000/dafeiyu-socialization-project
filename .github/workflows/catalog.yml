@@ -8,7 +8,10 @@ on:
         type: boolean
         default: false
   schedule:
+    # Beijing 10:17, 15:37, 21:47. Later checks skip completed days.
     - cron: '17 2 * * *'
+    - cron: '37 7 * * *'
+    - cron: '47 13 * * *'
   push:
     branches: [main]
     paths-ignore: ['README.md']
@@ -21,9 +24,12 @@ permissions:
   contents: write
   pages: write
   issues: read
+  actions: read
 
 jobs:
   build:
+    outputs:
+      mode: ${{ steps.plan.outputs.mode }}
     timeout-minutes: 90
     runs-on: ubuntu-latest
     steps:
@@ -35,15 +41,10 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if git ls-remote --exit-code --heads origin catalog-data >/dev/null; then
-            git fetch origin catalog-data
-            git worktree add --detach /tmp/catalog-store FETCH_HEAD
-          else
-            git worktree add --detach /tmp/catalog-store HEAD
-            git -C /tmp/catalog-store switch --orphan catalog-data-local
-            mkdir -p /tmp/catalog-store/data
-            cp data/*.json /tmp/catalog-store/data/
-          fi
+          # Never start a fresh review if the existing data cannot be read.
+          git fetch --depth=1 origin catalog-data
+          git worktree add --detach /tmp/catalog-store FETCH_HEAD
+          test -s /tmp/catalog-store/data/catalog.json
           mkdir -p /tmp/catalog-before
           for name in catalog last-run; do
             if [[ -f /tmp/catalog-store/data/$name.json ]]; then
@@ -51,25 +52,44 @@ jobs:
             fi
           done
           cp -f data/taxonomy.json /tmp/catalog-store/data/taxonomy.json
+      - name: Check daily progress
+        id: plan
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          DISCOVERY_ONLY: ${{ inputs.discovery_only }}
+        run: |
+          python scripts/daily.py plan /tmp/catalog-store/data
+          echo "OBSERVATION_DAY=$(sed -n 's/^day=//p' "$GITHUB_OUTPUT")" >> "$GITHUB_ENV"
       - name: Refresh discovery without model requests
-        if: github.event_name == 'workflow_dispatch' && inputs.discovery_only
+        if: steps.plan.outputs.mode == 'discovery'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/maintain.py --extended --data /tmp/catalog-store/data --discover-only
       - name: Autonomous evidence review
-        if: github.event_name != 'push' && !inputs.discovery_only
+        if: steps.plan.outputs.mode == 'review'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RESERVE_MODEL_BATCH: "true"
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
           DEEPSEEK_MODEL: ${{ vars.DEEPSEEK_MODEL || 'deepseek-flash' }}
-        run: python scripts/maintain.py --extended --data /tmp/catalog-store/data --max-reviews 50 --max-inspect 80
+        run: |
+          test -n "$DEEPSEEK_API_KEY"
+          python scripts/maintain.py --extended --data /tmp/catalog-store/data --max-reviews 50 --max-inspect 80
+      - name: Validate and save completed review before syncing stars
+        if: steps.plan.outputs.mode == 'review'
+        run: |
+          python scripts/sync_catalog.py /tmp/catalog-store/data
+          python scripts/build.py --data /tmp/catalog-store/data --out /tmp/preview
+          python scripts/daily.py reviewed /tmp/catalog-store/data
       - name: Refresh original descriptions and daily star counts
-        if: github.event_name != 'push' && !inputs.discovery_only
+        if: contains(fromJSON('["review","resume","partial"]'), steps.plan.outputs.mode)
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/metadata.py /tmp/catalog-store/data
       - name: Validate and build
+        if: steps.plan.outputs.mode != 'skip'
         env:
+          MODE: ${{ steps.plan.outputs.mode }}
           GOOGLE_SITE_VERIFICATION: ${{ vars.GOOGLE_SITE_VERIFICATION }}
           BING_SITE_VERIFICATION: ${{ vars.BING_SITE_VERIFICATION }}
           BAIDU_SITE_VERIFICATION: ${{ vars.BAIDU_SITE_VERIFICATION }}
@@ -77,24 +97,24 @@ jobs:
         run: |
           export SITE_URL="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
           python scripts/sync_catalog.py /tmp/catalog-store/data
-          python scripts/releases.py /tmp/catalog-store/data /tmp/catalog-before
+          python scripts/daily.py capture /tmp/catalog-store/data "$MODE"
+          if [ "$MODE" != republish ]; then
+            python scripts/releases.py /tmp/catalog-store/data /tmp/catalog-before
+          fi
           python -m unittest discover -s tests
           python scripts/build.py --data /tmp/catalog-store/data
       - name: Save validated catalog
-        run: |
-          git -C /tmp/catalog-store config user.name 'Dafeiyu Socialization Project'
-          git -C /tmp/catalog-store config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git -C /tmp/catalog-store add data
-          if ! git -C /tmp/catalog-store diff --cached --quiet; then
-            git -C /tmp/catalog-store commit -m "chore: refresh evidence-backed catalog"
-            git push origin "$(git -C /tmp/catalog-store rev-parse HEAD):refs/heads/catalog-data"
-          fi
+        if: steps.plan.outputs.mode != 'skip'
+        run: bash scripts/save-data.sh /tmp/catalog-store data "save verified observation and update history"
       - uses: actions/configure-pages@v6
+        if: steps.plan.outputs.mode != 'skip'
       - uses: actions/upload-pages-artifact@v5
+        if: steps.plan.outputs.mode != 'skip'
         with:
           path: dist
   deploy:
     needs: build
+    if: needs.build.outputs.mode != 'skip'
     runs-on: ubuntu-latest
     permissions:
       pages: write
