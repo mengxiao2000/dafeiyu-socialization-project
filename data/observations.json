@@ -160,5 +160,52 @@
       }
     ],
     "partial": false
+  },
+  {
+    "day": "2026-12-26",
+    "at": "2026-12-26T03:36:15+08:00",
+    "run": 51836564992,
+    "total": 1248,
+    "added": 0,
+    "removed": 3,
+    "categories": {
+      "identity": 535,
+      "memory": 982,
+      "affect": 656,
+      "learning": 111,
+      "agency": 747,
+      "social": 451,
+      "expression": 549
+    },
+    "fresh": 1246,
+    "comparable": 1246,
+    "hot": [
+      {
+        "repo": "hillarybeasley8876-dot/antigravity-hakimi-theme",
+        "stars": 240,
+        "delta": 28
+      },
+      {
+        "repo": "PC2005-cloud/dsh-pet",
+        "stars": 7425,
+        "delta": 20
+      },
+      {
+        "repo": "lokicorvus/crosspet",
+        "stars": 883,
+        "delta": 13
+      },
+      {
+        "repo": "flizzywine/dsh-tavern",
+        "stars": 2090,
+        "delta": 5
+      },
+      {
+        "repo": "Alterssss/dsh-bili-whale",
+        "stars": 1213,
+        "delta": 5
+      }
+    ],
+    "partial": false
   }
 ]
