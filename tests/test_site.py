@@ -143,6 +143,7 @@ class SiteTests(unittest.TestCase):
             self.assertEqual(log.count("<article>"), log.count("<time "))
             for page in pages:
                 doc = page.read_text()
+                self.assertEqual(doc.count("assets/views.js"), 1)
                 self.assertNotIn("<script>alert(9)", doc)
                 title = re.search(r"<title>(.*?)</title>", doc)[1]
                 self.assertIn("大肥鱼社会化计划", title)

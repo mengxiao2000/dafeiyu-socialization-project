@@ -405,3 +405,20 @@ details summary{color:var(--blue);cursor:pointer}
  #breakdown button{grid-template-columns:22px 30px 1fr 38px 34px;gap:5px}
 }
 @media(max-width:400px){nav{font-size:12px}}
+
+/* Site-wide page views */
+.pv-link{display:inline-block;margin-top:5px;font-size:13px}
+.pv-link b{color:#155cc7;font-variant-numeric:tabular-nums}
+#traffic{scroll-margin-top:20px}
+#traffic small,#traffic summary{font-size:13px;color:#496785}
+#traffic details{margin-top:12px}
+#traffic summary{cursor:pointer}
+.pv-values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:18px 0 12px;padding:19px 0;border-radius:15px;background:#eef6ff;font-size:14px;color:#355479;text-align:center}
+.pv-values div+div{border-left:1px solid #c8def8}
+.pv-values strong{display:block;color:#133a76;font-size:clamp(22px,3vw,32px);line-height:1.4}
+#pv-days{margin:20px 0 15px}
+#pv-days div{display:grid;grid-template-columns:52px 1fr minmax(48px,auto);font-size:14px;align-items:center;margin-top:6px;color:#476586;gap:8px}
+#pv-days i{height:10px;background:#98caff;border-radius:10px}
+#pv-days div:last-child i{background:var(--blue)}
+#pv-days b{text-align:right}
+@media(max-width:480px){.pv-values{font-size:13px}.pv-values strong{font-size:19px}#traffic h2{font-size:18px}}

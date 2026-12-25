@@ -97,6 +97,7 @@ jobs:
         run: |
           export SITE_URL="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
           python scripts/sync_catalog.py /tmp/catalog-store/data
+          python scripts/pageviews.py /tmp/catalog-store/data
           python scripts/daily.py capture /tmp/catalog-store/data "$MODE"
           if [ "$MODE" != republish ]; then
             python scripts/releases.py /tmp/catalog-store/data /tmp/catalog-before

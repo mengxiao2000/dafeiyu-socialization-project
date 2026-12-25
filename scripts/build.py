@@ -8,6 +8,7 @@ from sync_catalog import sync
 import admission
 from releases import history, local_time
 import observations
+import pageviews
 import hashlib
 from visibility import (
     HOME,
@@ -151,6 +152,10 @@ navs = [
     ("updates/index.html", "更新日志"),
 ]
 pages = []
+views = pageviews.load(DATA)
+view_start = pageviews.START
+next_day = view_start + pageviews.dt.timedelta(days=len(views))
+view_script = f'data-since="{view_start}" data-next="{next_day}" data-total="{sum(views.values())}" data-scope="{pageviews.SCOPE}" data-site="{pageviews.PRODUCTION}"'
 
 
 def write(
@@ -176,12 +181,13 @@ def write(
     doc = f'''<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 {head_tags}
-<link rel="icon" href="{root}assets/lab.svg"><link rel="stylesheet" href="{root}assets/style.css?v=7"><script src="{root}assets/app.js?v=6" defer></script></head>
+<link rel="icon" href="{root}assets/lab.svg"><link rel="stylesheet" href="{root}assets/style.css?v=8"><script src="{root}assets/app.js?v=6" defer></script>
+<script src="{root}assets/views.js" {view_script} defer></script></head>
 <body><header><div class="wrap top"><a class="brand" href="{root}index.html">{sprite("lab", root)}<b>Dafeiyu <span>Socialization Project</span></b></a>
 <nav>{nav}</nav><div class="actions"><a class="saved" href="{root}index.html?saved=1" aria-label="我的收藏">{ic("bookmark")}<span>我的收藏</span></a>
 <a class="cta" href="{root}submit/index.html">{ic("plus")}提交资源</a></div></div></header>
 {body}
-<footer><div class="wrap"><div>大肥鱼社会化计划 · Dafeiyu Socialization Project<small>每天更新 · <a href="{root}taxonomy/index.html#art">插画署名与许可</a></small></div><div><a href="{root}updates/index.html">更新日志</a><a href="{root}topics/index.html">养成专题</a><a href="{root}catalog.json">公开数据</a><a href="{E(gh)}">GitHub {ic("external")}</a></div></div></footer>
+<footer><div class="wrap"><div>大肥鱼社会化计划 · Dafeiyu Socialization Project<small>每天更新 · <a href="{root}taxonomy/index.html#art">插画署名与许可</a></small><a class="pv-link" href="{root}stats/index.html#traffic">全站浏览 <b data-views>—</b> 次</a></div><div><a href="{root}updates/index.html">更新日志</a><a href="{root}topics/index.html">养成专题</a><a href="{root}catalog.json">公开数据</a><a href="{E(gh)}">GitHub {ic("external")}</a></div></div></footer>
 <div id="toast" role="status" hidden></div></body></html>'''
     target = OUT / rel
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -721,6 +727,7 @@ if days:
     <script src="../assets/stats.js" defer></script></div>"""
 else:
     body += block("每日快照", "<p>首份观测记录归档后，这里会显示收录与星标变化。</p>")
+body += pageviews.section(OUT / "stats", views)
 write("stats/index.html", "图鉴统计", body, 1)
 body = head("memory", "更新日志")
 body += '<ol class="releases">'

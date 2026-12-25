@@ -58,6 +58,12 @@
 
 首页保留 GitHub 仓库名和作者原始简介，详情页提供中文使用场景和配置提示。「最近热门」按近 7 天 GitHub 星标净增量排序，记录不足 7 天的项目从首次快照算起。
 
+## 网站浏览量
+
+[查看浏览统计](https://mengxiao2000.github.io/dafeiyu-socialization-project/stats/#traffic)。从 2026 年 12 月 25 日上线时开始统计，按北京时间归档到 [pageviews.json](https://github.com/mengxiao2000/dafeiyu-socialization-project/blob/catalog-data/data/pageviews.json)。浏览量（PV）统计页面打开与刷新次数，包含重复访问。搜索和筛选不另计。
+
+本站通过 [Abacus](https://v2.jasoncameron.dev/abacus/) 按日计数，无需设置 Cookie。仅使用项目标识和日期作为计数键，不提交访问路径、搜索词或访客 ID。服务方可见请求 IP 和浏览器信息。浏览器启用 DNT 或 GPC 时跳过计数。网络拦截、重复刷新和自动请求会影响结果。
+
 ## 每日观测
 
 [图鉴统计](https://mengxiao2000.github.io/dafeiyu-socialization-project/stats/)可以按日期查看在册数量、新增与停止展示的项目、七个维度的变化和星标增长榜。观测始于 2026 年 12 月 22 日。首日作为基线，缺测日留空。项目以 GitHub 仓库 ID 匹配，改名不算新增。恢复展示计入新增，一个项目可以归入多个维度。星标榜只比较相邻两次观测中都成功采集星标的项目。
