@@ -1,7 +1,7 @@
 {
   "directory": {
     "agents-orchestration.md": {
-      "sha": "1c3a7faf40f85cd05e333a815b08d7d958f808c1",
+      "sha": "15ed85e9a37f385049dd3c7512f9b512b9ec0fcd",
       "projects": [
         "Scorp1o117/dsh-soul-md",
         "Nekomeow114/dsh-tieba-dive",
@@ -22,6 +22,7 @@
         "Faust-sudo/dsh-bili-faship",
         "zhikanyeye/dsh-bili-reef",
         "OrdinaryTu/dsh-emotion-engine",
+        "DingZhen159/dsh-fatfish-tank",
         "panando/dsh-feynman",
         "hanyixuanzs/dsh-fish-card",
         "ChencLi819/dsh-fish-mood",
@@ -30,6 +31,7 @@
         "XiaoZheBrother/dsh-reaction-studio",
         "XiaoZheBrother/dsh-singing-studio",
         "kagura-chen/dsh-soul",
+        "aazjzkskkw/dsh-subagent-office",
         "satan9394/dsh-swarm-prediction",
         "JunYingLingLan/dsh-sylphiette-agent",
         "Kapozux/dsh-xiaobenben",
@@ -55,12 +57,13 @@
         "satan9394/personal-dev-workflow",
         "Lawrencezeng818/dsh-plugin-bwm-friend",
         "33333cheche-web/dsh-plugin-lianjing",
+        "hiwujie/dsh-rss-reader",
         "anfreshman/dsh-soul-fish",
         "xgame1024/dsh-token-fish",
         "Ding200602/dsh-yuyue",
         "FlyingPureGRoach/feiyugang"
       ],
-      "rows": 4381
+      "rows": 4445
     },
     "bundles.md": {
       "sha": "6918996feb5ab4a07595c74de0e1fe6255121ece",
@@ -68,7 +71,7 @@
       "rows": 102
     },
     "channels-remote.md": {
-      "sha": "2ec7503a1738746ff49926a259d7a24a6e51dd7a",
+      "sha": "194897dbd5b1ad3805b1687d531c3e8693e79e33",
       "projects": [
         "aureth-labs/dsh-aurabot",
         "Britneycode/dsh-fish-soul",
@@ -114,12 +117,14 @@
         "dayuyouhai/dsh-an-persona",
         "ArtomYuan/dsh-caduceus",
         "JoeXuan123/dsh-chat-comprehension",
+        "Mandarin6621/dsh-companion-kit",
         "sidifeng/dsh-companion",
         "WangAnran123/dsh-companion-starter",
         "zwb0707/dsh-companion",
         "Trisia/dsh-dafeiyu-notice",
         "beiheng127/dsh-dfy-qq",
         "zxykevin/dsh-feiyu-bridge",
+        "fangqiuci/dsh-feiyu-call-tools",
         "koishi-fumo-code/dsh-feiyu-kb",
         "mayuri-wylty/dsh-feiyu-xiaozhi-esp32",
         "minrose-314/dsh-fish-hub",
@@ -132,6 +137,7 @@
         "Quisperc/dsh-qq-instruction",
         "yutaosheng004-bit/dsh-qq-persona",
         "cyhddyx/dsh-qq-tools",
+        "DDDDDFMZ/dsh-qqbot-dafeiyu",
         "Anarrogantcat/dsh-qqbot-refine",
         "oranskyx/dsh-tingxue",
         "GLeaves230/dsh-versatileds",
@@ -140,15 +146,15 @@
         "muchengrui110-source/mobile-qqbot",
         "joymitu/xuyi-memory-release"
       ],
-      "rows": 1122
+      "rows": 1148
     },
     "developer-tools.md": {
-      "sha": "19048d4867c650d73911a078e1055b07987d9a94",
+      "sha": "c8780461756b6aec672430279b6ea263490a8a15",
       "projects": [],
-      "rows": 632
+      "rows": 642
     },
     "fun.md": {
-      "sha": "ce8b799bdb6676c4096c9f06f5b7199a2c954735",
+      "sha": "e7a2983559321e75950b3087599df87e81e032b0",
       "projects": [
         "Alterssss/dsh-bili-whale",
         "wzc520pyfm/gen-ai-pose-image",
@@ -176,11 +182,11 @@
         "yangzhenghaniirs-code/blue-whale",
         "pairun325/dsh-whale-sense",
         "Tisitan/dsh-live2d-companion",
-        "nzl153/dsh-pet-whale",
         "Shimoxi2008/dsh-whale-welcome-splash",
+        "nzl153/dsh-pet-whale",
+        "easychen/jing-chan-os",
         "loonai321/dsh-humanized-deepseek-maid",
         "MeteorNOX/dsh-whale-bongo",
-        "easychen/jing-chan-os",
         "culture-flask/dsh-aemeath-pet",
         "MichengAI/dsh-codex-pet",
         "1Lyn-en/dsh-whale",
@@ -188,7 +194,7 @@
         "luckui/dsh-singinglab",
         "AcidGr/dsh-web-whale-maid",
         "yefeng7531/dsh-whale-maid-mascot",
-        "yuxino/dsh-blue-whale-maid",
+        "yutoys/dsh-blue-whale-maid",
         "jackey670/dsh-douyin-whale",
         "cdxiaodong/dsh-island",
         "bbfang2025-cyber/dsh-pet-voice-fishy",
@@ -216,8 +222,10 @@
         "skymecode/dsh-deep-diving",
         "JasperGuWP/dsh-plugin-whale-soulmate",
         "theskywilldawn/dsh-stamina-pet",
+        "GHSYES/dsh-whale-girl-pet",
         "dleaf6211-hash/dsh-whale-pet",
         "1ikeMcFlurry/harness-whale-companion",
+        "aliangAI-Lab/jingsao",
         "Flycat43/liang-desktop-pet",
         "Aibie07/whale-girl-desktop-pet",
         "lilulj/dsh-dafeiyu-pet",
@@ -226,7 +234,6 @@
         "huishanjiang/dsh-DFY-pet",
         "TuWeiZhi/dsh-pet",
         "Cicero010/dsh-whale-atelier",
-        "GHSYES/dsh-whale-girl-pet",
         "lglglglgy/dsh-whale-pet",
         "miku00039-01/dsh-whale-pet",
         "Sleeping-EN/dsh-whale-soulheart",
@@ -261,6 +268,7 @@
         "UNICUS1221/dsh-desktop-pet",
         "A7m0spHere/dsh-feiyuFM",
         "Jessicaisleep/dsh-genshin-pet",
+        "aazjzkskkw/dsh-guilt-meter",
         "snanjib/DSH-minesweeper",
         "g4yzx/dsh-persona-cetacea",
         "r0setan79/dsh-pet-60fps",
@@ -278,6 +286,7 @@
         "xianshu-virtuous/dsh-whale-companion",
         "Chen-en-run/dsh-whale-cursor",
         "kxSenlin/dsh-whale-font",
+        "feiniao1933/dsh-whale-icon",
         "lov0vo/dsh-whale-maid",
         "lqshow/dsh-whale-merge",
         "CheeseAgent/dsh-whale-office",
@@ -333,6 +342,7 @@
         "LoGuai/dsh-pet-ds",
         "wang-yudong/dsh-pet-extend",
         "lucas07814-hub/dsh-pet-guardian-dragon",
+        "jia-silence/dsh-pet-harness",
         "ltmroberthk915/dsh-pet",
         "bitfound/dsh-pet-music",
         "wstt78/dsh-pet-snakegame",
@@ -356,6 +366,7 @@
         "LengMu-Cloud/dsh-whale-assistant",
         "lhjlol/dsh-whale-avatar",
         "SenuMirai/dsh-whale-bili",
+        "moka-zhan/dsh-whale-bin",
         "endlessstary/dsh-whale-body",
         "COH2357/dsh-whale-bridge",
         "RangeKing/dsh-whale-buddy",
@@ -371,7 +382,6 @@
         "Lh1314-China/dsh-whale-gaze",
         "niushuanan/dsh-whale-girl",
         "SenuMirai/dsh-whale-girl",
-        "feiniao1933/dsh-whale-icon",
         "xulianglong-akk/dsh-whale-intro",
         "FABAGV/dsh-whale-inurqq",
         "fanyingnie2163663/dsh-whale-journal",
@@ -380,6 +390,7 @@
         "floatinghotpot/dsh-whale-link",
         "mizhu7777/dsh-whale",
         "bilihave/dsh-whale-panel",
+        "jucide/dsh-whale-pet",
         "1TRYOUT/dsh-whale-pixel-pet",
         "liuherong808-dev/dsh-whale-purse",
         "H-Canopy/dsh-whale-song",
@@ -408,6 +419,7 @@
         "Kaiii521/whale-purse",
         "yanzhuang-h/awesome-dsh-pet",
         "DorododoG11/bili-whale-studio",
+        "gzykarajan/Cyndi_Desktop_Pet",
         "SuperPrintf/deepseek-whale-girl-pet",
         "franklin0205/Desktop-pet-plugin",
         "xunmojx/dsh-3d-whale-pet",
@@ -423,6 +435,7 @@
         "YUYU276/dsh-blue-whale-balance",
         "qinghong-hash/dsh-cabin-chat",
         "hzhgino/dsh-caonima",
+        "554393109/dsh-capybara-pet",
         "redjack5678/dsh-cetacea-persona",
         "LucasleeCN/dsh-client-ui-pet",
         "dust-11/dsh-client-ui-pet",
@@ -450,6 +463,7 @@
         "DuneLemming/dsh-fish-bridge",
         "egg2023001-cmd/dsh-fish-pay-counter",
         "mael1011/dsh-fish-widget",
+        "Je-y/dsh-fishbowl",
         "dzy1571315598/dsh-fritia-pet",
         "Gzy2233/dsh-godot-blackjack",
         "Yukilol13/dsh-hedaren-pet",
@@ -487,14 +501,16 @@
         "esters18443/dsh-plugin-whale-girl",
         "yangyiqun747/dsh-plugin-whale-maid",
         "pythonshiyi/dsh-plugin-whalefeed",
+        "kevin-forge/dsh-plugins",
         "qiumingzhi2006-web/dsh-preset-dafeiyu",
         "shishiyao/dsh-qq-minigame",
         "marchinlab/dsh-quiet-whale-girl",
         "ShiMarin233/dsh-session-hud",
         "JHyugou/dsh-sidebar-pet",
         "hosinonisiki/dsh-stay-calm",
+        "moortneli4-ops/dsh-superalloy-whale-girl",
         "cjj66696/dsh-swarm-pet",
-        "1583477320/dsh-task-pet",
+        "rayzyl/dsh-task-pet",
         "JIQ1314an/dsh-tide-atelier",
         "Fictional-Historians/dsh-villager-widget",
         "zljsikunf-cpu/dsh-voice-core",
@@ -534,6 +550,7 @@
         "XiaoPengqwq/dsh-whale-loli",
         "dariodemh/dsh-whale-maid-mascot",
         "mikeshi2022/dsh-whale-mascot",
+        "dafantong01/dsh-whale-meeting",
         "silverglowGalike/dsh-whale-middleman",
         "yyywaiwaiwia/dsh-whale-notifier",
         "YYY-DXS/dsh-whale-notify",
@@ -571,6 +588,7 @@
         "shixun926-dotcom/dsh-whale-widget-desktop",
         "sarate-s/dsh-whale-widget-dual",
         "lwwwj/dsh-whale-widget-naiwa-role",
+        "laurence8023/dsh-whalemaid-hider",
         "mooremok/dsh-whalesong",
         "OolongBlackCoffee/dsh-wuwa-pet",
         "daiyun169/dsh-xiaokeai-pet",
@@ -597,10 +615,10 @@
         "inficc/xiaohan-desktop-companion",
         "collapsey/xiaokui-pet"
       ],
-      "rows": 1555
+      "rows": 1590
     },
     "interop-migration.md": {
-      "sha": "a9e2d94328a35b9fcef4b09dc47ed0e62878f8ba",
+      "sha": "21a172d42fe4adfd331e383dfc6e7e36303ccac2",
       "projects": [
         "LingyeSoul/DSH-SoulMojito",
         "oxmumu3/dot-memory",
@@ -613,10 +631,10 @@
         "Loki-kiki/dsh-hermes-bridge",
         "zhouxin121/project-cross-migration"
       ],
-      "rows": 1520
+      "rows": 1562
     },
     "knowledge-research.md": {
-      "sha": "3d99bb2b893ae12d2c11bbcb6ddfa8b536ef09f6",
+      "sha": "6e1e24da4c3c5b8957ee2895308fd5140c1d5c7d",
       "projects": [
         "Loping151/dsh-nekowhale-stickers",
         "DrizzleGig/dsh-novel-persona",
@@ -627,10 +645,10 @@
         "xianshu-virtuous/dsh-story-mode",
         "tbwpsts/dsh-xingmeng-diary"
       ],
-      "rows": 1684
+      "rows": 1712
     },
     "memory-sessions.md": {
-      "sha": "a6478fbe0d250a67546081c9f41d9a6ab57046ac",
+      "sha": "ef2ca6214d172b1462b5c8b5e895a4504766174f",
       "projects": [
         "QCYTSN/dsh-dafeiyu",
         "Yuuyuko-uu/dsh-fish-memory",
@@ -655,8 +673,8 @@
         "Lng-ux/dsh-nebula-mind",
         "Morgiana-V3/dsh-feed-the-seek",
         "Yuuyuko-uu/dsh-fish-home",
-        "YOGEMOW/dsh-cyrene-philia093-0",
         "yupaoa/dsh-persona-switcher",
+        "YOGEMOW/dsh-cyrene-philia093-0",
         "wz20/dsh-dafeiyu-dot",
         "Anarrogantcat/dsh-identity",
         "tianyaojiudi-prog/dsh-djy-xttsc",
@@ -737,6 +755,7 @@
         "suzizhuo/dsh---superpower",
         "Treasure-hub-agent/dsh-ai-with-u",
         "TheCarey/Dsh-astrbot-memory-bridge",
+        "liysviel/dsh-banling",
         "xing-fff/dsh-chunyu-optimize",
         "s867968286/dsh-companion",
         "suis077/dsh-companion",
@@ -793,7 +812,6 @@
         "mean179/dreamtrace",
         "fengruizhi619-cmd/DSH_liubian_memory",
         "Kanzhenijuede/dsh-aurabot-douyin",
-        "liysviel/dsh-banling",
         "cheeseRatRat/dsh-benwo",
         "CHINOSAMAAA/dsh-big-fish-aio",
         "lll-77777777/dsh-bili-fish",
@@ -803,10 +821,11 @@
         "Scorpioflz/dsh-cbw-memory",
         "N5Tar/dsh-chonky-fish",
         "SuYouRyo/dsh-cm-core",
+        "daohang-sun/dsh-companion-fishgirl",
         "xy261624/dsh-companion-memory-chunked",
         "lovams/dsh-companion-qqbot",
         "chendaleiQ/dsh-crew",
-        "lcy-xx/dsh-dafeiyu",
+        "lcy-xx/dsh-dafeiyu-ayun",
         "Lnanmu7/dsh-dafeiyu-memory-vault",
         "Maybe-Zero-not-one/dsh-daily-backup",
         "han0han0le0ni/dsh-daughter",
@@ -829,6 +848,7 @@
         "yuanstarstar/dsh-fish-friends",
         "zhangpan-soft/dsh-fish-mind-dafeiyu",
         "yeahmahao/dsh-fish-notes",
+        "EpiphanyWPF/dsh-fish-pond",
         "Krichy07/dsh-fish-suite",
         "yuyu520fish/dsh-fishtank",
         "anwesc/dsh-gezhi",
@@ -876,6 +896,7 @@
         "ly2601620664/dsh-pet-memory",
         "haixiao-ll/dsh-pet-mind",
         "Xiaocanglan-hub/dsh-pisces",
+        "Knight-wb/dsh-pixel-companions",
         "YUAN-OVO66/dsh-plugin-persona",
         "Dstrue/dsh-private-persona",
         "www875640366-afk/dsh-qingdai-core",
@@ -923,6 +944,7 @@
         "zbkyj/malleable-memory",
         "lin0306/mind",
         "shargritton/prime-diary",
+        "youmi16/ps-chat",
         "AkiHaruka/Riko-Memory",
         "AKI2253/Sidor_Character",
         "Lh1314-China/toutiao-tide",
@@ -932,10 +954,10 @@
         "Quelgex-L/xiaoyu-memory",
         "Lh1314-China/zhihu-tide"
       ],
-      "rows": 7847
+      "rows": 8007
     },
     "models-providers.md": {
-      "sha": "aec8b8d3283b7a89def192563da3023fc4f5be49",
+      "sha": "f093fb6aab2e8060ca3e54a596a0887ea70e27a2",
       "projects": [
         "Ornn8/dsh-fishbowl-town",
         "liceses/dsh-memes-reply",
@@ -966,10 +988,10 @@
         "qcswsl/dsh-whale-relay",
         "MisakaGordon/whalestory"
       ],
-      "rows": 3180
+      "rows": 3230
     },
     "notifications.md": {
-      "sha": "062e12db3b3579618bace85335d399fe51e26bfe",
+      "sha": "cd3e6fa082f65878c6c5bdd19dd6cba23371fc49",
       "projects": [
         "miqian-nomad/dsh-douyin-watch",
         "sryimnoob123/dsh-global-prompt",
@@ -981,10 +1003,10 @@
         "SnowBeatRain/dsh-offwork",
         "weiplwei/task-complete-notifier"
       ],
-      "rows": 911
+      "rows": 925
     },
     "observability-evidence.md": {
-      "sha": "bebd58e419f05ae3b6ec4f157eb19c5f2148ba8d",
+      "sha": "512181f31a9e21607e042b4e03f6422133b11d5f",
       "projects": [
         "SenmuuuuW/dsh-whale-report",
         "yinque91/dsh-mood",
@@ -992,10 +1014,10 @@
         "uckkk/dsh-mood-log",
         "43aquarius/luna-keepalive-card"
       ],
-      "rows": 732
+      "rows": 746
     },
     "plugin-managers-stores.md": {
-      "sha": "2d981cdd3217224582051a6137bccd1d66fb9749",
+      "sha": "47b4c934002b7de9376c11f2fc592c75b1d21a03",
       "projects": [
         "akira399/dsh-novel-writer",
         "Dwb159869/dafeiyu-plugins",
@@ -1005,23 +1027,24 @@
         "LeeKai233/dsh-whale-picks-store",
         "43aquarius/luna-plugin-army"
       ],
-      "rows": 1237
+      "rows": 1252
     },
     "safety-approvals.md": {
-      "sha": "21281f58a845894601e4a80b0081f874c7b3b6ef",
+      "sha": "f83373a697a3afcf6902f25b3f45de8f205a5e3d",
       "projects": [
         "xiaoyeziyinxing/dsh-emotion",
         "XXGJ666/dsh-feiyu-affinity"
       ],
-      "rows": 1526
+      "rows": 1532
     },
     "skills.md": {
-      "sha": "c06474b86a8a2283f754227d316a5fe3c3188020",
+      "sha": "f44210253f8f2e1f87dcd9da481467dd3dd0b10e",
       "projects": [
         "YanKaFei/kitten-punch-screenwriting",
         "huaqian695-sudo/dsh-wechat-bot",
         "caishi490-pixel/dsh-portable",
         "Mchsd/dsh-qqbot-yuro",
+        "SorarinX/dafeiyu-super-pass",
         "yingning1991/dsh-pbyugujia",
         "dunguia-code/dsh-pet-bridge",
         "Xiangbingyu/life-distiller",
@@ -1030,10 +1053,10 @@
         "thatgfsj-dsh/dsh-phone",
         "sora887/sillytavern"
       ],
-      "rows": 1831
+      "rows": 1907
     },
     "terminals-desktop.md": {
-      "sha": "1371b8af6238fa203b486cffa0e5583e211a5721",
+      "sha": "e61fd4e6ed7115142b445b78b3d6c05961d97704",
       "projects": [
         "AsahiMoon/dsh-desktop-pet",
         "shjsxx/dsh-dafeiyu-growth",
@@ -1049,13 +1072,14 @@
         "0QwQ0/dsh-whale-desktop-launcher",
         "slicenferqin/dsh-whale-tui",
         "No1ssr/dsh-whaledock",
+        "luodenghua327/dsh-whaleLive2D",
         "zjx3494346061/fish-economy",
         "DouDou-SSS/JingjingPA"
       ],
-      "rows": 1365
+      "rows": 1386
     },
     "tools-capabilities.md": {
-      "sha": "551cb96e017cff5baeadd94ad64ecd63baa7fcef",
+      "sha": "9736dfde96a1bcbd2dc66772341bd372b47617c4",
       "projects": [
         "beiyege-01/dsh-voice-ai-girlfriend",
         "Yuuyuko-uu/dsh-feiyu-mood",
@@ -1084,6 +1108,7 @@
         "Kylin412/dsh-jingdu",
         "user-yechen/dsh-emotion-plugins",
         "dehong831-arch/dsh-fish-home",
+        "qShan1/dsh-meta-memory",
         "Muprprpr/dsh-my-drama-studio",
         "Cck423/dsh-persona-dafeiyu-solo",
         "PocketSWPU/dsh-serendipity",
@@ -1096,7 +1121,6 @@
         "Yihong89/dsh-companion",
         "MaRi23333/dsh-fish-tts",
         "malko/dsh-malko-prefs",
-        "qShan1/dsh-meta-memory",
         "railgun20001/dsh-persona-modes",
         "keeshakulbida948-tech/dsh-plugin-fun",
         "Lh1314-China/dsh-whale-live",
@@ -1108,6 +1132,7 @@
         "gjnzsu/dsh-companion",
         "jiaoaiya/dsh-companion-mood",
         "ldviqd/dsh-companion-persona",
+        "yingjianyue-star/dsh-computer-use",
         "fangqiuci/dsh-doubao-video",
         "misakadengdeng/DSH-Emotion",
         "BiXianGoGo/dsh-ESPemotion-pool",
@@ -1168,6 +1193,7 @@
         "wuji0813/dsh-fakemood",
         "TheMrPrince/dsh-fatfish-effort",
         "sreetiears/dsh-feiyu-connector",
+        "Emerson01073/dsh-feiyu-deepsleep-adapter",
         "Vansnc/dsh-feiyu-life",
         "316316kkk/dsh-feiyu-readout",
         "Vansnc/dsh-feiyu-say",
@@ -1223,10 +1249,10 @@
         "Nozzi2455/majfish",
         "xby-skill/xby-ai-persona"
       ],
-      "rows": 11867
+      "rows": 12074
     },
     "usage-cost.md": {
-      "sha": "3b1e63d538e054f6dfb8b696ddc87dccd2e5553c",
+      "sha": "4ccb5d90ae018ebbc643a0b7a8952a337dcefd26",
       "projects": [
         "0x2fovo/DeepSeek-Balance-Whale-Widget-Bowl",
         "enchangcui340-cloud/dsh-whale-balance",
@@ -1259,10 +1285,10 @@
         "2486809961-alt/dsh-whale-pig-widget",
         "YpipaQ/dsh-whale-usage"
       ],
-      "rows": 2899
+      "rows": 2956
     },
     "vision.md": {
-      "sha": "a53dfd3c9715fc444365076c0520f6cf5e57899b",
+      "sha": "7efeae5e0be016f26b83807b1b2cc7d81d5f560a",
       "projects": [
         "chinosk6/dsh-roleplay",
         "Lh1314-China/dsh-whale-sight",
@@ -1270,10 +1296,10 @@
         "XXGJ666/dsh-feiyu-vision",
         "IzzyJ4ck/dsh-fish-draws"
       ],
-      "rows": 1395
+      "rows": 1419
     },
     "web-ui.md": {
-      "sha": "1f319729b1571ef0abc7868251db5a2d1b73dbe4",
+      "sha": "96d6a7fb97b3e65db476da5c0d2af60bd3a8837b",
       "projects": [
         "yunxiiQwQ/dsh-maid-whale-UI",
         "mearihaka/dsh-longing",
@@ -1284,14 +1310,15 @@
         "qaz040619/dsh-bluefatfish",
         "lulu23316/dsh-mood",
         "SpookyWaste/dsh-ohjingjing-team",
+        "ScienceOE/dafeiyu-cinema",
         "tyx6661234/dsh-community-listening",
         "reincarnationhurry-cell/dsh-fishmate",
+        "27Synthesis/dsh-go-fish-panel",
         "ajuwm/dsh-roleplay-plugin",
         "Starlight-bananice/dsh-zhushou",
         "EastWu310/dsh-chiyo-persona-constraints",
         "chddydwd/dsh-eye",
         "7ygys/dsh-fishchat",
-        "27Synthesis/dsh-go-fish-panel",
         "lynsucceed/dsh-openclaw-persona",
         "promise0320/dsh-persona-studio",
         "devil233-ui/dsh-plugin-autonomy",
@@ -1317,7 +1344,7 @@
         "Kdnoesr/maid-companions",
         "ccflort/moodtone"
       ],
-      "rows": 4084
+      "rows": 4144
     }
   },
   "weekly_at": "2026-12-22",
