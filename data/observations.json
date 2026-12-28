@@ -301,5 +301,52 @@
       }
     ],
     "partial": false
+  },
+  {
+    "day": "2026-12-29",
+    "at": "2026-12-29T02:13:22+08:00",
+    "run": 52354033541,
+    "total": 1248,
+    "added": 1,
+    "removed": 1,
+    "categories": {
+      "identity": 534,
+      "memory": 983,
+      "affect": 656,
+      "learning": 112,
+      "agency": 750,
+      "social": 452,
+      "expression": 546
+    },
+    "fresh": 1240,
+    "comparable": 1239,
+    "hot": [
+      {
+        "repo": "flizzywine/dsh-tavern",
+        "stars": 2113,
+        "delta": 13
+      },
+      {
+        "repo": "hillarybeasley8876-dot/antigravity-hakimi-theme",
+        "stars": 287,
+        "delta": 13
+      },
+      {
+        "repo": "lokicorvus/crosspet",
+        "stars": 916,
+        "delta": 11
+      },
+      {
+        "repo": "chenkezhen480/dsh-world",
+        "stars": 705,
+        "delta": 5
+      },
+      {
+        "repo": "Vivy33/astrbot_plugin_fish_heart",
+        "stars": 58,
+        "delta": 5
+      }
+    ],
+    "partial": false
   }
 ]
