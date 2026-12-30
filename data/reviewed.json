@@ -856,13 +856,13 @@
     "decision": "reject"
   },
   "czh869452912/dsh-world-engine": {
-    "checked_at": "2026-12-27T18:42:31+00:00",
+    "checked_at": "2026-12-30T20:32:49+00:00",
     "decision": "reject",
     "reason": "文档审核未通过或证据不足",
     "policy": "companion-1",
     "github_repo_id": 1500087470,
-    "commit": "09d66622ea64f5fde68a66a26ab002cfb1aa7d09",
-    "next_check_at": "2027-01-10T18:42:31.626570+00:00"
+    "commit": "721b9e4d1571e30b4ab2b0fffb10be977aa5fa04",
+    "next_check_at": "2027-01-13T20:32:49.709526+00:00"
   },
   "istarrydust/everwith": {
     "decision": "accept",
@@ -1498,12 +1498,13 @@
     "next_check_at": "2027-01-10T18:43:25.866604+00:00"
   },
   "dafeiyu-rgb/dafeiyu": {
-    "checked_at": "2026-12-22T04:48:36+00:00",
-    "reason": "unclear",
-    "stage": "screen",
-    "commit": "b9de4f79ee429e0e5afd24544523dd22c1eaf447",
+    "checked_at": "2026-12-30T20:32:55+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
     "github_repo_id": 1484386892,
-    "decision": "hold"
+    "commit": "672047dec4202d1ed47f6ddeb4eebc771a8cbb2a",
+    "next_check_at": "2027-01-13T20:32:55.322319+00:00"
   },
   "dafeiyu-rgb/hbj": {
     "checked_at": "2026-12-22T04:48:36+00:00",
@@ -1767,12 +1768,11 @@
     "decision": "hold"
   },
   "ornn8/dsh-fishbowl-town": {
+    "checked_at": "2026-12-30T20:31:34+00:00",
     "decision": "accept",
-    "stage": "existing",
-    "checked_at": "2026-12-22T06:58:52+00:00",
+    "policy": "companion-1",
     "github_repo_id": 1454699540,
-    "commit": "89d624fd58aa45126ad5ca883134f2ed71d7461b",
-    "policy": "companion-1"
+    "commit": "e31f0bf5bca3e88eebd72c1883d5372f5c5eb3d5"
   },
   "wyyan-gh/dsh-fish-bili-dm": {
     "checked_at": "2026-12-22T04:48:36+00:00",
@@ -1811,13 +1811,13 @@
     "commit": "e106a563fa2243c2be8183b6da255ec37eba8bb3"
   },
   "arrosam/dsh-fishball": {
-    "checked_at": "2026-12-26T18:33:25+00:00",
+    "checked_at": "2026-12-30T20:33:02+00:00",
     "decision": "reject",
     "reason": "文档审核未通过或证据不足",
     "policy": "companion-1",
     "github_repo_id": 1414483855,
-    "commit": "f9f01373faf07b01c27de41c68d3752391ba1374",
-    "next_check_at": "2027-01-09T18:33:25.543519+00:00"
+    "commit": "34685719151a5123396fce3a3faf6da023c93595",
+    "next_check_at": "2027-01-13T20:33:02.579465+00:00"
   },
   "27synthesis/dsh-go-fish-panel": {
     "checked_at": "2026-12-22T04:48:36+00:00",
@@ -1878,14 +1878,13 @@
     "next_check_at": "2027-01-06T06:45:40.908092+00:00"
   },
   "yuuyuko-uu/dsh-fish-memory": {
-    "checked_at": "2026-12-22T05:37:23+00:00",
+    "checked_at": "2026-12-30T20:33:24+00:00",
     "decision": "reject",
-    "stage": "admission",
-    "reason": "not_companion",
+    "reason": "文档审核未通过或证据不足",
     "policy": "companion-1",
-    "cohort": "existing",
     "github_repo_id": 1379834969,
-    "commit": "04e8389f11ec605d63752f7193ca92f8297a2a1e"
+    "commit": "1252f064ee16a71184fb868c68220ef753c533d8",
+    "next_check_at": "2027-01-13T20:33:24.402503+00:00"
   },
   "daohang-sun/dsh-companion-fishgirl": {
     "decision": "accept",
@@ -1970,12 +1969,11 @@
     "policy": "companion-1"
   },
   "zhuyu-zzyy/dsh-fish-console": {
-    "checked_at": "2026-12-22T04:48:36+00:00",
-    "reason": "insufficient_evidence",
-    "stage": "classify",
-    "commit": "76d705d87f200d1c48207369e325658207d12c0e",
+    "checked_at": "2026-12-30T20:33:33+00:00",
+    "decision": "accept",
+    "policy": "companion-1",
     "github_repo_id": 1444008566,
-    "decision": "hold"
+    "commit": "76d705d87f200d1c48207369e325658207d12c0e"
   },
   "td1336065617/dsh-fish-page": {
     "decision": "accept",
@@ -2185,13 +2183,13 @@
     "next_check_at": "2027-01-09T18:33:53.917652+00:00"
   },
   "leekai233/dsh-whale-picks": {
-    "checked_at": "2026-12-24T19:46:59+00:00",
+    "checked_at": "2026-12-30T20:32:59+00:00",
     "decision": "reject",
     "reason": "文档审核未通过或证据不足",
     "policy": "companion-1",
     "github_repo_id": 1334793550,
-    "commit": "18a0962f404b1e4f175f0886b4eb4e9a6912b25f",
-    "next_check_at": "2027-01-07T19:46:59.381879+00:00"
+    "commit": "f48b899b08e33f19f6085220f60e8296c31f1131",
+    "next_check_at": "2027-01-13T20:32:59.011297+00:00"
   },
   "jidao888/dsh-whale": {
     "checked_at": "2026-12-24T19:46:57+00:00",
@@ -2614,12 +2612,13 @@
     "commit": "44adca7de3da15df543d8fefc134a5557e811d72"
   },
   "gooosie/dsh-whale-bg": {
-    "checked_at": "2026-12-22T04:48:36+00:00",
-    "reason": "cosmetic",
-    "stage": "screen",
-    "commit": "23a02157a4deb06717fd35717202e18524ea1589",
+    "checked_at": "2026-12-30T20:32:24+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
     "github_repo_id": 1334939728,
-    "decision": "reject"
+    "commit": "e9f16760daa267d355a03c4eca1fa714d421daca",
+    "next_check_at": "2027-01-13T20:32:24.253201+00:00"
   },
   "cilis/dsh-whale-tts": {
     "checked_at": "2026-12-22T05:37:23+00:00",
@@ -3480,12 +3479,13 @@
     "decision": "reject"
   },
   "cccakeee/awesome-dsh-plugins": {
-    "checked_at": "2026-12-22T04:48:36+00:00",
-    "reason": "utility",
-    "stage": "screen",
-    "commit": "0b37a15f680f7d09dfa6916d98117b55a0dd1461",
+    "checked_at": "2026-12-30T20:32:27+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
     "github_repo_id": 1333307673,
-    "decision": "reject"
+    "commit": "f4407d3fe82470cf86c0c0a0819eec4947ecad7f",
+    "next_check_at": "2027-01-13T20:32:27.439338+00:00"
   },
   "lijiaqi-ai-product-manager/dsh-agent-compare": {
     "checked_at": "2026-12-24T19:47:06+00:00",
@@ -4887,12 +4887,13 @@
     "decision": "reject"
   },
   "ebony-vinyl/dsh-our-free-model": {
-    "checked_at": "2026-12-22T04:48:36+00:00",
-    "reason": "utility",
-    "stage": "screen",
-    "commit": "1d41c260b13211948f3102ebe9e4e19ef23deb56",
+    "checked_at": "2026-12-30T20:32:31+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
     "github_repo_id": 1385896447,
-    "decision": "reject"
+    "commit": "962ce50465dffb55d4c49d9fb09ffb8ef8577ccf",
+    "next_check_at": "2027-01-13T20:32:31.226918+00:00"
   },
   "shalockcurry-sketch/dsh-study-workbench": {
     "checked_at": "2026-12-22T04:48:36+00:00",
@@ -5047,14 +5048,13 @@
     "commit": "39d190cc85f9005502fe4a024674105cfa89e2b2"
   },
   "perrylink/dsh-memento": {
-    "checked_at": "2026-12-22T05:37:23+00:00",
+    "checked_at": "2026-12-30T20:32:35+00:00",
     "decision": "reject",
-    "stage": "admission",
-    "reason": "not_companion",
+    "reason": "文档审核未通过或证据不足",
     "policy": "companion-1",
-    "cohort": "existing",
     "github_repo_id": 1333471394,
-    "commit": "1288ce844bd3759be8274c758f9f6148dd2e3bdb"
+    "commit": "605e30b593073a38dda186d0adcd4a60f41da6fc",
+    "next_check_at": "2027-01-13T20:32:35.644209+00:00"
   },
   "lh1314-china/dsh-cortex-memory": {
     "checked_at": "2026-12-22T05:37:23+00:00",
@@ -5256,12 +5256,13 @@
     "decision": "reject"
   },
   "hrygo/heluo-forge": {
-    "checked_at": "2026-12-22T04:48:36+00:00",
-    "reason": "utility",
-    "stage": "screen",
-    "commit": "be87d18a507aaf0fd5ab5b642031d0ef08a541ee",
+    "checked_at": "2026-12-30T20:32:22+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
     "github_repo_id": 1426661890,
-    "decision": "reject"
+    "commit": "b15d8d580364f9fdb886ed5663a91f00c73ce040",
+    "next_check_at": "2027-01-13T20:32:22.590924+00:00"
   },
   "ice-bearmax/canghai": {
     "checked_at": "2026-12-28T18:10:26+00:00",
@@ -9281,14 +9282,13 @@
     "commit": "9f3c2788831ec4322ce21364fecb15a2586c237e"
   },
   "yums/dsh-duet": {
-    "checked_at": "2026-12-22T05:37:23+00:00",
-    "decision": "hold",
-    "stage": "verify",
-    "reason": "insufficient_evidence",
+    "checked_at": "2026-12-30T20:33:56+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
     "policy": "companion-1",
-    "cohort": "existing",
     "github_repo_id": 1375603147,
-    "commit": "5800add642c1f43222dfeacd8067f81c7195795c"
+    "commit": "ca76a650914a3083d156a2f3fa8ec8636fa7c07b",
+    "next_check_at": "2027-01-13T20:33:56.403344+00:00"
   },
   "panqing0313/dsh-plugin-weixin": {
     "checked_at": "2026-12-22T04:48:36+00:00",
@@ -10721,12 +10721,13 @@
     "policy": "companion-1"
   },
   "lynxu95/life-world": {
-    "decision": "accept",
-    "stage": "existing",
-    "checked_at": "2026-12-22T06:58:52+00:00",
+    "checked_at": "2026-12-30T20:31:36+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
     "github_repo_id": 374546473,
-    "commit": "51c2c381386b4b3e5ee092ecd57eeaf6849b6055",
-    "policy": "companion-1"
+    "commit": "57ff477ee01c1349e5ba15eef87afdc954334fb6",
+    "next_check_at": "2027-01-02T20:31:36.896990+00:00"
   },
   "aforgomon41-create/sillytavern-kami-preset": {
     "checked_at": "2026-12-22T05:37:23+00:00",
@@ -15209,12 +15210,11 @@
     "policy": "companion-1"
   },
   "a251231/whale_persona_plugin": {
+    "checked_at": "2026-12-30T20:31:42+00:00",
     "decision": "accept",
-    "stage": "verify",
-    "checked_at": "2026-12-22T06:58:52+00:00",
+    "policy": "companion-1",
     "github_repo_id": 1432325150,
-    "commit": "49e0b2e383bcf4e9149e434c06b3af0bfb83c0dd",
-    "policy": "companion-1"
+    "commit": "797e0641bd85618c16ca3d795f6203af15c8582d"
   },
   "frostyume/xiaojingyu": {
     "decision": "accept",
@@ -17613,12 +17613,11 @@
     "reason": "out_of_scope"
   },
   "bamboosir1109/dsh-lanya": {
+    "checked_at": "2026-12-30T20:31:47+00:00",
     "decision": "accept",
-    "stage": "verify",
-    "checked_at": "2026-12-22T06:58:52+00:00",
+    "policy": "companion-1",
     "github_repo_id": 1433147216,
-    "commit": "181ed1ac14edf5a56e907b4ba41c8110730409e5",
-    "policy": "companion-1"
+    "commit": "5fd283039daca0b9491ecb27db1a73919f094ea1"
   },
   "banbixieyang/dsh-mc-companion-preset": {
     "decision": "reject",
@@ -20684,12 +20683,11 @@
     "reason": "out_of_scope"
   },
   "elaina10175/yuyu-dsh-v3": {
+    "checked_at": "2026-12-30T20:32:01+00:00",
     "decision": "accept",
-    "stage": "verify",
-    "checked_at": "2026-12-22T06:58:52+00:00",
+    "policy": "companion-1",
     "github_repo_id": 1483574463,
-    "commit": "146c1f2b657ee4a42336d2a86165e9601b3801da",
-    "policy": "companion-1"
+    "commit": "e805af1253e10bb9c2dfe7ae6d11a6e8d36b043d"
   },
   "elainaexe/qqmiaomiaoassistant": {
     "decision": "hold",
@@ -21138,13 +21136,13 @@
     "reason": "out_of_scope"
   },
   "fanyingnie2163663/dsh-whale-care": {
+    "checked_at": "2026-12-30T20:33:49+00:00",
     "decision": "reject",
-    "stage": "admission",
-    "checked_at": "2026-12-22T06:58:52+00:00",
-    "github_repo_id": 1438973843,
-    "commit": "313ef30d456b264ebb0a24518867278aa30e40fc",
+    "reason": "文档审核未通过或证据不足",
     "policy": "companion-1",
-    "reason": "out_of_scope"
+    "github_repo_id": 1438973843,
+    "commit": "b6fa0c1cd24187d884f713cddfa6bcf34294b045",
+    "next_check_at": "2027-01-13T20:33:49.112602+00:00"
   },
   "fanyingnie2163663/dsh-whalebuddy": {
     "decision": "hold",
@@ -21495,12 +21493,13 @@
     "reason": "insufficient_evidence"
   },
   "foxmoreland/persona-centric-agent-runtime": {
-    "decision": "accept",
-    "stage": "verify",
-    "checked_at": "2026-12-22T06:58:52+00:00",
+    "checked_at": "2026-12-30T20:31:49+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
     "github_repo_id": 1435137575,
-    "commit": "b8cdcf31130f2866e91aa16a4f51cd498200c161",
-    "policy": "companion-1"
+    "commit": "a066a4e3d2d3b28ef219cdfb515d82e70e8f9988",
+    "next_check_at": "2027-01-02T20:31:49.473798+00:00"
   },
   "foxttk/dafeiyu-sts2": {
     "decision": "hold",
@@ -23317,13 +23316,13 @@
     "policy": "companion-1"
   },
   "iamlinxuhan/plasmoid-deepseek-pet": {
-    "decision": "hold",
-    "stage": "verify",
-    "checked_at": "2026-12-22T06:58:52+00:00",
-    "github_repo_id": 1463026750,
-    "commit": "61488aa5231fe61dd84bf909d11dfb12ad011fc8",
+    "checked_at": "2026-12-30T20:33:08+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
     "policy": "companion-1",
-    "reason": "insufficient_evidence"
+    "github_repo_id": 1463026750,
+    "commit": "daf5d749f80399ba7fc874bd638852f7963a4a47",
+    "next_check_at": "2027-01-13T20:33:08.320887+00:00"
   },
   "iamzhoukang/deepseek-harness-prism-whale": {
     "decision": "reject",
@@ -23973,13 +23972,13 @@
     "reason": "insufficient_evidence"
   },
   "jiangtaot/dafeiyu-cc-live": {
+    "checked_at": "2026-12-30T20:32:20+00:00",
     "decision": "hold",
-    "stage": "verify",
-    "checked_at": "2026-12-22T06:58:52+00:00",
-    "github_repo_id": 1497470467,
-    "commit": "bc623b7a3d71750eb9b5ed586fb6b2d85f75d19f",
+    "reason": "文档审核未通过或证据不足",
     "policy": "companion-1",
-    "reason": "insufficient_evidence"
+    "github_repo_id": 1497470467,
+    "commit": "298975f5008c8109ef0bcdc26fb4c3d84585d4e6",
+    "next_check_at": "2027-01-02T20:32:20.547908+00:00"
   },
   "jiangwx0218-glitch/dsh-ai-pets": {
     "decision": "hold",
@@ -24424,12 +24423,11 @@
     "reason": "insufficient_evidence"
   },
   "jtomball/fishpet-unified": {
+    "checked_at": "2026-12-30T20:31:55+00:00",
     "decision": "accept",
-    "stage": "verify",
-    "checked_at": "2026-12-22T06:58:52+00:00",
+    "policy": "companion-1",
     "github_repo_id": 1486482256,
-    "commit": "602133080890b77c5bbe3631e2398e5a1146b63e",
-    "policy": "companion-1"
+    "commit": "b9b3c60a9433f334bccef938b54e7aa5202eebbf"
   },
   "jtsinlio/dsh-pet-jt": {
     "decision": "hold",
@@ -25411,13 +25409,13 @@
     "policy": "companion-1"
   },
   "kunkun2568/magicraft-whale-girl-mod": {
+    "checked_at": "2026-12-30T20:33:22+00:00",
     "decision": "reject",
-    "stage": "admission",
-    "checked_at": "2026-12-22T06:58:52+00:00",
-    "github_repo_id": 1503101319,
-    "commit": "0824c8529590fa934826137ffadcdc1bd3d422a7",
+    "reason": "文档审核未通过或证据不足",
     "policy": "companion-1",
-    "reason": "out_of_scope"
+    "github_repo_id": 1503101319,
+    "commit": "05732c170d0a78e7f720bad06db0eb3a72b79f6f",
+    "next_check_at": "2027-01-13T20:33:22.877821+00:00"
   },
   "kureha4/dafeiyuzhibodouyinbanlv": {
     "decision": "reject",
@@ -26360,13 +26358,13 @@
     "policy": "companion-1"
   },
   "lin12318nnn/dsh-an-shore": {
-    "checked_at": "2026-12-29T21:15:33+00:00",
+    "checked_at": "2026-12-30T20:32:44+00:00",
     "decision": "hold",
     "reason": "文档审核未通过或证据不足",
     "policy": "companion-1",
     "github_repo_id": 1501406513,
-    "commit": "31ad14dcb9abc37cca39423e6da55a24e3bf3d6c",
-    "next_check_at": "2027-01-01T21:15:33.670639+00:00"
+    "commit": "7d1c9f7ed0e346d7aa863c5ffbc380c7b0c59dfd",
+    "next_check_at": "2027-01-02T20:32:44.372956+00:00"
   },
   "lindxhvvg/dafeiyu": {
     "decision": "hold",
@@ -27130,12 +27128,11 @@
     "policy": "companion-1"
   },
   "loler001/virtual-assistant-desktop-pet": {
+    "checked_at": "2026-12-30T20:32:06+00:00",
     "decision": "accept",
-    "stage": "verify",
-    "checked_at": "2026-12-22T06:58:52+00:00",
+    "policy": "companion-1",
     "github_repo_id": 1489322421,
-    "commit": "74d9101d7f94c4cb93c0d3864a2c730df82a431a",
-    "policy": "companion-1"
+    "commit": "efc7c9b3f2ed42586a7cb19a33135bce4cff621a"
   },
   "lonezy1/dafeiyu-pet": {
     "decision": "reject",
@@ -31265,12 +31262,11 @@
     "reason": "insufficient_evidence"
   },
   "rtw67/whale_deskpet": {
+    "checked_at": "2026-12-30T20:32:11+00:00",
     "decision": "accept",
-    "stage": "verify",
-    "checked_at": "2026-12-22T06:58:52+00:00",
+    "policy": "companion-1",
     "github_repo_id": 1451057088,
-    "commit": "6fc02b15c9e8a379b8b104dab87f79729f20303d",
-    "policy": "companion-1"
+    "commit": "ad415d8bff6a5012a81373330ecb76a743eb58fe"
   },
   "ruaruerua/geminicommonaipet": {
     "decision": "hold",
@@ -33229,12 +33225,11 @@
     "reason": "insufficient_evidence"
   },
   "tcx123-a/miaicoding": {
+    "checked_at": "2026-12-30T20:32:16+00:00",
     "decision": "accept",
-    "stage": "verify",
-    "checked_at": "2026-12-22T06:58:52+00:00",
+    "policy": "companion-1",
     "github_repo_id": 1429513965,
-    "commit": "c43646e53c486ca9e413129b59a1a76ce8d133c6",
-    "policy": "companion-1"
+    "commit": "8b5262c4aec2df2f185e95cd26dc9206bcc94633"
   },
   "tdgeol25/dsh-soul": {
     "decision": "hold",
@@ -34573,12 +34568,13 @@
     "reason": "insufficient_evidence"
   },
   "wens6515/weixin-wechat-wxauto-ocr-xiaoli": {
-    "decision": "accept",
-    "stage": "verify",
-    "checked_at": "2026-12-22T06:58:52+00:00",
+    "checked_at": "2026-12-30T20:32:18+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
     "github_repo_id": 1323703766,
-    "commit": "03913a67d6845497b81f045f96e4567cf71fe183",
-    "policy": "companion-1"
+    "commit": "ff57b6f09d037d4c3dbc4f268ef8924766de7036",
+    "next_check_at": "2027-01-02T20:32:18.680048+00:00"
   },
   "wenshanvincent-creator/wechat-bot": {
     "decision": "hold",
@@ -37679,13 +37675,13 @@
     "reason": "out_of_scope"
   },
   "yuyangblue/whalepet": {
+    "checked_at": "2026-12-30T20:33:51+00:00",
     "decision": "hold",
-    "stage": "admission",
-    "checked_at": "2026-12-22T06:58:52+00:00",
-    "github_repo_id": 1497647519,
-    "commit": "5b678cae747209080c03d0b6d6bb8d08b11608d2",
+    "reason": "文档审核未通过或证据不足",
     "policy": "companion-1",
-    "reason": "insufficient_evidence"
+    "github_repo_id": 1497647519,
+    "commit": "aded4bc9f2dbbf99e0ef22f45aca8f91d48b6876",
+    "next_check_at": "2027-01-02T20:33:51.079038+00:00"
   },
   "yuyu276/dsh-blue-whale-balance": {
     "decision": "reject",
@@ -38105,13 +38101,13 @@
     "reason": "insufficient_evidence"
   },
   "zhehao-w/codex-pet-pangpangfish": {
+    "checked_at": "2026-12-30T20:32:53+00:00",
     "decision": "reject",
-    "stage": "admission",
-    "checked_at": "2026-12-22T06:58:52+00:00",
-    "github_repo_id": 1374885857,
-    "commit": "7cd29a1b2abbcb6fb4e8a672827ac154d20d5f78",
+    "reason": "文档审核未通过或证据不足",
     "policy": "companion-1",
-    "reason": "out_of_scope"
+    "github_repo_id": 1374885857,
+    "commit": "df95b85d34a2c3e640703b5dfc905a3243c79074",
+    "next_check_at": "2027-01-13T20:32:53.094224+00:00"
   },
   "zhengshupei-dshhub/dsh-dafeiyu": {
     "decision": "hold",
@@ -42382,13 +42378,13 @@
     "policy": "companion-1"
   },
   "f4890d/astrbot_plugin_dafeiyu_recall": {
-    "checked_at": "2026-12-22T06:58:52+00:00",
-    "github_repo_id": 1470271609,
-    "commit": "16e67ced73680488e286242e98dd0997abf5e249",
-    "stage": "screen",
+    "checked_at": "2026-12-30T20:33:17+00:00",
     "decision": "reject",
-    "reason": "utility",
-    "policy": "companion-1"
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1470271609,
+    "commit": "d12b907b68d1759d23aaee6761aa4dabf72a8beb",
+    "next_check_at": "2027-01-13T20:33:17.717593+00:00"
   },
   "f4890d/astrbot_plugin_dafeiyu_video": {
     "checked_at": "2026-12-22T06:58:52+00:00",
@@ -54047,13 +54043,13 @@
     "next_check_at": "2027-01-06T06:45:07.209093+00:00"
   },
   "djt889/dsh-aurabot-fish-diary": {
-    "checked_at": "2026-12-23T06:45:45+00:00",
+    "checked_at": "2026-12-30T20:33:21+00:00",
     "decision": "reject",
     "reason": "文档审核未通过或证据不足",
     "policy": "companion-1",
     "github_repo_id": 1507481714,
-    "commit": "6ae6176e98763458b8a627a510b47cf3bbfc058c",
-    "next_check_at": "2027-01-06T06:45:45.584921+00:00"
+    "commit": "c7126470ea3281ef6154659c4972650f14053ae4",
+    "next_check_at": "2027-01-13T20:33:21.268012+00:00"
   },
   "gnehsizum/dsh-fishpond-subagent-grok": {
     "checked_at": "2026-12-29T21:16:18+00:00",
@@ -54862,13 +54858,13 @@
     "next_check_at": "2027-01-12T21:16:46.117622+00:00"
   },
   "jxy1761-bit/dsh-fish-recall": {
-    "checked_at": "2026-12-28T18:11:25+00:00",
+    "checked_at": "2026-12-30T20:33:54+00:00",
     "decision": "reject",
     "reason": "文档审核未通过或证据不足",
     "policy": "companion-1",
     "github_repo_id": 1514811501,
-    "commit": "6fac8611c8c36aeb4c55d2467f4fda401439f7be",
-    "next_check_at": "2027-01-11T18:11:25.548499+00:00"
+    "commit": "0b6d53618079289b76c17b08233abee79942975f",
+    "next_check_at": "2027-01-13T20:33:54.228166+00:00"
   },
   "liruntx/dsh-tps-gif-pet": {
     "checked_at": "2026-12-28T18:10:29+00:00",
@@ -55019,5 +55015,179 @@
     "github_repo_id": 1431400739,
     "commit": "a91eb2913a502b63d19a23c84d8f316e64192d7e",
     "next_check_at": "2027-01-12T21:15:28.349873+00:00"
+  },
+  "jiuge2467/dsh-whaledeck": {
+    "decision": "exclude",
+    "reason": "duplicate",
+    "checked_at": "2026-12-30T20:32:32+00:00"
+  },
+  "linjunxin222/dafeiyu-qq-bot": {
+    "decision": "exclude",
+    "reason": "duplicate",
+    "checked_at": "2026-12-30T20:33:06+00:00"
+  },
+  "mandarin6621/dsh-companion-kit": {
+    "checked_at": "2026-12-30T20:33:29+00:00",
+    "decision": "accept",
+    "policy": "companion-1",
+    "github_repo_id": 1510983259,
+    "commit": "4d91a4725ed005f263f535bf968275c3d434a68a"
+  },
+  "louke6572/dsh-whale-widget-plus": {
+    "decision": "exclude",
+    "reason": "duplicate",
+    "checked_at": "2026-12-30T20:33:35+00:00"
+  },
+  "breeze-wind/ds_fatfish_town": {
+    "checked_at": "2026-12-30T20:33:41+00:00",
+    "decision": "accept",
+    "policy": "companion-1",
+    "github_repo_id": 1434335175,
+    "commit": "d8f75ce150d9d681d31261307826e5cc4c75a678"
+  },
+  "whwebeb65-del/dafeiyu-douyin-assistant": {
+    "checked_at": "2026-12-30T20:33:45+00:00",
+    "decision": "accept",
+    "policy": "companion-1",
+    "github_repo_id": 1508588940,
+    "commit": "b272a3c43dbd893d42c0bd44cd464f9444999ac4"
+  },
+  "sangonomiyasomi/dsh-rea-deploy": {
+    "checked_at": "2026-12-30T20:32:51+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1504948912,
+    "commit": "557365024500d21f6a3ac67e6fd64379f2fdb93a",
+    "next_check_at": "2027-01-13T20:32:51.258516+00:00"
+  },
+  "vector-0-225/deepfish-desktop-pet": {
+    "checked_at": "2026-12-30T20:33:58+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1506736549,
+    "commit": "6fe7c297e4ec27cb83efb0f504fe6075dc3e4b33",
+    "next_check_at": "2027-01-02T20:33:58.843223+00:00"
+  },
+  "bradegithub/dsh-plugins-marketplace": {
+    "checked_at": "2026-12-30T20:32:47+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1333295863,
+    "commit": "c5db276d749b8dcf48bc50052e9c80ba6c38048b",
+    "next_check_at": "2027-01-13T20:32:47.774095+00:00"
+  },
+  "laraveladmin-cn/dsh-files-workbench": {
+    "checked_at": "2026-12-30T20:32:57+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1488107975,
+    "commit": "bc4a0f79a8d468f372372a7bea9b88bf7e254e43",
+    "next_check_at": "2027-01-13T20:32:57.067180+00:00"
+  },
+  "orca-not-a-whale/dsh-memorykeeper": {
+    "checked_at": "2026-12-30T20:33:04+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1510186448,
+    "commit": "0e3a8c0b09c7276411476ce9e5dab4511c5a8747",
+    "next_check_at": "2027-01-13T20:33:04.968269+00:00"
+  },
+  "knight-wb/dsh-pixel-companions": {
+    "checked_at": "2026-12-30T20:33:15+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1508981061,
+    "commit": "ec5e3fd8356e075447471506be7cf142b0df1801",
+    "next_check_at": "2027-01-02T20:33:15.814750+00:00"
+  },
+  "suzuran3191027868-bot/dsh-whale-window": {
+    "checked_at": "2026-12-30T20:32:26+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1511305759,
+    "commit": "54de5d1fcfae7e8ee42b62e2cce9935bba64ca10",
+    "next_check_at": "2027-01-13T20:32:26.052925+00:00"
+  },
+  "moka-zhan/dsh-whale-bin": {
+    "checked_at": "2026-12-30T20:33:19+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1511245471,
+    "commit": "7665157922d04c1c0a90791b7cdd24f93e86d089",
+    "next_check_at": "2027-01-13T20:33:19.482803+00:00"
+  },
+  "enans-29/whalebuddy-solo": {
+    "checked_at": "2026-12-30T20:33:00+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1510996569,
+    "commit": "029f38f98dbaa3ddccd8aba352369917179396aa",
+    "next_check_at": "2027-01-13T20:33:00.569797+00:00"
+  },
+  "tensuuai/dsh-tensuu-pet": {
+    "discovered_at": "2026-12-25T19:32:58+00:00",
+    "sources": [
+      "npm · keywords:dsh-plugin 桌宠"
+    ],
+    "fish": false,
+    "attempts": 3,
+    "checked_at": "2026-12-30T20:33:35+00:00",
+    "decision": "hold",
+    "reason": "ValueError",
+    "next_check_at": "2026-12-31T20:33:35.495764+00:00"
+  },
+  "yolo-bot/dsh-fish-murmur": {
+    "checked_at": "2026-12-30T20:32:28+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1516322195,
+    "commit": "c76f12945b2c6e731ff51a60f20d54219c14ec16",
+    "next_check_at": "2027-01-13T20:32:28.997203+00:00"
+  },
+  "cyber-shi/dsh-plugin-whale-butler": {
+    "checked_at": "2026-12-30T20:33:47+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1451514792,
+    "commit": "c8fca4aa351776778585b2c2882d5ddc1303e723",
+    "next_check_at": "2027-01-13T20:33:47.453744+00:00"
+  },
+  "dshplugin/dsh-plugin-hub": {
+    "checked_at": "2026-12-30T20:33:52+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1340244547,
+    "commit": "7c968fbbeaadca3fab440840112991f3e3228e7b",
+    "next_check_at": "2027-01-13T20:33:52.632259+00:00"
+  },
+  "zakou-zakou/token-farm": {
+    "checked_at": "2026-12-30T20:32:34+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1517936180,
+    "commit": "cd04794b906d7cb4723f2f8afb320aaaa18a10dd",
+    "next_check_at": "2027-01-13T20:32:34.055635+00:00"
+  },
+  "autumn-leaves-myn/dsh-world-qq": {
+    "checked_at": "2026-12-30T20:32:46+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1517646676,
+    "commit": "55d3cb6e524e6055923af998f091d147346a1445",
+    "next_check_at": "2027-01-13T20:32:46.235016+00:00"
   }
 }
