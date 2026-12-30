@@ -395,5 +395,52 @@
       }
     ],
     "partial": false
+  },
+  {
+    "day": "2026-12-31",
+    "at": "2026-12-31T04:35:02+08:00",
+    "run": 52833581854,
+    "total": 1252,
+    "added": 4,
+    "removed": 3,
+    "categories": {
+      "identity": 536,
+      "memory": 985,
+      "affect": 658,
+      "learning": 112,
+      "agency": 755,
+      "social": 450,
+      "expression": 545
+    },
+    "fresh": 1240,
+    "comparable": 1236,
+    "hot": [
+      {
+        "repo": "duliangkuan/raise-an-ai",
+        "stars": 138,
+        "delta": 47
+      },
+      {
+        "repo": "hillarybeasley8876-dot/antigravity-hakimi-theme",
+        "stars": 312,
+        "delta": 11
+      },
+      {
+        "repo": "lokicorvus/crosspet",
+        "stars": 933,
+        "delta": 8
+      },
+      {
+        "repo": "Haozisa/dsh-body",
+        "stars": 35,
+        "delta": 6
+      },
+      {
+        "repo": "flizzywine/dsh-tavern",
+        "stars": 2129,
+        "delta": 5
+      }
+    ],
+    "partial": false
   }
 ]
