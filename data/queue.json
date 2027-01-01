@@ -1760,7 +1760,8 @@
     "sources": [
       "人格 · 中文",
       "情感 · 中文",
-      "学习成长"
+      "学习成长",
+      "自主行动"
     ],
     "fish": false
   },
@@ -2120,7 +2121,8 @@
     "discovered_at": "2026-12-23T06:43:15+00:00",
     "sources": [
       "人格 · 中文",
-      "社会 · 关系"
+      "社会 · 关系",
+      "学习成长"
     ],
     "fish": false
   },
@@ -4119,7 +4121,8 @@
     "discovered_at": "2026-12-23T06:43:15+00:00",
     "sources": [
       "情感 · 中文",
-      "自主行动"
+      "自主行动",
+      "学习成长"
     ],
     "fish": false
   },
@@ -5649,7 +5652,9 @@
       "记忆 · 中文",
       "社会 · 关系",
       "人格 · 中文",
-      "学习成长"
+      "学习成长",
+      "情感 · 中文",
+      "自主行动"
     ],
     "fish": false
   },
@@ -14867,7 +14872,8 @@
     "discovered_at": "2026-12-24T19:46:07+00:00",
     "sources": [
       "社会 · 陪伴",
-      "学习成长"
+      "学习成长",
+      "情感 · 中文"
     ],
     "fish": false
   },
@@ -15434,7 +15440,8 @@
       "表达 · 桌宠",
       "情感 · 中文",
       "自主行动",
-      "npm · keywords:dsh-plugin companion"
+      "npm · keywords:dsh-plugin companion",
+      "学习成长"
     ],
     "fish": false
   },
@@ -17351,7 +17358,8 @@
       "社会 · 关系",
       "情感 · 中文",
       "人格 · 中文",
-      "学习成长"
+      "学习成长",
+      "记忆 · 英文"
     ],
     "fish": false
   },
@@ -17683,7 +17691,8 @@
     "discovered_at": "2026-12-24T19:46:07+00:00",
     "sources": [
       "情感 · 中文",
-      "学习成长"
+      "学习成长",
+      "人格 · 中文"
     ],
     "fish": false
   },
@@ -18097,7 +18106,8 @@
     "discovered_at": "2026-12-24T19:46:07+00:00",
     "sources": [
       "社会 · 关系",
-      "人格 · 中文"
+      "人格 · 中文",
+      "学习成长"
     ],
     "fish": false
   },
@@ -18670,7 +18680,11 @@
   "daaaaavid-zhou/dsh-mac-island": {
     "discovered_at": "2026-12-24T19:46:07+00:00",
     "sources": [
-      "社区 · B站"
+      "社区 · B站",
+      "情感 · 中文",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
     ],
     "fish": false
   },
@@ -20314,7 +20328,8 @@
     "sources": [
       "情感 · 中文",
       "人格 · 中文",
-      "学习成长"
+      "学习成长",
+      "自主行动"
     ],
     "fish": false
   },
@@ -21168,7 +21183,8 @@
   "muchen969/dsh-magpie-gui": {
     "discovered_at": "2026-12-24T19:46:07+00:00",
     "sources": [
-      "学习成长"
+      "学习成长",
+      "情感 · 中文"
     ],
     "fish": false
   },
@@ -24454,7 +24470,8 @@
     "discovered_at": "2026-12-25T19:32:58+00:00",
     "sources": [
       "人格 · 中文",
-      "学习成长"
+      "学习成长",
+      "社区 · B站"
     ],
     "fish": false
   },
@@ -26807,7 +26824,8 @@
   "leonchou-168/dsh-chat-extras": {
     "discovered_at": "2026-12-25T19:32:58+00:00",
     "sources": [
-      "自主行动"
+      "自主行动",
+      "学习成长"
     ],
     "fish": false
   },
@@ -28402,7 +28420,8 @@
   "sandyhery/dsh-plugin-winkit": {
     "discovered_at": "2026-12-25T19:32:58+00:00",
     "sources": [
-      "人格 · 中文"
+      "人格 · 中文",
+      "学习成长"
     ],
     "fish": false
   },
@@ -30119,7 +30138,8 @@
     "sources": [
       "社区 · 鲸鱼",
       "社区目录",
-      "社区 · 鲸鱼娘"
+      "社区 · 鲸鱼娘",
+      "学习成长"
     ],
     "fish": true
   },
@@ -30749,7 +30769,8 @@
   "chosenecho/write-together": {
     "discovered_at": "2026-12-26T18:32:06+00:00",
     "sources": [
-      "人格 · 中文"
+      "人格 · 中文",
+      "自主行动"
     ],
     "fish": false
   },
@@ -31484,7 +31505,8 @@
     "discovered_at": "2026-12-26T18:32:06+00:00",
     "sources": [
       "自主行动",
-      "社会 · 关系"
+      "社会 · 关系",
+      "人格 · 中文"
     ],
     "fish": false
   },
@@ -31862,7 +31884,9 @@
       "自主行动",
       "人格 · 中文",
       "学习成长",
-      "项目引用"
+      "项目引用",
+      "记忆 · 中文",
+      "社会 · 关系"
     ],
     "fish": false
   },
@@ -32117,7 +32141,9 @@
       "记忆 · 中文",
       "社会 · 关系",
       "学习成长",
-      "人格 · 中文"
+      "人格 · 中文",
+      "情感 · 中文",
+      "自主行动"
     ],
     "fish": false
   },
@@ -32484,7 +32510,9 @@
     "sources": [
       "情感 · 中文",
       "人格 · 中文",
-      "学习成长"
+      "学习成长",
+      "表达 · 语音",
+      "自主行动"
     ],
     "fish": false
   },
@@ -33164,7 +33192,8 @@
     "discovered_at": "2026-12-26T18:32:06+00:00",
     "sources": [
       "情感 · 中文",
-      "人格 · 中文"
+      "人格 · 中文",
+      "学习成长"
     ],
     "fish": false
   },
@@ -35218,7 +35247,8 @@
       "社区目录",
       "历史回溯",
       "记忆 · 中文",
-      "学习成长"
+      "学习成长",
+      "情感 · 中文"
     ],
     "fish": false
   },
@@ -35478,7 +35508,8 @@
       "人格 · 中文",
       "记忆 · 中文",
       "学习成长",
-      "社会 · 关系"
+      "社会 · 关系",
+      "情感 · 中文"
     ],
     "fish": false
   },
@@ -39838,7 +39869,8 @@
     "sources": [
       "自主行动",
       "人格 · 中文",
-      "学习成长"
+      "学习成长",
+      "记忆 · 中文"
     ],
     "fish": false
   },
@@ -40132,7 +40164,8 @@
   "starfie1d1272/career-compass": {
     "discovered_at": "2026-12-27T18:40:40+00:00",
     "sources": [
-      "情感 · 中文"
+      "情感 · 中文",
+      "人格 · 中文"
     ],
     "fish": false
   },
@@ -40823,7 +40856,8 @@
     "discovered_at": "2026-12-27T18:40:40+00:00",
     "sources": [
       "人格 · 中文",
-      "自主行动"
+      "自主行动",
+      "学习成长"
     ],
     "fish": false
   },
@@ -43317,7 +43351,8 @@
       "社会 · 关系",
       "情感 · 中文",
       "人格 · 中文",
-      "学习成长"
+      "学习成长",
+      "npm · keywords:dsh-plugin companion"
     ],
     "fish": false
   },
@@ -44101,7 +44136,8 @@
   "shj-shj0128/dsh-codex-acp": {
     "discovered_at": "2026-12-28T18:09:08+00:00",
     "sources": [
-      "人格 · 中文"
+      "人格 · 中文",
+      "自主行动"
     ],
     "fish": false
   },
@@ -48157,7 +48193,8 @@
       "记忆 · 中文",
       "社会 · 陪伴",
       "人格 · 中文",
-      "学习成长"
+      "学习成长",
+      "社会 · 关系"
     ],
     "fish": false
   },
@@ -51584,7 +51621,8 @@
   "moranyue/dsh-openrouter-providers": {
     "discovered_at": "2026-12-29T21:14:31+00:00",
     "sources": [
-      "学习成长"
+      "学习成长",
+      "自主行动"
     ],
     "fish": false
   },
@@ -53526,7 +53564,10 @@
   "xiaciyiding24/dsh-wechat-analyzer": {
     "discovered_at": "2026-12-29T21:14:31+00:00",
     "sources": [
-      "历史回溯"
+      "历史回溯",
+      "情感 · 英文",
+      "情感 · 中文",
+      "人格 · 中文"
     ],
     "fish": false
   },
@@ -56346,7 +56387,8 @@
   "person-clouds/dsh-workbench-panel": {
     "discovered_at": "2026-12-30T20:31:27+00:00",
     "sources": [
-      "情感 · 中文"
+      "情感 · 中文",
+      "人格 · 中文"
     ],
     "fish": false
   },
@@ -56520,7 +56562,9 @@
   "124504984/dsh-bili-radio": {
     "discovered_at": "2026-12-30T20:31:27+00:00",
     "sources": [
-      "社会 · 关系"
+      "社会 · 关系",
+      "社区 · B站",
+      "学习成长"
     ],
     "fish": false
   },
@@ -57862,7 +57906,8 @@
   "bslab-cn/dsh-video-review-bslab": {
     "discovered_at": "2026-12-30T20:31:27+00:00",
     "sources": [
-      "自主行动"
+      "自主行动",
+      "学习成长"
     ],
     "fish": false
   },
@@ -58179,7 +58224,8 @@
   "a1525331/weread-obsidian": {
     "discovered_at": "2026-12-30T20:31:27+00:00",
     "sources": [
-      "学习成长"
+      "学习成长",
+      "人格 · 中文"
     ],
     "fish": false
   },
@@ -58445,7 +58491,8 @@
   "hakunemetata/dsh-session-record-recycle": {
     "discovered_at": "2026-12-30T20:31:27+00:00",
     "sources": [
-      "情感 · 中文"
+      "情感 · 中文",
+      "社区 · B站"
     ],
     "fish": false
   },
@@ -58569,14 +58616,16 @@
     "discovered_at": "2026-12-30T20:31:27+00:00",
     "sources": [
       "学习成长",
-      "人格 · 中文"
+      "人格 · 中文",
+      "自主行动"
     ],
     "fish": false
   },
   "lanche0915/dsh-plugin-conversation-bookmarks": {
     "discovered_at": "2026-12-30T20:31:27+00:00",
     "sources": [
-      "学习成长"
+      "学习成长",
+      "人格 · 中文"
     ],
     "fish": false
   },
@@ -59206,7 +59255,8 @@
   "atui-plus/ai-relay-client-configs": {
     "discovered_at": "2026-12-31T20:47:00+00:00",
     "sources": [
-      "社区 · 大肥鱼"
+      "社区 · 大肥鱼",
+      "社区 · 鲸鱼娘"
     ],
     "fish": false
   },
@@ -59933,7 +59983,8 @@
   "yiqi-acembrestellure/dsh-project-session-controller-preset": {
     "discovered_at": "2026-12-31T20:47:00+00:00",
     "sources": [
-      "人格 · 英文"
+      "人格 · 英文",
+      "社会 · 陪伴"
     ],
     "fish": false
   },
@@ -59958,7 +60009,9 @@
     "sources": [
       "人格 · 英文",
       "人格 · 中文",
-      "学习成长"
+      "学习成长",
+      "记忆 · 中文",
+      "社会 · 关系"
     ],
     "fish": false
   },
@@ -60205,7 +60258,12 @@
     "discovered_at": "2026-12-31T20:47:00+00:00",
     "sources": [
       "情感 · 中文",
-      "学习成长"
+      "学习成长",
+      "社区 · B站",
+      "人格 · 中文",
+      "记忆 · 中文",
+      "自主行动",
+      "社会 · 关系"
     ],
     "fish": false
   },
@@ -62314,10 +62372,3251 @@
     "next_check_at": "2027-01-03T20:47:29.139810+00:00"
   },
   "lokicorvus/crosspet": {
-    "attempts": 1,
-    "checked_at": "2026-12-31T20:47:32+00:00",
+    "attempts": 2,
+    "checked_at": "2027-01-01T21:09:31+00:00",
     "decision": "retry",
     "reason": "ValueError",
-    "next_check_at": "2027-01-01T20:47:32.544593+00:00"
+    "next_check_at": "2027-01-02T21:09:31.978505+00:00"
+  },
+  "499596849-jpg/shouye": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "g2nnys/dsh-cos-workbench": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "tpare123/balancepetnext": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "time7zc/chubby-fish": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": true
+  },
+  "yukikaze10086/dsh-buildwordbook": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "heilvstudio/yanqi-releases": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "ctx159847/xingyu-launcher": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "weixi123123/weixi-minecraft-launcher": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "499596849-jpg/dsh-arc-fishperson": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · 鱼插件",
+      "人格 · 英文",
+      "记忆 · 中文",
+      "自主行动",
+      "社会 · 关系",
+      "表达 · 语音",
+      "人格 · 中文",
+      "学习成长",
+      "社区目录"
+    ],
+    "fish": true
+  },
+  "doveli-gu/dsh-showcase": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · 鲸鱼娘",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "gaozhijia1104-a11y/tokenworks-beautify": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "mumu-whale/dafeiyu-voice-lora": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · 鲸鱼娘",
+      "社区 · 仓库名"
+    ],
+    "fish": true
+  },
+  "whysoserious777/yanye": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "xzy-01/dsumanager": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "qq1902828802/feiyu-unified": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · B站",
+      "记忆 · 中文",
+      "自主行动",
+      "社会 · 关系",
+      "表达 · 桌宠",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": true
+  },
+  "sunnyliqwq/deepseek-whale-pet": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "hzq1995/codexpet": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "lilipublic/dsh-fish-mv": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · 鱼插件"
+    ],
+    "fish": true
+  },
+  "djqgzp-hub/puff-whale": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": true
+  },
+  "nianyueripe/mini-world-piano-autoplay-script": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "yyh-001/dsh-x": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社会 · 关系",
+      "情感 · 中文",
+      "人格 · 中文",
+      "npm · 大肥鱼"
+    ],
+    "fish": true
+  },
+  "sunzhinanji/ffmpeg-tool": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "2812016/autoprogramme": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "liu-xiaoyi/tonari": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "yuuhisaka-zym/codex-dragongirl-rust": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "lexisdz/lexis": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "a-c0nstant/wonder_pv": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "soberkeen/agent-hud": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "tian22345667/xizhang": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": true
+  },
+  "passbyyou888/passbyyou888": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": true
+  },
+  "fengpooiiiu/aoiw-jinsb-source": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "iskcaz/pokopop": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "sunsleeping/jingball": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "melon0918/harness-yearbook": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "zzixin448-cell/blog": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "yuyangblue/whalepet": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": true
+  },
+  "fisfzy/feiyu-grind": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "fdc233/xingyuan-study": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "hui2759/dsh-seaside-holiday": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘",
+      "表达 · 桌宠"
+    ],
+    "fish": false
+  },
+  "hcypanda/deepseek-harness-icon": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": true
+  },
+  "mekos2772/dsh-plugin-mimi": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘",
+      "自主行动",
+      "表达 · 桌宠",
+      "学习成长",
+      "npm · keywords:dsh-plugin 桌宠",
+      "社区目录"
+    ],
+    "fish": true
+  },
+  "alsosweet/city-brawl": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "euler-baby/whale-pet": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": true
+  },
+  "untakenj/finnyrene": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘",
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "anwesc/dsh-qqbot-guard": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘",
+      "社区 · 大肥鱼",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "ai4s-yb/dsh-answer-notifier": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "499596849-jpg/arcdream-hub": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 养鱼",
+      "人格 · 英文",
+      "记忆 · 中文",
+      "情感 · 中文",
+      "自主行动",
+      "社会 · 关系",
+      "表达 · 语音",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "dafeiyu-yuyu/jinsb-cn-source": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 仓库名"
+    ],
+    "fish": true
+  },
+  "muse-kunkunkun/dafeiyu-pictures": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 仓库名"
+    ],
+    "fish": true
+  },
+  "dafeiyu-rgb/dafeiyu": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 仓库名"
+    ],
+    "fish": true
+  },
+  "sxz0812/dafeiyu-pet": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 仓库名",
+      "社区 · 大肥鱼"
+    ],
+    "fish": true
+  },
+  "nanchenjiyu/dafeiyu-101-dsh-pet-anim": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 仓库名",
+      "社区 · 大肥鱼"
+    ],
+    "fish": true
+  },
+  "sakurameishi/dafeiyu-meme": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 仓库名",
+      "社区 · 大肥鱼"
+    ],
+    "fish": true
+  },
+  "weicongqiu6-cmd/dafeiyu-xiuxian-pure": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 仓库名"
+    ],
+    "fish": true
+  },
+  "jip550/dafeiyu-pet": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 仓库名"
+    ],
+    "fish": true
+  },
+  "token1008/cuzhiban-dafeiyu-shengxian-fanchang-gongju": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 仓库名",
+      "社区 · 大肥鱼"
+    ],
+    "fish": true
+  },
+  "hui321321/dafeiyu-island": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 仓库名"
+    ],
+    "fish": true
+  },
+  "1310335422q-del/dsh-fishnet": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鱼插件"
+    ],
+    "fish": true
+  },
+  "tdppx/dsh-fishsense-browse": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鱼插件",
+      "社会 · 陪伴",
+      "社区 · B站",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": true
+  },
+  "wojichou/dsh-whale-widget-chatgpt": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼",
+      "人格 · 中文",
+      "学习成长",
+      "自主行动"
+    ],
+    "fish": true
+  },
+  "pidust/dsh-whale-notify": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼",
+      "学习成长"
+    ],
+    "fish": true
+  },
+  "leriuslei/dsh-whalepaper": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼",
+      "社区目录"
+    ],
+    "fish": true
+  },
+  "dntea/dsh-qianwen-whale-bridge": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼"
+    ],
+    "fish": false
+  },
+  "ggboy202616/dsh-whale-studio": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼",
+      "表达 · 桌宠",
+      "社区 · 鲸鱼娘",
+      "情感 · 中文",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": true
+  },
+  "yukarii01/dsh-whale-snap": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼"
+    ],
+    "fish": true
+  },
+  "xiaocan75200/dsh-whale-dashboard": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼"
+    ],
+    "fish": true
+  },
+  "fanyingnie2163663/dsh-whale-care": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼",
+      "情感 · 中文",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长",
+      "社区目录"
+    ],
+    "fish": true
+  },
+  "py473/cysuo-quota": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "codelearnerlu/dsh-session-fit": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "记忆 · 中文",
+      "记忆 · 英文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "602906/dsh-session-categories": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站"
+    ],
+    "fish": false
+  },
+  "wulvfeng/openwiki-webgui": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "情感 · 中文",
+      "社会 · 关系",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "wellsoren/dsh-hi3d": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "donttemos/cft-studio-dsh": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "情感 · 中文",
+      "自主行动",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "mounta1n-18/dsh-rich-content": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "ghjklv770-arch/vsave-download-site": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "self-exiler/dsh-comfyui-prompt-generator": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站"
+    ],
+    "fish": false
+  },
+  "tsechiyuan/dsh-session-manager": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "yansongg-hku/dsh-design-studio": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "情感 · 中文",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "114514stst/dsh-plugin-publii-control": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站"
+    ],
+    "fish": false
+  },
+  "suanova/dsh-medicine": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "人格 · 英文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "huxavier666/brandcraft": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "ueg-lmr/dsh-model-garden": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "情感 · 中文",
+      "自主行动",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "lzzut/anima-pipeline": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "情感 · 中文",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "bit-yuan/dsh-sidebar-sticky-notes": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "tudouzhuzibing/dsh-fleet": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "tiwe0/geochat": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "情感 · 中文",
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "danjuan/openreel-dsh": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "情感 · 中文",
+      "学习成长",
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "hyzenciaga/dsh-ascii-shark-theme": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "quantz8a/skillock": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "xiaoguai009/dsh-laozhoupierce": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "longzhengming1-png/dsh-todo-wall": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "情感 · 中文",
+      "学习成长",
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "crazyshout/dsh-ssh-remote": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "情感 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "1122438/we-plugin4": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "情感 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "kingsznhone/dsh-plugin-orca-pod": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "情感 · 中文",
+      "学习成长"
+    ],
+    "fish": true
+  },
+  "bianminghang002-arch/dsh-go-loomy": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长",
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "elegy17/dsh-root-bridge": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "coolha-com/dsh-agent-business": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "情感 · 中文",
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "baixiaomi-ai/one-thing": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "记忆 · 中文",
+      "情感 · 中文",
+      "学习成长",
+      "自主行动",
+      "社会 · 关系"
+    ],
+    "fish": false
+  },
+  "luobotou9527/dsh-qianwen-cli-dashboard": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "wioaa/dsh-ai-relay": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "lvr0/dsh-aux-failover": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "情感 · 中文",
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "zedeo7/dsh-github-push": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "情感 · 中文"
+    ],
+    "fish": false
+  },
+  "cndoin/cndoin": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "pommespeter/dsh-sjtu": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "anwesc/dsh-mcp-workspace": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "east-lingyi/dsh-font-studio": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "xiaobai1226/dsh-todo-hub": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "tokenrain-luka/dsh-todo-progress": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "katiusu/inksoul": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "facms/dsh-soutubot-image-search": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "kang-gg/dsh-plugin-xiaohan": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长",
+      "自主行动",
+      "表达 · 桌宠"
+    ],
+    "fish": false
+  },
+  "chenjiamian/dsh-session-switch": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "834063245-creator/lantaiagent": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "记忆 · 中文",
+      "自主行动",
+      "社会 · 关系",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "wsit1028/dsh-learning-loop": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "记忆 · 英文"
+    ],
+    "fish": false
+  },
+  "windfarer/dsh-wechat-ai-bridge": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "vixenmeyora/soul-memory": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "记忆 · 中文",
+      "记忆 · 英文",
+      "社会 · 关系",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "light-ei/dsh-ebbing-context": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "记忆 · 中文",
+      "情感 · 中文",
+      "自主行动",
+      "社会 · 关系",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "hengryliang/dsh-plugin-ai-drama": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "记忆 · 中文",
+      "社会 · 关系",
+      "人格 · 中文",
+      "自主行动",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "leriuslei/dsh-personalos": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文"
+    ],
+    "fish": false
+  },
+  "ljk0890/dsh-effort-slider": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "yingjian666/dsh-zh-thinking": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "情感 · 中文",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "fly206/dsh-session-rules": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文"
+    ],
+    "fish": false
+  },
+  "liuyun847/dsh-coordinator-suite": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "841725/dsh-super-agent-preset": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "dsm93721/dsh-zhao-agent": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "社会 · 陪伴",
+      "社会 · 关系",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "zekaishi/dsh-evo-subagent": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "社会 · 陪伴",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "ousiqwq/dsh-soul-desk": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "记忆 · 英文",
+      "社会 · 关系",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长",
+      "社区目录"
+    ],
+    "fish": false
+  },
+  "chen731215-dev/dsh-tavern-v3": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "记忆 · 中文",
+      "社会 · 关系",
+      "情感 · 中文",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "acgn-leilei/dsh-emotion-physio": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "情感 · 英文",
+      "情感 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "cxy117067/dsh-soul-mind": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "表达 · 桌宠",
+      "记忆 · 中文",
+      "社会 · 关系",
+      "情感 · 中文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "istarrydust/dsh-assistant-profile": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "社区 · 大肥鱼",
+      "记忆 · 中文",
+      "社会 · 关系",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长",
+      "社区目录"
+    ],
+    "fish": false
+  },
+  "jinluoshijin/dsh-foundry-suite": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文"
+    ],
+    "fish": false
+  },
+  "linrx0223/dsh-poteto-preset": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "xiaciyiding24/dsh-heshen-chief-secretary": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "cc2027mk2/dsh-watch-phone": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 英文"
+    ],
+    "fish": false
+  },
+  "tc-ai-max/dsh-memory-blackhole": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "记忆 · 英文",
+      "学习成长",
+      "社会 · 关系"
+    ],
+    "fish": false
+  },
+  "mounta1n-18/dsh-teaching-preset": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "lumid0uce/dsh-obsidian-prism": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "自主行动",
+      "社会 · 关系",
+      "表达 · 桌宠",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "dsm93721/dsh-zhao-shishen": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "情感 · 中文",
+      "社会 · 关系",
+      "社会 · 陪伴",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "keliwang/pneuma": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "记忆 · 英文",
+      "自主行动",
+      "社会 · 关系",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "pianoprince/dsh-workspace-mover": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "情感 · 中文",
+      "社会 · 关系",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "unknowbug/dsh-vdesk": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "社会 · 关系",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "lumiacgn/dsh-taskkit": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "czh869452912/dsh-world-engine": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "社会 · 关系",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": true
+  },
+  "civiishit/dsh-knowledge-cards": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "社会 · 关系",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "chenyiyiagnes-bit/dsh-medical-assistant": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "自主行动",
+      "社会 · 关系",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "retbca-cyber/dsh-mall": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "社会 · 关系",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "sergey-akhalkov/dsh-studio": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 英文",
+      "社会 · 陪伴"
+    ],
+    "fish": false
+  },
+  "alexis-ray/dsh-memory-lite": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 英文"
+    ],
+    "fish": false
+  },
+  "randallcmark/aipcs-mcp": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 英文",
+      "社会 · 陪伴"
+    ],
+    "fish": false
+  },
+  "mindtravel/packup": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 英文"
+    ],
+    "fish": false
+  },
+  "dyxang/dsh-magpie-memory-scope": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 英文"
+    ],
+    "fish": false
+  },
+  "cyber-shi/dsh-plugin-place-memory": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 英文"
+    ],
+    "fish": false
+  },
+  "hpoenixf/fundlix-pass": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 英文"
+    ],
+    "fish": false
+  },
+  "kimfirefly/dsh-agent-guard-lite": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 英文"
+    ],
+    "fish": false
+  },
+  "ywsldxk/dsh-cerebellum": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 英文"
+    ],
+    "fish": false
+  },
+  "xinspark/dsh-hindsight-studio": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 英文",
+      "记忆 · 中文",
+      "情感 · 中文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "tingfeng-droid/dsh-tingfeng": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 英文"
+    ],
+    "fish": false
+  },
+  "kirkchinese/dsh-recollect": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 英文",
+      "记忆 · 中文",
+      "社会 · 关系",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "snaiheihei/dsh-snail-memory": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 英文",
+      "记忆 · 中文",
+      "情感 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "dinhdev666/dsh-purge-session": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 英文"
+    ],
+    "fish": false
+  },
+  "bluish-yocean/dsh-auto-memory": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 英文",
+      "社会 · 陪伴"
+    ],
+    "fish": false
+  },
+  "mumu1001ai-jpg/dsh-skydive-voice": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 英文",
+      "记忆 · 中文",
+      "社会 · 关系",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "shad0wwa1ker/dsh-per-request-cost": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文"
+    ],
+    "fish": false
+  },
+  "minxanadu/dsh-lumatide": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "学习成长",
+      "表达 · 桌宠"
+    ],
+    "fish": false
+  },
+  "supersealwqas/dsh-custom-provider-settings": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文"
+    ],
+    "fish": false
+  },
+  "caimalu/dsh-session-wrangler": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "学习成长",
+      "社会 · 关系"
+    ],
+    "fish": false
+  },
+  "albisjee25/albis-aipassport-badge": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "coocier/wechat-auto-ops-mcp": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "ycet/dsh-signal-field": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "自主行动",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "xerxescom/dsh-theme-cinnabar": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文"
+    ],
+    "fish": false
+  },
+  "erlingmijiang/dsh-skill-usage-statistics": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "社会 · 关系"
+    ],
+    "fish": false
+  },
+  "xiaoxuxwy/xiaoxu": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 英文",
+      "社会 · 陪伴"
+    ],
+    "fish": false
+  },
+  "canglight/dsh-chain": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 英文",
+      "社区 · 大肥鱼",
+      "记忆 · 中文",
+      "社会 · 关系",
+      "情感 · 中文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "xiaciyiding24/dsh-viral-radar": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 英文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "xiaciyiding24/dsh-mind-soothe": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 英文",
+      "社会 · 陪伴",
+      "情感 · 中文",
+      "社区目录"
+    ],
+    "fish": false
+  },
+  "jl-zbr/dsh-mobile-remote": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "jy129279/dsh-local-ai": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "fragrantlotus/dsh-plugin-chinese": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "wellsoren/dsh-skill-lazy": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "wellsoren/dsh-secret-redaction": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "lyaqanyi/dsh-openkodo": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "sunle6161/dsh-skill-zh-hints": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "onlyreme/dsh-conv-folder": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "oak-barrel/open-branch-tree": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "adriana-fang/dsh-window-pin-windows": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 关系"
+    ],
+    "fish": false
+  },
+  "umbrellakma/dsh-step-narration": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 关系"
+    ],
+    "fish": false
+  },
+  "wioaa/dsh-config-workbench": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 陪伴"
+    ],
+    "fish": false
+  },
+  "cndoin/dsh-custom-theme": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 陪伴"
+    ],
+    "fish": false
+  },
+  "maxwell-feng/dsh-kingdee": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 陪伴"
+    ],
+    "fish": false
+  },
+  "leriuslei/dsh-readmate": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 陪伴",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "waynezhon/session-island": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 陪伴"
+    ],
+    "fish": false
+  },
+  "kimfirefly/dsh-coral-pet": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 陪伴"
+    ],
+    "fish": false
+  },
+  "qubyyang/awesome-ios-sim": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 陪伴"
+    ],
+    "fish": false
+  },
+  "gyz187/dsh-kdl-voice": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 陪伴",
+      "表达 · 桌宠",
+      "表达 · 语音",
+      "自主行动",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "jj-tian/dsh-blender-preview": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 陪伴"
+    ],
+    "fish": false
+  },
+  "drag0nm/matlab-dsh": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 陪伴"
+    ],
+    "fish": false
+  },
+  "oefldlb-cyber/dsh-owner-call": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 陪伴",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "yangdw2024/omni-desktop-mcp": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 陪伴"
+    ],
+    "fish": false
+  },
+  "t-splines/dsh-compaction-policy-engine": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 陪伴",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "olivercj/dsh-notice-hooks": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 陪伴"
+    ],
+    "fish": false
+  },
+  "ushio155/dsh-composer-balance": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "表达 · 桌宠"
+    ],
+    "fish": false
+  },
+  "wenxig/anti-deepseek": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "path-of-agents/pob4agents": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "charlie-xl-max/antigravity-pet-desktop": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "8382-jerry/ai-office-assets": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "kukemc/bili-cli": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "godheimarw/dsh-efficient-ui": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "solomonzhao2-cyber/gemini-neko-pet": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "gumekn/wechat-muse-companion": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "mrsgsa/dsh-tokyo-night": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": true
+  },
+  "yellowjimmyfan/keqing-pet": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "escape9th/x-post-reader": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "jingsemiao/stellaris-jsm-anglers-catalytic-processing": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "xtzdd/world-execute-me-pv": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "whiteknightk/velvetrate": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "ignia-paralis/deepseek-rice-cursor": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": true
+  },
+  "anliaoh/jingyumic": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "manuelpaulo/awesome-mitnc": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "taboomagic0201/pbz_xe": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "day7post/antigravity-liquid-glass": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "moonhole/ai-puzzle-fighter": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "zhang802347/dsh-listen-speak": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "handsometurtle0307/mystic-turtle-launcher": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "hutaifu/dsh-plugins": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "情感 · 中文",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "luna-ai-infra/video-studio-skill": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "andrew/ultimate-awesome": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "byfbaish/space-characters": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼",
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "kirkchinese/dsh-self-curation": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘",
+      "社区 · B站",
+      "记忆 · 中文",
+      "社会 · 关系",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "trest19/xiaojing": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "inkflow-ime/inkflow-themes": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": false
+  },
+  "dwrgtxdy/whale-chan-weekly": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 鲸鱼娘"
+    ],
+    "fish": true
+  },
+  "zaofan-make/dsh-qqbot-plugins": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "raven3005672/dsh-plugin-im-remote-control": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "bslab-cn/dsh-token-ledger-bslab": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "ta9y/dsh-token-monitor": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "lugabeeee/linkgrab": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "情感 · 中文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "mingzeng21/dsh-obsidian": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "guyou9799/dsh-auth-cookie-sweep": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · B站",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "darvinini-xray/dsh-attachment-check": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "xyfann/dsh-api-scout-nocn": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "punkcanyang/dsh-infinite-canvas": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "y-king666/my-dsh-plugins": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "qianhaoq/qh-dsh-weixin": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长",
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "laaaahaaaa/dsh-device-bridge": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "ghjklv770-arch/dsh-video-background-studio": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "9fenyu/wb2api": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "zeng6125-rgb/dsh-usage-heatmap": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "cfanseal/dsh-qmemory": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "情感 · 中文",
+      "自主行动",
+      "社会 · 关系",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "zgq0106/dsh-restart-wake": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "情感 · 中文",
+      "社会 · 关系",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "tingfeng-droid/dsh-yuanji": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "社会 · 关系",
+      "情感 · 中文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "rainyheartzhuo-png/dsh-deepsleep": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "ye-zi-ming/dsh-backstitch": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "记忆 · 中文",
+      "社会 · 关系",
+      "情感 · 中文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "ydd12333/dsh-job-hunter": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "ljk0890/dsh-image": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文"
+    ],
+    "fish": false
+  },
+  "naturalth2012/classics-atlas": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文"
+    ],
+    "fish": false
+  },
+  "lctfwyt/dsh-liuyao": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "自主行动",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "xiaocxiaohai666/dsh-prompt-board-clean": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "ebony-vinyl/eac-design-world": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "qgao233/dsh-concat-mcp": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "jasperpengc/agent-blackbox": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "tallahandsome-ux/dsh-fetch-search": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "自主行动",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "codelearnerlu/dsh-occlusion-throttle": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "forrestsweet/dsh-agent-replay": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "jeanrong/dsh-session-kit": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "aivu501/dsh-session-archive": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "qing45/dsh-ql-translate": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "anjianhe/dsh-novel-studio": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "aivu501/dsh-usage-stats": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长",
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "fengyevvv/dsh-egress-router": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "laurence8023/dsh-ig5-badge-hider": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "2503455457-max/dsh-reasoning-translate-zh": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "han0725/dsh-pinned-question": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "abcd753951-gg/dsh-claude-mode": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "shuizhaotzh/dsh-align-gate": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "yaoxh-git/dsh-charge-overlay": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "yxccai/dsh-model-thinking": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "zuiyushang/dsh-conversation-search-plugin": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "catnuko/dsh-t3-acp-bridge": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "hffs6/dsh-thought-narrator": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "kirkchinese/citeciter": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 关系",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "lws2004/agent-tools-rs": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 关系",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "kleinklein0824/dsh-huohou": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 关系",
+      "情感 · 中文",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "tylooe/dsh-pojia": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 关系",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "liu20210928/dsh-life-zip": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 关系",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "chenqianyu486-sys/dsh-zju-lecture-note": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 关系",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "zzzzxy99/dsh-context-handover": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社会 · 关系",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "hshsgxlj/let-ai-stardew": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "社区 · 大肥鱼"
+    ],
+    "fish": false
+  },
+  "phemj/dsh-submodel-mcp": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "chinokoyuki/dsh-anime-model-avatars": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "dsh-novel-lab/dsh-media-studio": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "hexin1997/dsh-remote-pro": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "dangpangch/dsh-wsl": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "xiaocxiaohai666/dsh-tool-stable-diffusion": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "ianpaws/basalt-control": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "xinspark/dsh-better-session-topbar": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "siweina/dsh-novel-writer": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "moyongxing5-ops/dsh-plugin-ai-quota-resume": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "hyrinx/dsh-plugin-open-with": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文"
+    ],
+    "fish": false
+  },
+  "zhuliyi10/scan-reader": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "b6vbtckmz8-afk/dsh-bot-router": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "zjkl0330/dsh-our-free-model-balance-zxp": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "自主行动",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "kirkchinese/dsh-capability-catalog": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "t-splines/dsh-lite": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "kkezzzz/dsh-server-console": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "lumid0uce/dsh-motion": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "自主行动",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "hjr1391/ambition-prompts": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "another-solution-lab/ambition-prompts": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "情感 · 中文",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "fatatalia/dsh-ollama-quota": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "sparkjokerben/dsh-proactive-compact": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "kokodayyyo/dsh-context-trimmer": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "vae2337/dsh-render-perf": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "brainleech198/dsh_color_folder": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "chaosen315/dsh-forum": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "wan-hua/dsh-session-continuity-pirten": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "lygus-496/dsh-cyui": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "nonamelego/dsh-catppuccin-theme": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "charles-fin-leo-mc/dsh-kb-layers": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "tobyberry666/md-ai-reader": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "bslab-cn/dsh-task-notify-bslab": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "bslab-cn/dsh-screenshot-bslab": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "bslab-cn/dsh-compact-layout-bslab": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "pgjh/dsh-model-metadata": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "jiahui-huang1/dsh-latex-formula-editor": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "blobfishsteelliu/dsh-city-and-metro": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "jiahui-huang1/dsh-linked-workspace": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "istarrydust/dsh-chat-edit": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "jinluoshijin/dsh-stardew-livefarmer": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "cogit-oergo-sum/dsh-secret-drop": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "pxvp2008/dsh-feishu-pilot": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "itinerary200/dsh-layered-translation": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "qgao233/dsh-workflow": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "huanyu-a/dsh-ssh-hub": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "oldcat-cn/dsh-pricing-window": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "cui-2017/dsh-model-matrix": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "magicic/rate-limit-watch": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "xinspark/dsh-win-pwsh7": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "zaofan-make/dsh-deepseek-tools": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "charles-fin-leo-mc/dsh-skill-curator": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "hyee/dsh-auto-slim": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "codelearnerlu/dsh-reading-comfort": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "jasperpengc/dsh-agent-blackbox": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "ruanimal/dsh-sidebar-panel-buttons": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "42ans/toolantifriction": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "hast-1924/dsh-turn-shutdown": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "自主行动"
+    ],
+    "fish": false
+  },
+  "lxwxy62-design/dsh-line-bot": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "ousiqwq/dsh-team-desk": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "jackywxsz/dsh-creator": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "yehuoshun/dsh-prompt-nul-guard": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "wjq416/dsh-ai-voice-polish": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "masic123/dsh-plugins": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "wftxybz/dsh-study-helper": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "lutra23/dsh-project-forge": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "t-splines/dsh-web-fallback-chain": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "lvsugars/dsh-web-launcher": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "charles-fin-leo-mc/dsh-skin-liquid-pistachio": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "bslab-cn/dsh-ui-zoom-bslab": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "bslab-cn/dsh-omni-link-bslab": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "yatsarselah/dsh-unfocused-alert": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "bit0620/dsh-worldquant": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": true
+  },
+  "ender-candle/dsh-cost-meter-price-setter": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "snaiheihei/dsh-siyuan-export": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "kncrjvirx/dsh-browser-fetch": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "lumid0uce/dsh-acp-window-guard": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "hongzongzi/dsh-aicosmos": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "hui-xu-ai/wensu": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "xiaciyiding24/dsh-job-hunter": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文"
+    ],
+    "fish": false
+  },
+  "felixpu/dsh-env-inspector-plus": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "人格 · 中文",
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "awayfawa/dsh-fastboot": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "memories-coder/dsh-plugin-android-apk": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "istarrydust/dsh-workbuddy-suite": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "sunset-shimmer-devil/dsh-astra": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "zmengle/dsh-plugin-ark-image-gen": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "zeki520/dsh-boot-nexus": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "ia0503/dsh-advisor-seat": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "tiata78/dsh-token-slim": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "xiaciyiding24/dsh-fin-marketing": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "xiaoyuyu6420/dsh-ngplus": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "ushio155/dsh-verify-cheap": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "学习成长"
+    ],
+    "fish": false
+  },
+  "yinjinpao2/cortico-world-whale-skin-showcase": {
+    "discovered_at": "2027-01-01T21:05:41+00:00",
+    "sources": [
+      "npm · 大肥鱼"
+    ],
+    "fish": true
+  },
+  "20260320hz/yang-tiao-da-fei-yu": {
+    "checked_at": "2027-01-01T21:06:18+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1501553913,
+    "commit": "3e10d59511f0789c15aa916cc80dfddcff8caeff",
+    "next_check_at": "2027-01-04T21:06:18.842355+00:00"
+  },
+  "12hhdd/dafeiyu-qq-extension": {
+    "checked_at": "2027-01-01T21:06:37+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1429803486,
+    "commit": "4e9aac57be0a16e969e93de576dcb80ee4ed1cd6",
+    "next_check_at": "2027-01-04T21:06:37.466469+00:00"
+  },
+  "17310545446/dafeiyu-mac": {
+    "checked_at": "2027-01-01T21:06:46+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1433880757,
+    "commit": "c428938e777ef777f8661ef6d122633dbe06d8b2",
+    "next_check_at": "2027-01-04T21:06:46.517532+00:00"
+  },
+  "2167504470/cyber-dafeiyu": {
+    "checked_at": "2027-01-01T21:07:15+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1432351270,
+    "commit": "2d9ac54b0e4b94040c7de606d4fa1435458aef3c",
+    "next_check_at": "2027-01-04T21:07:15.905031+00:00"
+  },
+  "3185140166/dafeiyu-for-mac": {
+    "checked_at": "2027-01-01T21:07:34+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1435771713,
+    "commit": "953d560d7bed8369c5bdd071a2003b2378f2e6aa",
+    "next_check_at": "2027-01-04T21:07:34.703275+00:00"
+  },
+  "0x18d/dsh-tavern-v2": {
+    "checked_at": "2027-01-01T21:07:54+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1367170821,
+    "commit": "b83c452f5a24e8a6712be66d05038c58cd34b515",
+    "next_check_at": "2027-01-04T21:07:54.833072+00:00"
+  },
+  "1093445609/ai-": {
+    "checked_at": "2027-01-01T21:07:57+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1458471042,
+    "commit": "ab0dc37ed10021afa4589e1e67861967958d076f",
+    "next_check_at": "2027-01-04T21:07:57.443187+00:00"
+  },
+  "1156269801-lang/desktop-pet-live2d": {
+    "checked_at": "2027-01-01T21:07:59+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1451511697,
+    "commit": "25e9b7827d8b651585f54c5bc597aba1a95c37c1",
+    "next_check_at": "2027-01-04T21:07:59.999073+00:00"
+  },
+  "123456qwerty-666/lingshu": {
+    "checked_at": "2027-01-01T21:08:02+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1441869181,
+    "commit": "09287aabe69d651feabcccb5ea786d1b832116ac",
+    "next_check_at": "2027-01-04T21:08:02.147854+00:00"
+  },
+  "1311823723/fat-fish-companion": {
+    "checked_at": "2027-01-01T21:08:11+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1435344194,
+    "commit": "cb9d4b5d0555ce86a19326741c27acfd0eca1712",
+    "next_check_at": "2027-01-04T21:08:11.199459+00:00"
+  },
+  "2074851180qw-code/fishpet-android": {
+    "checked_at": "2027-01-01T21:08:23+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1432143410,
+    "commit": "906e16e39a2cba1035c60d387f914966fd535cf0",
+    "next_check_at": "2027-01-04T21:08:23.633761+00:00"
+  },
+  "2651984843-svg/fatfish": {
+    "checked_at": "2027-01-01T21:08:30+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1444022339,
+    "commit": "29765c868cf26ed22b392b3dd0f6d0894bb23d5f",
+    "next_check_at": "2027-01-04T21:08:30.509293+00:00"
+  },
+  "26yzt/xiaod-qq": {
+    "checked_at": "2027-01-01T21:08:33+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1438253913,
+    "commit": "caa508fac889dbf7e4dc81668006f5d6f219a91e",
+    "next_check_at": "2027-01-04T21:08:33.059284+00:00"
+  },
+  "3651407074/dafeiyu-qq": {
+    "checked_at": "2027-01-01T21:08:49+00:00",
+    "decision": "hold",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1492200063,
+    "commit": "8216b8dd7504976f91c4dd8b635a3dfd05f291a6",
+    "next_check_at": "2027-01-04T21:08:49.159396+00:00"
+  },
+  "51921hk/whalelife-plugin-home": {
+    "checked_at": "2027-01-01T21:08:57+00:00",
+    "decision": "reject",
+    "reason": "文档审核未通过或证据不足",
+    "policy": "companion-1",
+    "github_repo_id": 1505126815,
+    "commit": "2af809ce23eb3f9d6a0ce6378c6402dded623080",
+    "next_check_at": "2027-01-15T21:08:57.458294+00:00"
   }
 }
