@@ -1,172 +1,55 @@
 {
-  "at": "2027-01-01T21:02:44+00:00",
+  "at": "2027-01-02T19:09:42+00:00",
   "queries": [
     {
       "source": "GitHub",
       "group": "社区 · 大肥鱼",
-      "q": "\"大肥鱼\" \"DeepSeek\" in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "\"大肥鱼\" \"DeepSeek\" in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 1,
-      "total": 209,
+      "total": 196,
       "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "社区 · 鲸鱼娘",
-      "q": "\"鲸鱼娘\" in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "\"鲸鱼娘\" in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 1,
-      "total": 142,
+      "total": 151,
       "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "社区 · 养鱼",
-      "q": "\"养鱼\" \"DSH\" in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "\"养鱼\" \"DSH\" in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 1,
-      "total": 6,
-      "returned": 6,
+      "total": 7,
+      "returned": 7,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "社区 · 仓库名",
-      "q": "dafeiyu in:name archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "dafeiyu in:name archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 1,
-      "total": 23,
-      "returned": 23,
+      "total": 27,
+      "returned": 27,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "社区 · 鱼插件",
-      "q": "dsh-fish in:name archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "dsh-fish in:name archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 1,
-      "total": 9,
-      "returned": 9,
+      "total": 12,
+      "returned": 12,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "社区 · 鲸鱼",
-      "q": "dsh-whale in:name archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
-      "page": 1,
-      "total": 18,
-      "returned": 18,
-      "incomplete": false
-    },
-    {
-      "source": "GitHub",
-      "group": "社区 · B站",
-      "q": "topic:dsh-plugin B站 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
-      "page": 1,
-      "total": 140,
-      "returned": 100,
-      "incomplete": false
-    },
-    {
-      "source": "GitHub",
-      "group": "人格 · 中文",
-      "q": "topic:dsh-plugin 人设 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
-      "page": 1,
-      "total": 592,
-      "returned": 100,
-      "incomplete": false
-    },
-    {
-      "source": "GitHub",
-      "group": "人格 · 英文",
-      "q": "topic:dsh-plugin persona in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
-      "page": 1,
-      "total": 97,
-      "returned": 97,
-      "incomplete": false
-    },
-    {
-      "source": "GitHub",
-      "group": "记忆 · 中文",
-      "q": "topic:dsh-plugin 长期记忆 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
-      "page": 1,
-      "total": 182,
-      "returned": 100,
-      "incomplete": false
-    },
-    {
-      "source": "GitHub",
-      "group": "记忆 · 英文",
-      "q": "topic:dsh-plugin memory in:name,description archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
-      "page": 1,
-      "total": 85,
-      "returned": 85,
-      "incomplete": false
-    },
-    {
-      "source": "GitHub",
-      "group": "情感 · 中文",
-      "q": "topic:dsh-plugin 心情 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
-      "page": 1,
-      "total": 303,
-      "returned": 100,
-      "incomplete": false
-    },
-    {
-      "source": "GitHub",
-      "group": "情感 · 英文",
-      "q": "topic:dsh-plugin emotion in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
-      "page": 1,
-      "total": 16,
-      "returned": 16,
-      "incomplete": false
-    },
-    {
-      "source": "GitHub",
-      "group": "学习成长",
-      "q": "topic:dsh-plugin 成长 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
-      "page": 1,
-      "total": 621,
-      "returned": 100,
-      "incomplete": false
-    },
-    {
-      "source": "GitHub",
-      "group": "自主行动",
-      "q": "topic:dsh-plugin 主动聊天 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
-      "page": 1,
-      "total": 329,
-      "returned": 100,
-      "incomplete": false
-    },
-    {
-      "source": "GitHub",
-      "group": "社会 · 关系",
-      "q": "topic:dsh-plugin 关系记忆 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
-      "page": 1,
-      "total": 203,
-      "returned": 100,
-      "incomplete": false
-    },
-    {
-      "source": "GitHub",
-      "group": "社会 · 陪伴",
-      "q": "topic:dsh-plugin companion in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
-      "page": 1,
-      "total": 100,
-      "returned": 100,
-      "incomplete": false
-    },
-    {
-      "source": "GitHub",
-      "group": "表达 · 桌宠",
-      "q": "topic:dsh-plugin 桌宠 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
-      "page": 1,
-      "total": 56,
-      "returned": 56,
-      "incomplete": false
-    },
-    {
-      "source": "GitHub",
-      "group": "表达 · 语音",
-      "q": "topic:dsh-plugin 语音陪伴 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "dsh-whale in:name archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 1,
       "total": 24,
       "returned": 24,
@@ -174,218 +57,362 @@
     },
     {
       "source": "GitHub",
-      "group": "社区 · 大肥鱼",
-      "q": "\"大肥鱼\" \"DeepSeek\" in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
-      "page": 2,
-      "total": 209,
+      "group": "社区 · B站",
+      "q": "topic:dsh-plugin B站 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 1,
+      "total": 145,
       "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
-      "group": "社区 · 鲸鱼娘",
-      "q": "\"鲸鱼娘\" in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "group": "人格 · 中文",
+      "q": "topic:dsh-plugin 人设 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 1,
+      "total": 706,
+      "returned": 100,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "人格 · 英文",
+      "q": "topic:dsh-plugin persona in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 1,
+      "total": 92,
+      "returned": 92,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "记忆 · 中文",
+      "q": "topic:dsh-plugin 长期记忆 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 1,
+      "total": 212,
+      "returned": 100,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "记忆 · 英文",
+      "q": "topic:dsh-plugin memory in:name,description archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 1,
+      "total": 70,
+      "returned": 70,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "情感 · 中文",
+      "q": "topic:dsh-plugin 心情 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 1,
+      "total": 395,
+      "returned": 100,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "情感 · 英文",
+      "q": "topic:dsh-plugin emotion in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 1,
+      "total": 19,
+      "returned": 19,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "学习成长",
+      "q": "topic:dsh-plugin 成长 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 1,
+      "total": 710,
+      "returned": 100,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "自主行动",
+      "q": "topic:dsh-plugin 主动聊天 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 1,
+      "total": 328,
+      "returned": 100,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "社会 · 关系",
+      "q": "topic:dsh-plugin 关系记忆 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 1,
+      "total": 236,
+      "returned": 100,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "社会 · 陪伴",
+      "q": "topic:dsh-plugin companion in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 1,
+      "total": 98,
+      "returned": 98,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "表达 · 桌宠",
+      "q": "topic:dsh-plugin 桌宠 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 1,
+      "total": 52,
+      "returned": 52,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "表达 · 语音",
+      "q": "topic:dsh-plugin 语音陪伴 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 1,
+      "total": 20,
+      "returned": 20,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "社区 · 大肥鱼",
+      "q": "\"大肥鱼\" \"DeepSeek\" in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 2,
-      "total": 142,
-      "returned": 42,
+      "total": 197,
+      "returned": 97,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "社区 · 鲸鱼娘",
+      "q": "\"鲸鱼娘\" in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 2,
+      "total": 152,
+      "returned": 52,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "社区 · B站",
-      "q": "topic:dsh-plugin B站 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin B站 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 2,
-      "total": 140,
-      "returned": 40,
+      "total": 145,
+      "returned": 45,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "人格 · 中文",
-      "q": "topic:dsh-plugin 人设 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 人设 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 2,
-      "total": 592,
+      "total": 706,
       "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "记忆 · 中文",
-      "q": "topic:dsh-plugin 长期记忆 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 长期记忆 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 2,
-      "total": 182,
-      "returned": 82,
+      "total": 212,
+      "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "情感 · 中文",
-      "q": "topic:dsh-plugin 心情 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 心情 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 2,
-      "total": 303,
+      "total": 395,
       "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "学习成长",
-      "q": "topic:dsh-plugin 成长 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 成长 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 2,
-      "total": 621,
+      "total": 710,
       "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "自主行动",
-      "q": "topic:dsh-plugin 主动聊天 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 主动聊天 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 2,
-      "total": 329,
+      "total": 328,
       "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "社会 · 关系",
-      "q": "topic:dsh-plugin 关系记忆 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 关系记忆 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 2,
-      "total": 203,
+      "total": 236,
       "returned": 100,
-      "incomplete": false
-    },
-    {
-      "source": "GitHub",
-      "group": "社区 · 大肥鱼",
-      "q": "\"大肥鱼\" \"DeepSeek\" in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
-      "page": 3,
-      "total": 209,
-      "returned": 9,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "人格 · 中文",
-      "q": "topic:dsh-plugin 人设 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 人设 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 3,
-      "total": 592,
+      "total": 706,
       "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
-      "group": "情感 · 中文",
-      "q": "topic:dsh-plugin 心情 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "group": "记忆 · 中文",
+      "q": "topic:dsh-plugin 长期记忆 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 3,
-      "total": 303,
+      "total": 212,
+      "returned": 12,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "情感 · 中文",
+      "q": "topic:dsh-plugin 心情 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 3,
+      "total": 395,
       "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "学习成长",
-      "q": "topic:dsh-plugin 成长 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 成长 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 3,
-      "total": 621,
+      "total": 710,
       "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "自主行动",
-      "q": "topic:dsh-plugin 主动聊天 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 主动聊天 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 3,
-      "total": 329,
+      "total": 328,
       "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "社会 · 关系",
-      "q": "topic:dsh-plugin 关系记忆 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 关系记忆 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 3,
-      "total": 203,
-      "returned": 3,
+      "total": 236,
+      "returned": 36,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "人格 · 中文",
-      "q": "topic:dsh-plugin 人设 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 人设 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 4,
-      "total": 592,
+      "total": 706,
       "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "情感 · 中文",
-      "q": "topic:dsh-plugin 心情 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 心情 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 4,
-      "total": 303,
-      "returned": 3,
+      "total": 395,
+      "returned": 95,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "学习成长",
-      "q": "topic:dsh-plugin 成长 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 成长 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 4,
-      "total": 621,
+      "total": 710,
       "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "自主行动",
-      "q": "topic:dsh-plugin 主动聊天 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 主动聊天 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 4,
-      "total": 329,
-      "returned": 29,
+      "total": 328,
+      "returned": 28,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "人格 · 中文",
-      "q": "topic:dsh-plugin 人设 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 人设 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 5,
-      "total": 592,
+      "total": 706,
       "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "学习成长",
-      "q": "topic:dsh-plugin 成长 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 成长 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 5,
-      "total": 621,
+      "total": 710,
       "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "人格 · 中文",
-      "q": "topic:dsh-plugin 人设 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 人设 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 6,
-      "total": 592,
-      "returned": 92,
-      "incomplete": false
-    },
-    {
-      "source": "GitHub",
-      "group": "学习成长",
-      "q": "topic:dsh-plugin 成长 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
-      "page": 6,
-      "total": 621,
+      "total": 706,
       "returned": 100,
       "incomplete": false
     },
     {
       "source": "GitHub",
       "group": "学习成长",
-      "q": "topic:dsh-plugin 成长 in:name,description,readme archived:false fork:false pushed:>=2026-12-31T20:43:32Z",
+      "q": "topic:dsh-plugin 成长 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 6,
+      "total": 710,
+      "returned": 100,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "人格 · 中文",
+      "q": "topic:dsh-plugin 人设 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
       "page": 7,
-      "total": 621,
-      "returned": 21,
+      "total": 706,
+      "returned": 100,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "学习成长",
+      "q": "topic:dsh-plugin 成长 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 7,
+      "total": 710,
+      "returned": 100,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "人格 · 中文",
+      "q": "topic:dsh-plugin 人设 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 8,
+      "total": 706,
+      "returned": 6,
+      "incomplete": false
+    },
+    {
+      "source": "GitHub",
+      "group": "学习成长",
+      "q": "topic:dsh-plugin 成长 in:name,description,readme archived:false fork:false pushed:>=2027-01-01T21:02:44Z",
+      "page": 8,
+      "total": 710,
+      "returned": 10,
       "incomplete": false
     },
     {
@@ -402,35 +429,35 @@
       "group": "npm · 大肥鱼",
       "q": "大肥鱼",
       "page": 1,
-      "total": 39619,
+      "total": 39629,
       "returned": 100,
-      "repositories": 79
+      "repositories": 78
     },
     {
       "source": "npm",
       "group": "npm · keywords:dsh-plugin companion",
       "q": "keywords:dsh-plugin companion",
       "page": 1,
-      "total": 23352,
+      "total": 23460,
       "returned": 100,
-      "repositories": 89
+      "repositories": 88
     },
     {
       "source": "npm",
       "group": "npm · keywords:dsh-plugin 桌宠",
       "q": "keywords:dsh-plugin 桌宠",
       "page": 1,
-      "total": 23352,
+      "total": 23460,
       "returned": 100,
       "repositories": 83
     }
   ],
   "next": {},
   "submissions": 0,
-  "incremental_since": "2027-01-01T21:02:44+00:00",
+  "incremental_since": "2027-01-02T19:09:42+00:00",
   "mode": "incremental",
   "offset": 0,
-  "unique": 2617,
+  "unique": 2780,
   "errors": 0,
   "sources": {
     "directory_rows": 51165,
@@ -447,13 +474,13 @@
       "references": 371
     }
   },
-  "new_candidates": 380,
-  "pending": 7864,
+  "new_candidates": 358,
+  "pending": 8225,
   "monthly": {
     "month": "2027-01",
     "total": 1252,
-    "reviewed": 49,
-    "held": 15,
+    "reviewed": 97,
+    "held": 30,
     "removed": 0
   }
 }

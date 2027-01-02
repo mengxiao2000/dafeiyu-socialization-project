@@ -1,7 +1,7 @@
 {
-  "completed_at": "2027-01-01T21:10:43+00:00",
+  "completed_at": "2027-01-02T19:17:39+00:00",
   "inspected": 80,
   "reviewed": 50,
-  "changed": 61,
-  "deferred_errors": 1
+  "changed": 59,
+  "deferred_errors": 3
 }

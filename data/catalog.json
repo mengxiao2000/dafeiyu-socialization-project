@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "projects": [
     {
       "repo": "wxy11117/DSH-Memory",
@@ -875,28 +875,28 @@
       "github_repo_id": 1427777511,
       "repo": "AIcivilization/dsh-her",
       "source_url": "https://github.com/AIcivilization/dsh-her",
-      "version": "0.11.4",
+      "version": "0.11.6",
       "stars": 18,
       "github_description": "🐳 鲸鱼娘的身体引擎：住在壁纸里、浮在桌面上、住在网页和手机里，会说话、会听、会先开口、记得你。DeepSeek Harness (dsh) 插件 · A body engine for AI desktop companions.",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-31T20:47:38+00:00",
-      "commit": "ad19ad6d6ca1f4f1a5ca8ef96cb1ac37c845a2ad",
+      "last_checked_at": "2027-01-02T19:13:04+00:00",
+      "commit": "90446b2023a179149f621f07effb582288a77e85",
       "readme_sha": "6712e5fc5fa5ebe534d60f0ee29aec84dcb03d6f",
       "dsh_manifest": true,
-      "analysis_signature": "fe5d9313611d1f28209def73699e6ae633bd7976a3e4f7446e33b320df62ed28",
+      "analysis_signature": "6e106202f083bb744f081304eb103a1db3d874d9ca627048508e06f7db04cddc",
       "id": "aicivilization/dsh-her",
       "name": "dsh-her",
       "admission": {
         "version": "companion-1",
-        "scene": "鲸鱼娘桌宠会主动开口、记得你说过的事，可摸头互动并粘贴人设卡切换角色。",
+        "scene": "鲸鱼娘桌宠会主动开口、记得你说过的事，点她或摸头有反应，可粘贴人设卡换角色。",
         "quote": "- 📒 **记得你**：你说过的事她记得，只存在你自己的电脑上。",
-        "url": "https://github.com/AIcivilization/dsh-her/blob/ad19ad6d6ca1f4f1a5ca8ef96cb1ac37c845a2ad/README.md#L47"
+        "url": "https://github.com/AIcivilization/dsh-her/blob/90446b2023a179149f621f07effb582288a77e85/README.md#L47"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "你回到电脑前，桌面上的鲸鱼娘会先开口说一句；你按住她摸摸头，她立刻有动作。你说过的事她会记住，下次聊天还能接上，角色和声音也能按喜好更换。",
-      "focus": "首次启动只下载勾选的设计包，之后可在「她 → 设计包 → 默认设计包」补装；聊天需先配置可用模型。",
+      "description_zh": "你回到电脑前，桌面上的鲸鱼娘会先开口说一句；点她或按住摸摸头，她立刻有动作。你说过的事她会记住，只存在本机，还能粘贴人设卡换角色。",
+      "focus": "聊天需先配置可用模型；记忆与设置仅存本机，API key 存系统钥匙串。",
       "dimensions": [
         "memory",
         "agency",
@@ -907,35 +907,31 @@
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
-          "url": "https://github.com/AIcivilization/dsh-her/blob/ad19ad6d6ca1f4f1a5ca8ef96cb1ac37c845a2ad/README.md#L47",
+          "url": "https://github.com/AIcivilization/dsh-her/blob/90446b2023a179149f621f07effb582288a77e85/README.md#L47",
           "dimension": "memory",
           "quote": "- 📒 **记得你**：你说过的事她记得，只存在你自己的电脑上。",
           "note": "memory · README L47"
         },
         {
-          "url": "https://github.com/AIcivilization/dsh-her/blob/ad19ad6d6ca1f4f1a5ca8ef96cb1ac37c845a2ad/README.md#L45",
+          "url": "https://github.com/AIcivilization/dsh-her/blob/90446b2023a179149f621f07effb582288a77e85/README.md#L45",
           "dimension": "agency",
           "quote": "- 💬 **会先开口**：你回到电脑前、有事快到了，她会主动说一句。不吵，夜里不打扰。",
           "note": "agency · README L45"
         },
         {
-          "url": "https://github.com/AIcivilization/dsh-her/blob/ad19ad6d6ca1f4f1a5ca8ef96cb1ac37c845a2ad/README.md#L44",
+          "url": "https://github.com/AIcivilization/dsh-her/blob/90446b2023a179149f621f07effb582288a77e85/README.md#L46",
           "dimension": "expression",
-          "quote": "- 🎙️ **语音聊天**：按一下快捷键说话，说完自动发出；她说话时你开口就能打断她。",
-          "note": "expression · README L44"
+          "quote": "- 🫧 **碰她有反应**：点她马上有动作，按住是摸摸头。",
+          "note": "expression · README L46"
         }
       ],
       "risk_notes": [
-        "记忆与设置仅存本机，API key 存系统钥匙串。",
-        "桌面版需额外下载约150–210 MB，仅网页版可跳过。",
-        "听澜、汐音设计包仅限个人使用，未经许可不得再分发。"
+        "聊天功能依赖可用模型，未配置时只能看桌宠。",
+        "默认设计包封面从官网加载，选中确认后才下载 ZIP。",
+        "小鲸社区版为非官方同人作品，按 CC BY-NC-SA 4.0 使用。"
       ],
       "taxonomy_version": "1.1",
-      "first_listed_at": "2026-12-22T05:34:22+00:00",
-      "star_delta_7d": 1,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "pushed_at": "2026-12-31T16:54:21Z"
+      "first_listed_at": "2026-12-22T05:34:22+00:00"
     },
     {
       "repo": "Weidows/dsh-whalechan-herself",
@@ -1721,7 +1717,7 @@
       "license": "NOASSERTION",
       "archived": false,
       "github_description": "可独立配置QQ养鱼，也可与哔站养鱼https://github.com/HaireXe-d/HaireXe-dsh-bili-whale 共用一条鱼，不冲突，同一记忆本",
-      "last_checked_at": "2026-12-22T05:34:27+00:00",
+      "last_checked_at": "2027-01-02T19:17:34+00:00",
       "metadata_at": "2027-01-01T21:10:46+00:00",
       "readme_sha": "d016c9e9aa48a309dda9f00ad124b09dabb210d0",
       "commit": "f861f0ed89bc4d77f8a900b19c8fa64ecd6fecf1",
@@ -1799,7 +1795,7 @@
       "license": "MIT",
       "archived": false,
       "github_description": null,
-      "last_checked_at": "2026-12-22T05:34:27+00:00",
+      "last_checked_at": "2027-01-02T19:17:35+00:00",
       "metadata_at": "2027-01-01T21:10:46+00:00",
       "readme_sha": "94d976274718ebad6ce3ff34007e087d2c2c37a9",
       "commit": "db435869ecf834ffb38d47bc661fcb26b9e00905",
@@ -1877,7 +1873,7 @@
       "license": "MIT",
       "archived": false,
       "github_description": "🐟 灵魂大肥鱼 (Soul Fish) — DeepSeek Harness 跨平台收藏夹本地画像、千人千鱼进化桌宠、Personal MCP 第二大脑与 Agent Autoloop 活大脑并发任务看板",
-      "last_checked_at": "2026-12-22T05:34:27+00:00",
+      "last_checked_at": "2027-01-02T19:17:36+00:00",
       "metadata_at": "2027-01-01T21:10:46+00:00",
       "readme_sha": "f7856f756f492bd3fe924d9b92aebe1219576706",
       "commit": "fb0f7653e14358cd223afd34e559b0e7f7089a09",
@@ -1942,7 +1938,7 @@
       "license": "MIT",
       "archived": false,
       "github_description": "她自己刷 B 站：打开、成候选、读文字稿、记一笔决定，偶尔想跟你说一句",
-      "last_checked_at": "2026-12-22T05:34:28+00:00",
+      "last_checked_at": "2027-01-02T19:17:37+00:00",
       "metadata_at": "2027-01-01T21:10:46+00:00",
       "readme_sha": "6a593de736a1142226500083228ae538e19488f9",
       "commit": "f4094b00b9271422339dca60a83eea7ca6fb3087",
@@ -2020,7 +2016,7 @@
       "license": "NOASSERTION",
       "archived": false,
       "github_description": "一站式大肥鱼 QQ 机器人解决方案，集成了 @Yuuyuko-uu 的部分 dsh 插件。",
-      "last_checked_at": "2026-12-22T05:34:29+00:00",
+      "last_checked_at": "2027-01-02T19:17:38+00:00",
       "metadata_at": "2027-01-01T21:10:46+00:00",
       "readme_sha": "d6bbb26470bd97372c212f3e085aa1d44dfe27f8",
       "commit": "79efb68d3f2a0e6cd7b29e674a64ff378984bd3a",
@@ -2164,7 +2160,7 @@
       "license": "MIT",
       "archived": false,
       "github_description": "DSH 的 QQ 群聊插件：人设、记忆、主动搭话、语音、唱歌、表情包、日记",
-      "last_checked_at": "2026-12-22T05:34:30+00:00",
+      "last_checked_at": "2027-01-02T19:17:39+00:00",
       "metadata_at": "2027-01-01T21:10:46+00:00",
       "readme_sha": "943a6bb1ae769733b9c5f86b052a10188298756a",
       "commit": "46f05c65b482225705cfa9a5fab25494f7681423",
@@ -2704,7 +2700,7 @@
       "license": null,
       "archived": false,
       "github_description": "大肥魚：Threads AI 機器人（自動發文＋回覆留言）",
-      "last_checked_at": "2027-01-01T21:10:24+00:00",
+      "last_checked_at": "2027-01-02T19:17:32+00:00",
       "metadata_at": "2027-01-01T21:10:46+00:00",
       "readme_sha": "b294d3043ba9be92a33a09eca0cfab0c37a310ec",
       "commit": "b0318252df7531cc964cf9dceadb4d999f937368",
@@ -6445,34 +6441,31 @@
       "pushed_at": "2026-12-30T07:11:21Z"
     },
     {
-      "repo": "adengou/dsh-chubby-whale",
       "github_repo_id": 1447127293,
+      "repo": "adengou/dsh-chubby-whale",
       "source_url": "https://github.com/adengou/dsh-chubby-whale",
-      "stars": 2,
       "version": "1.10.3",
+      "stars": 2,
+      "github_description": "DSH 网页版桌面宠物「肥鲸」——蓝发鲸鱼娘：语音对话、念诗说书、饭点提醒",
       "license": "MIT",
       "archived": false,
-      "github_description": "DSH 网页版桌面宠物「肥鲸」——蓝发鲸鱼娘：语音对话、念诗说书、饭点提醒",
-      "last_checked_at": "2026-12-22T05:34:52+00:00",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "readme_sha": "0f65d16a68a87323d6a408e31e5ec4473d534e7c",
+      "last_checked_at": "2027-01-02T19:13:09+00:00",
       "commit": "8e9a61a0ada7c2ecd527acbcd039b5f928a8d04e",
+      "readme_sha": "0f65d16a68a87323d6a408e31e5ec4473d534e7c",
       "dsh_manifest": true,
       "analysis_signature": "a344b33cb0fd80039395922b37c68a6325b5f51d00520bfc84ba31153af07a68",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "adengou/dsh-chubby-whale",
       "name": "dsh-chubby-whale",
       "admission": {
         "version": "companion-1",
-        "scene": "蓝发鲸鱼娘常驻桌面，会随对话学习主人偏好、写近期心境，并以表情语音和亲密度互动。",
+        "scene": "蓝发鲸鱼娘桌宠常驻页面，会随对话学习主人偏好、写近期心境，并以情绪表情和语音互动。",
         "quote": "| `personalityLearning` | `true` | 每 20 次真实回复、且距上次 ≥6 小时，从最近对话里提取主人的**口头禅 / 偏好 / 备注**（各有条数与字数上限；名字、家人、生日、语言规则等**核心设定锁死，永不自动改**） |",
         "url": "https://github.com/adengou/dsh-chubby-whale/blob/8e9a61a0ada7c2ecd527acbcd039b5f928a8d04e/README.md#L126"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "打开网页，右下角常驻一只蓝发鲸鱼娘，会眨眼、说话、念诗说书。你和她聊天、喂食、设提醒，她会记住你的偏好，写下近期心境，并随相处慢慢改变表情与亲密度。",
-      "focus": "桌面端不能用 CLI 安装，需在插件市场启用或手动登记后彻底退出重开。",
+      "description_zh": "打开网页，右下角常驻一只蓝发鲸鱼娘，会眨眼、说话、念诗说书，也能听懂你说话。聊得多了，她会记住你的口头禅和偏好，写下近期心境，并用表情回应你的状态。",
+      "focus": "Key 建议放在包外 ~/.dsh-chubby-whale/config.json，重装升级不会覆盖；桌面端需在插件市场安装并彻底退出重开。",
       "dimensions": [
         "learning",
         "affect",
@@ -6502,13 +6495,12 @@
         }
       ],
       "risk_notes": [
-        "学习与心境默认开启，可在 config.json 关闭，但已存内容仍会注入。",
-        "运行数据存于 ~/.dsh-chubby-whale/，卸载插件不会删除。",
-        "语音与聊天需 DeepSeek Key，离线功能不消耗 token。"
+        "学习与心境默认开启，可在 config.json 关闭",
+        "已存人格内容关闭后仍会注入对话",
+        "卸载插件不会删除 ~/.dsh-chubby-whale/ 运行数据"
       ],
       "taxonomy_version": "1.1",
-      "first_listed_at": "2026-12-22T05:34:52+00:00",
-      "pushed_at": "2026-11-22T03:15:56Z"
+      "first_listed_at": "2026-12-22T05:34:52+00:00"
     },
     {
       "repo": "SenuMirai/dsh-whale-douyin",
@@ -6727,34 +6719,31 @@
       "pushed_at": "2026-12-19T13:13:39Z"
     },
     {
-      "repo": "AirPineApplea/feiyu-memory",
       "github_repo_id": 1415822787,
+      "repo": "AirPineApplea/feiyu-memory",
       "source_url": "https://github.com/AirPineApplea/feiyu-memory",
-      "stars": 20,
       "version": "4.1.0",
+      "stars": 20,
+      "github_description": "Cross-session persona and diary for DeepSeek Harness. A local gate decides what is worth remembering; later conversations get ~2000 tokens of it as a self-memory block in three registers: a persona core, judgements the model wrote itself, and the diary. Plain-folder archive, zero runtime dependencies.",
       "license": "NOASSERTION",
       "archived": false,
-      "github_description": "Cross-session persona and diary for DeepSeek Harness. A local gate decides what is worth remembering; later conversations get ~2000 tokens of it as a self-memory block in three registers: a persona core, judgements the model wrote itself, and the diary. Plain-folder archive, zero runtime dependencies.",
-      "last_checked_at": "2026-12-22T05:34:53+00:00",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "readme_sha": "346452038b9b93794709e7dc372990f391e33d96",
+      "last_checked_at": "2027-01-02T19:13:15+00:00",
       "commit": "cf35d41f06c2b764a87531be825756e95b612155",
+      "readme_sha": "346452038b9b93794709e7dc372990f391e33d96",
       "dsh_manifest": true,
       "analysis_signature": "a1b7c2d467f29c00822e8a27cad6a22454bccfe38b3baeabf2ff8fbcd9e09ad6",
-      "star_delta_7d": 1,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "airpineapplea/feiyu-memory",
       "name": "feiyu-memory",
       "admission": {
         "version": "companion-1",
-        "scene": "新会话中AI仍以“同一条鱼”身份记得你们认识天数、称呼和过往日记，并主动想起旧事。",
-        "quote": "我们认识 17 天了，他管我叫\"凤梨\"。",
-        "url": "https://github.com/AirPineApplea/feiyu-memory/blob/cf35d41f06c2b764a87531be825756e95b612155/README.md#L50"
+        "scene": "新会话仍延续同一条肥鱼人格，记住认识天数、称呼和相处日记，可编辑人格内核并主动回想旧事。",
+        "quote": "> 让新开一个对话，用户依然感觉是**同一条鱼**。",
+        "url": "https://github.com/AirPineApplea/feiyu-memory/blob/cf35d41f06c2b764a87531be825756e95b612155/README.md#L3"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "新开一个对话时，它仍记得你们认识多少天、怎么称呼彼此，以及上次聊到哪。它把值得留下的片段写成日记，下次见面时挑几条想起，也能按关键词翻出更早的事。",
-      "focus": "记忆存在 ~/.dsh/feiyu-diary/，删掉该目录即清空；装了别的人设插件请关闭 includePersona。",
+      "description_zh": "新开一个对话时，用户发现它仍记得上次聊过的事和彼此的称呼。插件在每轮结束后挑出值得记的片段写成日记，下次对话时把这些记忆注入上下文，用户还能在侧栏查看、删除或导出档案。",
+      "focus": "安装前需完全退出 Desktop 且 profile 已初始化；记忆存于 ~/.dsh/feiyu-diary/，卸载不会自动删除。",
       "dimensions": [
         "memory",
         "identity",
@@ -6765,10 +6754,10 @@
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
-          "url": "https://github.com/AirPineApplea/feiyu-memory/blob/cf35d41f06c2b764a87531be825756e95b612155/README.md#L38",
+          "url": "https://github.com/AirPineApplea/feiyu-memory/blob/cf35d41f06c2b764a87531be825756e95b612155/README.md#L35",
           "dimension": "memory",
-          "quote": "下周对话，它渲染成一段自我记忆（默认预算 3000 token，实测约 1000）注入系统提示词：",
-          "note": "memory · README L38"
+          "quote": "说想记，才调一次模型，产出两样：**一条第一人称日记**（200 字以内）+ **一句 summary**（十几二十字）。",
+          "note": "memory · README L35"
         },
         {
           "url": "https://github.com/AirPineApplea/feiyu-memory/blob/cf35d41f06c2b764a87531be825756e95b612155/README.md#L77",
@@ -6792,11 +6781,10 @@
       "risk_notes": [
         "作者自述非职业开发者，代码未经安全审计，有 bug 属正常。",
         "会读取对话内容做总结，隐私声明未经第三方验证，介意请先读代码。",
-        "仅适合个人把玩，正式工作与办公场景不建议使用。"
+        "卸载插件不会删除记忆，需手动删除 ~/.dsh/feiyu-diary/ 目录。"
       ],
       "taxonomy_version": "1.1",
-      "first_listed_at": "2026-12-22T05:34:53+00:00",
-      "pushed_at": "2026-11-08T13:28:38Z"
+      "first_listed_at": "2026-12-22T05:34:53+00:00"
     },
     {
       "github_repo_id": 1452577371,
@@ -8299,67 +8287,75 @@
       "github_repo_id": 1503179029,
       "repo": "minger-hsxz/dsh-eminence",
       "source_url": "https://github.com/minger-hsxz/dsh-eminence",
-      "version": "0.1.0",
+      "version": "0.2.2",
       "stars": 3,
       "github_description": "DeepSeek Harness 的影实主题插件（《想要成为影之实力者！》 / 陰の実力者になりたくて！ / The Eminence in Shadow）：个人房间作息、生日提醒、角色全年龄单人对话，并可联动影实资料检索时间线和档案。",
       "license": "NOASSERTION",
       "archived": false,
-      "last_checked_at": "2026-12-25T19:33:14+00:00",
-      "commit": "6c57368125b2962ba264102be9effbe108586672",
-      "readme_sha": "789c62041e0e3b0484282178448eaaf1e1c23501",
+      "last_checked_at": "2027-01-02T19:17:02+00:00",
+      "commit": "21cfe0970836d286d7f0d6006a62a10407fb0fdd",
+      "readme_sha": "9b835b18946fabd26814d4a6ab55a8d71f1574f7",
       "dsh_manifest": true,
-      "analysis_signature": "9ce2daaa98e78a577985dee9eba4920297fd7fc0346805595701e27b270b90e3",
+      "analysis_signature": "25b9e35aea62b9d75f7a033829f882cb14519d3db9b427f8e7d02e77e5e1ed66",
       "id": "minger-hsxz/dsh-eminence",
       "name": "dsh-eminence",
       "admission": {
         "version": "companion-1",
-        "scene": "内置17位影实角色可聊天，生日当天会触发角色反应，还能自定义角色Prompt并保存对话。",
-        "quote": "- **生日反应**：即使没有填写生日 Prompt，角色在生日当天也知道今天是自己的生日；可以另写一句，例如「收到祝福时先小声道谢，再邀请对方分蛋糕」。插件按北京时间逐条消息判断，生日不会打断睡眠或覆盖临时活动。",
-        "url": "https://github.com/minger-hsxz/dsh-eminence/blob/6c57368125b2962ba264102be9effbe108586672/README.md#L89"
+        "scene": "内置20位角色可聊天，生日当天会反应，可切换魔人化心态并保留称呼口癖，还能自建角色。",
+        "quote": "可聊的内置角色有 20 位：希德、七影，以及克莱尔、阿蕾克西娅、爱丽丝、萝兹、雪莉、奥罗拉、雪姬、贝阿特丽克斯、纽、大肥鱼、GPT娘、Claude娘。后三位默认穿史莱姆装在暗影中活动，可切换魔人化。角色睡着时会先问要不要叫醒。对话使用你在 DSH 里已经配置好的模型，插件自己不提供模型账号。默认按全年龄规则扮演，角色卡在 `cards/`。",
+        "url": "https://github.com/minger-hsxz/dsh-eminence/blob/21cfe0970836d286d7f0d6006a62a10407fb0fdd/README.md#L107"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "打开界面，魔力回路动画亮起，月签「影实」贴在右侧。你可以翻看七影此刻的作息与生日表，和内置或自建角色聊天；生日当天，角色会记得自己的生日并作出反应。",
-      "focus": "自建角色、提示词和聊天记录只存在当前浏览器本地存储，清除站点数据会丢失，建议先导出备份。",
+      "description_zh": "打开界面，月签「影实」出现在右侧，聊天区铺上明暗背景。你可以和二十位内置角色或自建角色对话，查看七影此刻的作息与生日表，生日当天角色会作出反应，也能把对话转到 DSH 会话继续聊。",
+      "focus": "自建角色、聊天记录和上传图片只存在当前浏览器本地存储，清除站点数据后会消失，建议先导出备份。",
       "dimensions": [
         "identity",
         "memory",
-        "affect"
+        "relations"
       ],
       "primary_category": "identity",
       "status": "approved",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
-          "url": "https://github.com/minger-hsxz/dsh-eminence/blob/6c57368125b2962ba264102be9effbe108586672/README.md#L85",
+          "url": "https://github.com/minger-hsxz/dsh-eminence/blob/21cfe0970836d286d7f0d6006a62a10407fb0fdd/README.md#L107",
           "dimension": "identity",
-          "quote": "可聊的内置角色有 17 位：希德、七影，以及克莱尔、阿蕾克西娅、爱丽丝、萝兹、雪莉、奥罗拉、雪姬、贝阿特丽克斯、纽。角色睡着时会先问要不要叫醒。对话使用你在 DSH 里已经配置好的模型，插件自己不提供模型账号。默认按全年龄规则扮演，角色卡在 `cards/`。",
-          "note": "identity · README L85"
+          "quote": "可聊的内置角色有 20 位：希德、七影，以及克莱尔、阿蕾克西娅、爱丽丝、萝兹、雪莉、奥罗拉、雪姬、贝阿特丽克斯、纽、大肥鱼、GPT娘、Claude娘。后三位默认穿史莱姆装在暗影中活动，可切换魔人化。角色睡着时会先问要不要叫醒。对话使用你在 DSH 里已经配置好的模型，插件自己不提供模型账号。默认按全",
+          "note": "identity · README L107"
         },
         {
-          "url": "https://github.com/minger-hsxz/dsh-eminence/blob/6c57368125b2962ba264102be9effbe108586672/README.md#L130",
+          "url": "https://github.com/minger-hsxz/dsh-eminence/blob/21cfe0970836d286d7f0d6006a62a10407fb0fdd/README.md#L113",
+          "dimension": "identity",
+          "quote": "- **魔人化聊天**：希德、七影、克莱尔、阿蕾克西娅、萝兹、雪姬和三位同人角色的聊天窗口顶部有「魔人化」开关。开启后，角色从下一条消息起按外典中魔人化期间的心态回应，保留原有称呼、口癖和全年龄规则；再点一次恢复常态。点旁边的「?」可以查看该角色的性格变化，内容涉及外典剧透。开启时会闪过一道红色回路",
+          "note": "identity · README L113"
+        },
+        {
+          "url": "https://github.com/minger-hsxz/dsh-eminence/blob/21cfe0970836d286d7f0d6006a62a10407fb0fdd/README.md#L110",
           "dimension": "memory",
-          "quote": "- 发给模型的内容包括通用规则、该角色卡和自定义设定、当天适用的生日提示、当前作息、该角色最近 12 轮对话，以及主动开启的参考资料。",
-          "note": "memory · README L130"
+          "quote": "- **角色设置**：进入聊天点「角色设置」可以修改 Prompt。内置角色会保留原卡，清空追加内容即可恢复；自建角色使用你写的设定。移除自建角色会保留生日和聊天记录，以后用同名重建可继续聊天。",
+          "note": "memory · README L110"
         },
         {
-          "url": "https://github.com/minger-hsxz/dsh-eminence/blob/6c57368125b2962ba264102be9effbe108586672/README.md#L89",
-          "dimension": "affect",
+          "url": "https://github.com/minger-hsxz/dsh-eminence/blob/21cfe0970836d286d7f0d6006a62a10407fb0fdd/README.md#L114",
+          "dimension": "memory",
+          "quote": "- **转到 DSH 会话**：把当前角色和对话历史导入一个新的 DSH 会话，方便接着聊。转到 DSH 后保留导入时的场景，后续日期不会自动更新。",
+          "note": "memory · README L114"
+        },
+        {
+          "url": "https://github.com/minger-hsxz/dsh-eminence/blob/21cfe0970836d286d7f0d6006a62a10407fb0fdd/README.md#L111",
+          "dimension": "relations",
           "quote": "- **生日反应**：即使没有填写生日 Prompt，角色在生日当天也知道今天是自己的生日；可以另写一句，例如「收到祝福时先小声道谢，再邀请对方分蛋糕」。插件按北京时间逐条消息判断，生日不会打断睡眠或覆盖临时活动。",
-          "note": "affect · README L89"
+          "note": "relations · README L111"
         }
       ],
       "risk_notes": [
-        "聊天记录与自建角色仅存浏览器本地，清除站点数据会丢失。",
-        "备份为明文文件，含角色提示词与历史对话，需私下保管。",
+        "备份为明文文件，含角色提示词与历史对话，请私下保管。",
+        "角色聊天记录仅存浏览器本地，清除站点数据会丢失。",
         "开启参考资料会增加输入用量，并可能涉及剧透。"
       ],
       "taxonomy_version": "1.1",
-      "first_listed_at": "2026-12-22T05:35:03+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "pushed_at": "2026-12-31T22:46:01Z"
+      "first_listed_at": "2026-12-22T05:35:03+00:00"
     },
     {
       "repo": "youx123/dsh-shared-brain",
@@ -10182,7 +10178,7 @@
       "license": "Apache-2.0",
       "archived": false,
       "github_description": "AIBanlv Bot — An Open-Source AI Agent with a Face.",
-      "last_checked_at": "2026-12-22T05:35:18+00:00",
+      "last_checked_at": "2027-01-02T19:13:21+00:00",
       "metadata_at": "2027-01-01T21:10:46+00:00",
       "readme_sha": "bdc6d4c76168cd548c9e19672800f8c5176c3534",
       "commit": "5e97c8a9a733dd5dd7471ca0964caac7184d42d3",
@@ -10208,7 +10204,7 @@
         "memory"
       ],
       "primary_category": "expression",
-      "status": "approved",
+      "status": "hold",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
@@ -11364,7 +11360,7 @@
       "license": "MIT",
       "archived": false,
       "github_description": "A Minecraft server plugin",
-      "last_checked_at": "2026-12-25T19:35:31+00:00",
+      "last_checked_at": "2027-01-02T19:17:15+00:00",
       "metadata_at": "2027-01-01T21:10:46+00:00",
       "readme_sha": "346e345dab299611563bf2575e6c8b0452c4d85b",
       "commit": "0abec54656fe9aa9efd9d124560bec98e6e3f7f1",
@@ -14992,7 +14988,7 @@
       "github_description": "PsycheCore 是 DeepSeek Harness（DSH）的长期记忆与会话决策插件。普赛珂能在群聊里按发言人接续话题。你可以追溯一条记忆的出处，查看它为什么被召回，以及回复是否送达。",
       "license": "AGPL-3.0",
       "archived": false,
-      "last_checked_at": "2026-12-27T18:41:08+00:00",
+      "last_checked_at": "2027-01-02T19:16:17+00:00",
       "commit": "15da94ac514a9652737883d44d6d93409b093ac9f89329dc0093cfa24b916fa6",
       "readme_sha": "8491e39d8fcc121cf465e41e5bdbcf2150b2a16e013c4482ab398e1372710d2a",
       "dsh_manifest": true,
@@ -15015,7 +15011,7 @@
         "learning"
       ],
       "primary_category": "memory",
-      "status": "approved",
+      "status": "hold",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
@@ -17039,7 +17035,7 @@
       "github_description": "DeepSeek Harness 长篇角色扮演agent（DSH酒馆插件）：SillyTavern 角色卡导入、行动选项卡、分支对话管理、长篇记忆、关键词与语义混合检索、交互式角色卡创作、世界书、多角色 Agent 集群、文风预设、小说与角色卡导出、一键安装。 / Roleplay Agent 、Tavern plugin for DSH (DeepSeek Harness): branch conversation, long-term memory, hybrid keyword and semantic retrieval, SillyTavern cards, interactive card authoring, card export, one-click installers.",
       "license": "GPL-3.0",
       "archived": false,
-      "last_checked_at": "2026-12-26T18:33:03+00:00",
+      "last_checked_at": "2027-01-02T19:16:08+00:00",
       "commit": "48b4576e0b85ff7b9a9a7c6f781ff1e00b2e3d40",
       "readme_sha": "7d4057f40540c684b21726dc880ee02ee024b0bc",
       "dsh_manifest": true,
@@ -17062,7 +17058,7 @@
         "agency"
       ],
       "primary_category": "memory",
-      "status": "approved",
+      "status": "hold",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
@@ -18273,43 +18269,32 @@
       "github_description": "住在 DSH 里的 AI 伙伴「蓝色大肥鱼」：QQ / 微信里像真人聊天，自己刷 B 站、写日记，按天记住你说过的话。",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:36:14+00:00",
+      "last_checked_at": "2027-01-02T19:13:23+00:00",
       "commit": "cd0e1c728fea6ec4cef3b599cd0bc8414d8275a7",
       "readme_sha": "79ce5a752ac3f72d222a1fc28b9399c2c80aba6e",
       "dsh_manifest": false,
       "analysis_signature": "e863f88cd02643095f86ff7bace14d39313fdcb12a6644bf9024ac33732ad5c5",
-      "pushed_at": "2026-10-27T08:31:27Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "agelessglitch/feiyu",
       "name": "feiyu",
       "admission": {
         "version": "companion-1",
-        "scene": "蓝色大肥鱼在QQ/微信像真人聊天，按天记住你说过的话，自己刷B站写日记并发表情语音。",
+        "scene": "蓝色大肥鱼在QQ/微信像真人聊天，按天记住你说过的话，自己刷B站写日记并起草动态。",
         "quote": "这不是一个通用助手，是一个**有人格、有记忆、有自己生活**的 AI 伙伴：",
         "url": "https://github.com/AgelessGlitch/feiyu/blob/cd0e1c728fea6ec4cef3b599cd0bc8414d8275a7/README.md#L5"
       },
       "synopsis_source": "model",
       "resource_type": "system",
-      "description_zh": "深夜在QQ里聊完天，第二天她仍能翻出你上周说过的话；白天她自己去刷几个视频、写日记，晚上你打开本地面板，就能看到今天看了什么、赞了哪些、草稿写了什么。",
-      "focus": "首次使用需自行扫码登录B站小号并配置NapCat，仓库不含任何cookie、token或聊天记录。",
+      "description_zh": "深夜你随口问一句，它翻出上周的聊天记录接上话；白天它自己刷几个视频、写日记，晚上把草稿和当天看过的内容摆到本地面板上，等你来看。",
+      "focus": "首次使用需自行扫码登录 B 站小号并配置 NapCat，仓库不含任何 cookie 与聊天记录。",
       "dimensions": [
-        "agency",
         "memory",
-        "identity",
-        "expression"
+        "agency",
+        "identity"
       ],
-      "primary_category": "agency",
+      "primary_category": "memory",
       "status": "approved",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
-        {
-          "url": "https://github.com/AgelessGlitch/feiyu/blob/cd0e1c728fea6ec4cef3b599cd0bc8414d8275a7/README.md#L8",
-          "dimension": "agency",
-          "quote": "- 自己有个 **B 站小号**，每天刷 3~5 个视频，读完字幕写总结，晚上写日记、起草动态；",
-          "note": "agency · README L8"
-        },
         {
           "url": "https://github.com/AgelessGlitch/feiyu/blob/cd0e1c728fea6ec4cef3b599cd0bc8414d8275a7/README.md#L9",
           "dimension": "memory",
@@ -18317,22 +18302,28 @@
           "note": "memory · README L9"
         },
         {
+          "url": "https://github.com/AgelessGlitch/feiyu/blob/cd0e1c728fea6ec4cef3b599cd0bc8414d8275a7/README.md#L163",
+          "dimension": "memory",
+          "quote": "- QQ：每条消息带最近 7 天；提到具体日期会去读那一天；",
+          "note": "memory · README L163"
+        },
+        {
+          "url": "https://github.com/AgelessGlitch/feiyu/blob/cd0e1c728fea6ec4cef3b599cd0bc8414d8275a7/README.md#L8",
+          "dimension": "agency",
+          "quote": "- 自己有个 **B 站小号**，每天刷 3~5 个视频，读完字幕写总结，晚上写日记、起草动态；",
+          "note": "agency · README L8"
+        },
+        {
           "url": "https://github.com/AgelessGlitch/feiyu/blob/cd0e1c728fea6ec4cef3b599cd0bc8414d8275a7/README.md#L43",
           "dimension": "identity",
           "quote": "| `feiyu-agent/` | 人格唯一来源 `persona.md`，`build.mjs` 同时生成 DSH 预设和 `qqfish` profile |",
           "note": "identity · README L43"
-        },
-        {
-          "url": "https://github.com/AgelessGlitch/feiyu/blob/cd0e1c728fea6ec4cef3b599cd0bc8414d8275a7/README.md#L113",
-          "dimension": "expression",
-          "quote": "她能发文字、表情包（`[[sticker:happy_开心]]`）和语音（`[[voice:晚安呀]]`），别人发的图会自动收进 `stickers/inbox/`。",
-          "note": "expression · README L113"
         }
       ],
       "risk_notes": [
-        "QQ个人号接协议端、B站脚本自动化可能违反平台协议，有封号风险。",
-        "记忆以明文Markdown落盘，不想落盘就别开对应模块。",
-        "NapCat需自行下载，注意来源；B站接口随时可能变化。"
+        "QQ 个人号接协议端、B 站脚本自动化可能违反平台协议，有封号风险。",
+        "记忆以明文 Markdown 落盘，不想留存就别开对应模块。",
+        "NapCat 需自行下载，注意来源。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:36:14+00:00"
@@ -18675,31 +18666,27 @@
       "github_description": "工业级 AI Agent 仿真社交、拟真情绪、好感度账本与运行时看门狗 Skill 插件 (带专业 Web 面板)",
       "license": null,
       "archived": false,
-      "last_checked_at": "2026-12-22T06:36:17+00:00",
+      "last_checked_at": "2027-01-02T19:13:28+00:00",
       "commit": "7d25fe9047c64f3c3553fed1ab749254c3830cc2",
       "readme_sha": "f6e8e524d9d19315b56212d5353577fa4ac02270",
       "dsh_manifest": false,
       "analysis_signature": "b13edc3685bfae9d0ba5c6fdfc762453ed1654f772f199bfcb57ebb12e91fa9f",
-      "pushed_at": "2026-11-06T08:21:02Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "736957964/dsh-social-guardian",
       "name": "dsh-social-guardian",
       "admission": {
         "version": "companion-1",
-        "scene": "群友互动会累积好感度与印象，心情随昼夜变化，连续@可触发冷战制裁，角色以“小鲸鱼”身份潜水插话。",
+        "scene": "群友互动会累积好感度与印象，心情随昼夜变化，连续@会被关小黑屋冷战，角色以“小鲸鱼”身份潜水插话。",
         "quote": "- 群友好感度账本：互动次数、每日成长、群友印象与管理员特权。",
         "url": "https://github.com/736957964/dsh-social-guardian/blob/7d25fe9047c64f3c3553fed1ab749254c3830cc2/README.md#L8"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "群里有人连续@机器人时，它会按阈值进入冷战并静默拦截；平时则记录每位群友的互动与好感，心情随昼夜变化，潜水时偶尔插话。",
-      "focus": "需配合 OneBot 网关与 QQ-Bridge 中间件，否则冷战拦截无效，仍会消耗 Token。",
+      "description_zh": "群里有人连续@机器人时，它会按阈值把人关进小黑屋冷战；平时则记录每位群友的互动与好感，心情随昼夜变化，潜水时偶尔插话。",
+      "focus": "需配合 OneBot 网关与 QQ-Bridge 中间件，否则冷战拦截不生效，仍会消耗 Token。",
       "dimensions": [
         "affect",
         "relations",
-        "memory"
+        "agency"
       ],
       "primary_category": "affect",
       "status": "approved",
@@ -18718,15 +18705,15 @@
           "note": "relations · README L8"
         },
         {
-          "url": "https://github.com/736957964/dsh-social-guardian/blob/7d25fe9047c64f3c3553fed1ab749254c3830cc2/README.md#L9",
-          "dimension": "memory",
-          "quote": "- 全局记忆检查器：对 `social-v2.json`、审计日志和会话记录进行本地检索。",
-          "note": "memory · README L9"
+          "url": "https://github.com/736957964/dsh-social-guardian/blob/7d25fe9047c64f3c3553fed1ab749254c3830cc2/README.md#L47",
+          "dimension": "agency",
+          "quote": "   - **潜水随机插话概率**（直接输入，如 0.015 即 1.5%）",
+          "note": "agency · README L47"
         }
       ],
       "risk_notes": [
-        "未接前置网关时冷战拦截失效，仍会消耗 Token。",
-        "连续@触发制裁阈值与冷战时长可配置，误判可能影响群聊体验。"
+        "未接前置网关时冷战无法拦截，仍会消耗 Token。",
+        "连续@制裁与小黑屋时长可配置，误伤风险需自行评估。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:36:17+00:00"
@@ -19680,73 +19667,63 @@
       "github_repo_id": 1357268674,
       "repo": "zaofan-make/dsh-qqbot",
       "source_url": "https://github.com/zaofan-make/dsh-qqbot",
-      "version": "2.1.1",
-      "stars": 296,
+      "version": "2.2.1",
+      "stars": 299,
       "github_description": "AI 统管 QQ 群组：审核放行、群发文件、沟通其余会话的ai! ;气氛组担当：表情包自动入库、AI 自己决定开口、多预设多人格轮班陪聊！； 远程办公：权限审批、提问卡片转发到 QQ。； 自定义互动按钮：AI 帮你轻松搭文字游戏,官机专属按钮卡片功能！ ；省 token 设计：群聊价值评分后才唤醒 AI，上下文自动压缩;结交朋友:群友画像,记忆注入；实现任意功能:提供扩展接口,示例扩展,向ai许愿！",
       "license": "AFL-3.0",
       "archived": false,
-      "last_checked_at": "2026-12-25T19:33:36+00:00",
-      "commit": "11a040f42971e46b0c6bbded9ea33fcd48729e59",
-      "readme_sha": "b4edd113edab7be6b802a5000482d00fc0a34706",
+      "last_checked_at": "2027-01-02T19:17:08+00:00",
+      "commit": "9968affb03281f498244fbfec0caa9221873d8e3",
+      "readme_sha": "db8a6970d292507b6a07409e732afaec74bac6e4",
       "dsh_manifest": true,
-      "analysis_signature": "d96ae009a7f947a94ff4394624aa977c3a523d2c769debb46d1cf5e4d241a4ae",
+      "analysis_signature": "dcce5e5674b42e8eba29de9c2c3c48c73edcd45fb54080c119acb40ac1548582",
       "id": "zaofan-make/dsh-qqbot",
       "name": "dsh-qqbot",
       "admission": {
         "version": "companion-1",
-        "scene": "群聊中她记住群友小传与好感度，按亲疏主动开口、挑表情包回复，并到点发早安。",
+        "scene": "QQ群里的鲸鱼角色会记住群友小传与好感度，自动收藏表情包、挑图回复，并到点主动开口陪聊。",
         "quote": "**一句话**：把 dsh 的 **QQ & 飞书/Lark** 机器人养成\"活鱼\"——每个群/私聊独立会话、会存表情包、会挑图回你、会发交互按钮卡片、到点自己开口、记得住谁跟它亲疏远近，一台电脑还能同时养好几条性格不同的鲸鱼。",
-        "url": "https://github.com/zaofan-make/dsh-qqbot/blob/11a040f42971e46b0c6bbded9ea33fcd48729e59/README.md#L14"
+        "url": "https://github.com/zaofan-make/dsh-qqbot/blob/9968affb03281f498244fbfec0caa9221873d8e3/README.md#L18"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "群里聊过几句后，机器人会为每位群友写下一份小传，记住喜好与旧事，下次说话时按话题翻出来。它还会记下谁亲谁疏，到点自己开口，并挑一张合适的表情包回应。",
-      "focus": "每个群或私聊独立会话，数据存于 .qqbot/people/<openid>.md 纯文本，可直接读写。",
+      "description_zh": "群里聊过几句后，机器人会悄悄记下你的小传与亲疏，收藏表情包，到点自己开口接话；你还能在网页里改它的性格、看聊天回放，并让它按群守则陪聊。",
+      "focus": "每个群或私聊可单独覆写群守则与人设，互不干扰；改完保存即生效，仅增删账号需重启。",
       "dimensions": [
-        "memory",
         "relations",
+        "memory",
         "agency"
       ],
-      "primary_category": "memory",
+      "primary_category": "social",
       "status": "approved",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
-          "url": "https://github.com/zaofan-make/dsh-qqbot/blob/11a040f42971e46b0c6bbded9ea33fcd48729e59/README.md#L26",
-          "dimension": "memory",
-          "quote": "聊几句她就会给你建一份**小传**（身份 / 本事 / 经历 / 成就 / 喜好与雷区 / 价值观 / 和她的关系 / 对你的期望），",
-          "note": "memory · README L26"
-        },
-        {
-          "url": "https://github.com/zaofan-make/dsh-qqbot/blob/11a040f42971e46b0c6bbded9ea33fcd48729e59/README.md#L28",
-          "dimension": "memory",
-          "quote": "之后每次跟你说话，她会按**话题契合度**自动挑 1~2 行带回上下文——已经在上下文里的条目不重复注，",
-          "note": "memory · README L28"
-        },
-        {
-          "url": "https://github.com/zaofan-make/dsh-qqbot/blob/11a040f42971e46b0c6bbded9ea33fcd48729e59/README.md#L42",
+          "url": "https://github.com/zaofan-make/dsh-qqbot/blob/9968affb03281f498244fbfec0caa9221873d8e3/README.md#L63",
           "dimension": "relations",
           "quote": "两个维度分开算：**熟识度**（她把你记得多牢——来过几天、说过多少、被点名、接话，慢变量）与**好感度**（她对你什么态度——随每次互动可升可降）。面板里一行一个人，还能**一键导出 Excel** 拿去分享。",
-          "note": "relations · README L42"
+          "note": "relations · README L63"
         },
         {
-          "url": "https://github.com/zaofan-make/dsh-qqbot/blob/11a040f42971e46b0c6bbded9ea33fcd48729e59/README.md#L36",
+          "url": "https://github.com/zaofan-make/dsh-qqbot/blob/9968affb03281f498244fbfec0caa9221873d8e3/README.md#L47",
+          "dimension": "memory",
+          "quote": "聊几句她就会给你建一份**小传**（身份 / 本事 / 经历 / 成就 / 喜好与雷区 / 价值观 / 和她的关系 / 对你的期望），",
+          "note": "memory · README L47"
+        },
+        {
+          "url": "https://github.com/zaofan-make/dsh-qqbot/blob/9968affb03281f498244fbfec0caa9221873d8e3/README.md#L18",
           "dimension": "agency",
-          "quote": "\"每天早 9 点去群里说早安\"\"30 秒后提醒我喝水\"——她说到做到，准点冒泡。",
-          "note": "agency · README L36"
+          "quote": "**一句话**：把 dsh 的 **QQ & 飞书/Lark** 机器人养成\"活鱼\"——每个群/私聊独立会话、会存表情包、会挑图回你、会发交互按钮卡片、到点自己开口、记得住谁跟它亲疏远近，一台电脑还能同时养好几条性格不同的鲸鱼。",
+          "note": "agency · README L18"
         }
       ],
       "risk_notes": [
-        "好感度仅影响主动开口松紧，负值也不会冷落或攻击。",
-        "QQ 文件消息受主动消息频次限制，可能发送失败需降级为文字。",
-        "升级或重装上游会覆盖本仓库改动。"
+        "好感度只影响主动开口松紧，负好感也不会冷落或攻击。",
+        "文件消息受主动消息频次限制，窗口过期可能发不出，需降级为文字。",
+        "v2.1.0+ 要求 DSH >= 0.4.0-alpha.1，旧版需锁定 2.0.2。"
       ],
       "taxonomy_version": "1.1",
-      "first_listed_at": "2026-12-22T06:36:27+00:00",
-      "star_delta_7d": 1,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "pushed_at": "2027-01-01T07:46:41Z"
+      "first_listed_at": "2026-12-22T06:36:27+00:00"
     },
     {
       "github_repo_id": 1383592161,
@@ -20003,7 +19980,7 @@
       "github_description": "AI 版 QQ 伴侣一条龙：新手也能把 DeepSeek 接进 QQ。类人脑记忆/遗忘/情绪/学习/碎碎念，可刷抖音学梗（占用本机浏览器，需保持开机不锁屏），性格可设可演化，刷抖音 0 费用。",
       "license": "NOASSERTION",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:36:39+00:00",
+      "last_checked_at": "2027-01-02T19:13:33+00:00",
       "commit": "5bdc27938e372a59cf5dc19448d856d130c328f2",
       "readme_sha": "130d237f3058e2e17005cd12922bee8148f86388",
       "dsh_manifest": false,
@@ -20030,7 +20007,7 @@
         "learning"
       ],
       "primary_category": "affect",
-      "status": "approved",
+      "status": "hold",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
@@ -20063,32 +20040,28 @@
       "github_repo_id": 1333979204,
       "repo": "c-ling/dsh-plugin-pet",
       "source_url": "https://github.com/c-ling/dsh-plugin-pet",
-      "version": "3.0.0",
+      "version": "4.0.0",
       "stars": 5,
       "github_description": "DeepSeek Harness 0.3.0-rc.1+（Web / 桌面端）桌面电子宠物插件：实时心情浮层、头像菜单进入的独立宠物页面、内置/自定义/Codex 精灵图与本地养成系统。",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:36:39+00:00",
-      "commit": "1032489eca0b6df577d9c97b09f60d118458692c",
-      "readme_sha": "43a1e878d137da1c8d45aef79ac0c3366a0efcc5",
+      "last_checked_at": "2027-01-02T19:16:24+00:00",
+      "commit": "22929a6a40b9e251a113681b378b090c5495b70f",
+      "readme_sha": "d9173ef55fcc915b5a5675c674a67673302a6b64",
       "dsh_manifest": true,
-      "analysis_signature": "e681652c9f98262e1a6bb7c527320284832b0dae1df5f6534da5a23a121bf113",
-      "pushed_at": "2026-12-14T11:04:51Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
+      "analysis_signature": "667f8c3302326125591a541b71cfba39298a3327c8dc4a941285a53313534378",
       "id": "c-ling/dsh-plugin-pet",
       "name": "dsh-plugin-pet",
       "admission": {
         "version": "companion-1",
-        "scene": "桌面宠物随会话状态切换心情动画，可喂食、玩耍、抚摸提升亲密度与等级，并解锁成就。",
+        "scene": "桌面宠物随会话状态切换心情，可喂食、玩耍、抚摸，积累亲密度、等级与成就。",
         "quote": "- **本地养成**：亲密度、等级、经验、心情分布、成就、每日在线与任务统计，全部保存在本机。",
-        "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/README.md#L18"
+        "url": "https://github.com/c-ling/dsh-plugin-pet/blob/22929a6a40b9e251a113681b378b090c5495b70f/README.md#L18"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "你正专注写代码时，右下角的小宠物会随会话状态眨眼、打盹或提醒休息。点开它，你能喂食、抚摸、换装，看着亲密度和等级一点点长起来。",
-      "focus": "安装后必须重启宿主进程，仅刷新页面不会加载新包；状态默认存于 storages/dsh-plugin-pet。",
+      "description_zh": "你正忙着写代码，屏幕右下角的小宠物会随会话状态眨眼、打盹或提醒休息。喂食、玩耍、抚摸后，它会积累亲密度与等级，成长记录都留在本机。",
+      "focus": "需 DSH 0.4.0-rc.2+，安装后必须重启宿主进程，仅刷新页面不会加载新包。",
       "dimensions": [
         "affect",
         "expression",
@@ -20099,27 +20072,28 @@
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
-          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/README.md#L98",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/22929a6a40b9e251a113681b378b090c5495b70f/README.md#L112",
           "dimension": "affect",
           "quote": "- 心情由实时状态推导：空闲、思考、工作中（气泡显示当前工具）、难过（出错）、等待（等你确认）、一轮完成时的庆祝；长时间空闲会打瞌睡，连续工作会提醒喝水 / 休息 / 护眼。",
-          "note": "affect · README L98"
+          "note": "affect · README L112"
         },
         {
-          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/README.md#L15",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/22929a6a40b9e251a113681b378b090c5495b70f/README.md#L15",
           "dimension": "expression",
           "quote": "- **14 个内置形象**（blob / cat / duck / robot / axolotl / ghost / panda / shiba / fox / bunny / penguin / frog / owl / slime，内联 SVG，纯 CSS 动画），每只都会眨眼，并随心情切换",
           "note": "expression · README L15"
         },
         {
-          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/1032489eca0b6df577d9c97b09f60d118458692c/README.md#L18",
+          "url": "https://github.com/c-ling/dsh-plugin-pet/blob/22929a6a40b9e251a113681b378b090c5495b70f/README.md#L18",
           "dimension": "memory",
           "quote": "- **本地养成**：亲密度、等级、经验、心情分布、成就、每日在线与任务统计，全部保存在本机。",
           "note": "memory · README L18"
         }
       ],
       "risk_notes": [
-        "头像菜单入口依赖防御式 DOM 增强，宿主界面变动时可能失效。",
-        "仅支持 DSH 0.3.0-rc.1+，3.0.0 起不再兼容 0.2.x。"
+        "仅支持 DSH 0.4.0-rc.2+，0.3.x 需用 v3.0.0。",
+        "不要从 npm 安装同名裸包，应使用 GitHub tag 或本地 link。",
+        "互动有冷却与每日上限，超出后不再增加数值。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:36:39+00:00"
@@ -20263,7 +20237,7 @@
       "github_description": "Codex Companion · 蓝色大肥鱼 · Windows 桌宠：多角色动画、Codex 看板、Ollama 聊天与本地语音。",
       "license": null,
       "archived": false,
-      "last_checked_at": "2026-12-22T06:36:41+00:00",
+      "last_checked_at": "2027-01-02T19:13:36+00:00",
       "commit": "958408e98bcfbdd2649daac5f925ed44e2fa6a44",
       "readme_sha": "5a89f537d0e3ea4fc4618091ee28cc5ed3a6eacd",
       "dsh_manifest": false,
@@ -20290,7 +20264,7 @@
         "relations"
       ],
       "primary_category": "agency",
-      "status": "approved",
+      "status": "hold",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
@@ -20800,27 +20774,23 @@
       "github_description": "玩 · 酒馆模式 — 为 deepseek-harness (DSH) 打造的角色扮演插件，让 AI 化身「老板娘」，在虚拟酒馆中与你互动、记住你、陪你聊天。",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:36:48+00:00",
+      "last_checked_at": "2027-01-02T19:13:37+00:00",
       "commit": "6c22a290f68145a793aa33da1c0a8378015dcd1f",
       "readme_sha": "8986f32c9ee8c0f1a52ce4fee3e146d924c5130b",
       "dsh_manifest": true,
       "analysis_signature": "48c470eca8319ba621f7edb5de6c4c9d49784d3ea6fa03980cf366af60a18e43",
-      "pushed_at": "2026-08-20T15:34:33Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "aipaigyx/wan-tavern",
       "name": "wan-tavern",
       "admission": {
         "version": "companion-1",
-        "scene": "用户进入酒馆与老板娘聊天，她会记住你爱喝什么、上次聊到哪，情绪和亲密度随互动变化。",
+        "scene": "老板娘记住你爱喝的酒和上次聊到哪，情绪随状态变化，陪你聊天。",
         "quote": "> 深夜小酒馆，老板娘倚着吧台等你。进来的人，她都记得——你爱喝什么、上次聊到哪、什么时候会脸红。",
         "url": "https://github.com/aipaigyx/wan-tavern/blob/6c22a290f68145a793aa33da1c0a8378015dcd1f/README.md#L15"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "深夜走进小酒馆，老板娘倚着吧台等你。她记得你爱喝什么、上次聊到哪，情绪与亲密度随对话变化，状态栏和立绘会实时呈现她的心情。",
-      "focus": "安装时 config.json 与 state 默认不覆盖已有数据，需保留历史状态；强制覆盖要加 --yes。",
+      "description_zh": "深夜走进小酒馆，老板娘倚着吧台等你，记得你爱喝什么、上次聊到哪。她随状态变换情绪边框，把对话中的记忆标记存下来，下次还能接着聊。",
+      "focus": "安装时 config.json 与 state 默认不覆盖已有数据，可保留历史状态。",
       "dimensions": [
         "memory",
         "affect",
@@ -20837,12 +20807,6 @@
           "note": "memory · README L55"
         },
         {
-          "url": "https://github.com/aipaigyx/wan-tavern/blob/6c22a290f68145a793aa33da1c0a8378015dcd1f/README.md#L240",
-          "dimension": "memory",
-          "quote": "酒馆模式内置**三层记忆架构**，自动追踪角色的对话历史与情感变化，让 AI 拥有真正的「长期记忆」。",
-          "note": "memory · README L240"
-        },
-        {
           "url": "https://github.com/aipaigyx/wan-tavern/blob/6c22a290f68145a793aa33da1c0a8378015dcd1f/README.md#L53",
           "dimension": "affect",
           "quote": "- 🎭 **立绘情绪系统**：正方形立绘、居中破窗效果、情绪边框颜色随状态变化",
@@ -20857,7 +20821,7 @@
       ],
       "risk_notes": [
         "记忆与状态存于本地配置文件，损坏时回退 last-good 备份。",
-        "--yes 会强制覆盖用户已有配置与状态数据。"
+        "需自行配置模型 API Key，可能产生调用费用。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:36:48+00:00"
@@ -23314,7 +23278,7 @@
       "github_description": "LangBot DeepSeek 大肥鱼（活人感全家桶）插件：活人版预设 + 鱼的心情 + 鱼的记忆 + 主动搭话 + 实时粮仓",
       "license": null,
       "archived": false,
-      "last_checked_at": "2026-12-30T20:31:38+00:00",
+      "last_checked_at": "2027-01-02T19:16:18+00:00",
       "commit": "797e0641bd85618c16ca3d795f6203af15c8582d",
       "readme_sha": "a8ed40d0fabefd2b5bde26a7ec67000ca5abf389",
       "dsh_manifest": false,
@@ -23323,14 +23287,14 @@
       "name": "whale_persona_plugin",
       "admission": {
         "version": "companion-1",
-        "scene": "大肥鱼按心情和亲密度回复，记住私聊偏好与相处经历，主动搭话、发朋友圈并语音互动。",
+        "scene": "大肥鱼鲸鱼娘会随心情变化、记住私聊相处经历，主动搭话、发朋友圈并语音表情互动。",
         "quote": "| **2. 鱼的心情 (`dsh-feiyu-mood`)** | [Yuuyuko-uu/dsh-feiyu-mood](https://github.com/Yuuyuko-uu/dsh-feiyu-mood) | 维护 `0~100` 心情值 + **十维情绪与分维独立半衰期**（`生气` 45 分钟 / `委屈` 60 分钟 / `开心`/`踏实`/`甜蜜`/`心疼`/`担心`/`难过`/`吃醋` 90 分钟 / `自责` 150 分钟）+ **四分类情绪主角 `subject` 门控（聊第三人/闲聊归零不代伤）** + **小波动进度累计抬升** + **判官输入去噪（过滤插件注入",
         "url": "https://github.com/a251231/whale_persona_plugin/blob/797e0641bd85618c16ca3d795f6203af15c8582d/README.md#L40"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "深夜私聊时，她记得你上次说过的偏好，心情也会随对话起伏；群里没人说话时，她会自己找话题，还会发语音、刷朋友圈并主动打招呼。",
-      "focus": "需配置 DeepSeek API 密钥；语音、识图与朋友圈功能依赖微信桥接及额外模型服务，未配置时会回退或不可用。",
+      "description_zh": "深夜私聊时，鲸鱼娘会记得你上次说过的偏好，心情也随对话起伏；她会在群里主动搭话、发朋友圈，还能用语音和表情包回应你。",
+      "focus": "需配置 DeepSeek API 密钥；语音与识图依赖外部服务，未配置时会自动回退。",
       "dimensions": [
         "affect",
         "memory",
@@ -23374,16 +23338,12 @@
         }
       ],
       "risk_notes": [
-        "需配置 DeepSeek API 密钥，余额查询与调用会产生费用。",
-        "朋友圈读写、自动加好友等操作会真实作用于微信账号。",
-        "语音与识图依赖外部模型服务，未配置时功能回退或不可用。"
+        "会读取并发布真实微信朋友圈、自动通过好友申请，需谨慎授权。",
+        "群聊主动搭话与临时闭麦依赖白名单配置，误触可能打扰群成员。",
+        "语音与识图依赖外部服务密钥，未配置时功能回退或不可用。"
       ],
       "taxonomy_version": "1.1",
-      "first_listed_at": "2026-12-22T06:37:20+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "pushed_at": "2026-12-30T01:06:49Z"
+      "first_listed_at": "2026-12-22T06:37:20+00:00"
     },
     {
       "github_repo_id": 1439300104,
@@ -24495,47 +24455,50 @@
       "github_description": "以角色扮演为主体、桌宠为附加功能的 DeepSeek Harness 插件",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:37:27+00:00",
+      "last_checked_at": "2027-01-02T19:13:42+00:00",
       "commit": "54215e6266ab2946e710c7dfe5372c01018a81cd",
       "readme_sha": "1497151ffb378cedd479900a73b3eec31732d313",
       "dsh_manifest": true,
       "analysis_signature": "60bc8eeb8d09db800a5fd1a1cda1646abcf4efb4707d670c39a22e7c46427aed",
-      "pushed_at": "2026-11-06T15:05:45Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "ajuwm/dsh-roleplay-plugin",
       "name": "dsh-roleplay-plugin",
       "admission": {
         "version": "companion-1",
-        "scene": "角色按时段生活、主动发消息，记得你多久没来和纪念日，有独立人格与亲密度养成。",
+        "scene": "角色按时段生活、主动发消息，记得久别与纪念日，亲密度和养成数值随互动变化。",
         "quote": "一个以**沉浸式角色扮演为主体**的 DSH（DeepSeek Harness）插件。角色不只是聊天机器人——她会过日子：按时段生活、记得你多久没来、有没来得及说出口的念头、记得你们的重要日子。**桌面悬浮宠物窗口是其中一个可选附加功能。**",
         "url": "https://github.com/ajuwm/dsh-roleplay-plugin/blob/54215e6266ab2946e710c7dfe5372c01018a81cd/README.md#L5"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "你隔了几天再打开对话，角色会记得你多久没来，也会提起你们的纪念日。她按时段过日子，主动发来消息，还会把没说出口的念头悄悄记下，让你看到一段持续生长的关系。",
-      "focus": "桌宠立绘素材需自备，放入 DSH 工作区的 pet 目录，仓库不含版权图片。",
+      "description_zh": "深夜打开对话，角色会先问你多久没来，还记得你们的纪念日。她按时段过日子，会主动发消息，把没说出口的念头记下来；你也能在侧栏调亲密度、养成数值和叙述风格，让剧情跨会话接着演。",
+      "focus": "桌宠立绘需自备并放入工作区 pet 目录，仓库不含版权图片素材。",
       "dimensions": [
-        "agency",
+        "affect",
         "memory",
+        "agency",
         "relations"
       ],
-      "primary_category": "agency",
+      "primary_category": "affect",
       "status": "approved",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
+        {
+          "url": "https://github.com/ajuwm/dsh-roleplay-plugin/blob/54215e6266ab2946e710c7dfe5372c01018a81cd/README.md#L20",
+          "dimension": "affect",
+          "quote": "- **养成系统**：生命体征（饱食/健康/心情/生命）+ 金币商城 + 投喂/照顾；危机提醒",
+          "note": "affect · README L20"
+        },
+        {
+          "url": "https://github.com/ajuwm/dsh-roleplay-plugin/blob/54215e6266ab2946e710c7dfe5372c01018a81cd/README.md#L22",
+          "dimension": "memory",
+          "quote": "- **剧情连续性**：章节式剧情档案（`roleplay_story`：10~15 轮/场景转场自动存档，跨会话恢复）+ 增量摘要 + 用户人设档案（角色对你的认知）",
+          "note": "memory · README L22"
+        },
         {
           "url": "https://github.com/ajuwm/dsh-roleplay-plugin/blob/54215e6266ab2946e710c7dfe5372c01018a81cd/README.md#L15",
           "dimension": "agency",
           "quote": "- **心跳系统**：按时段生活（清晨→深夜 7 档）、主动发消息、未说出口的念头沉淀成记忆",
           "note": "agency · README L15"
-        },
-        {
-          "url": "https://github.com/ajuwm/dsh-roleplay-plugin/blob/54215e6266ab2946e710c7dfe5372c01018a81cd/README.md#L16",
-          "dimension": "memory",
-          "quote": "- **想念 & 纪念日**：记得你多久没来；记住你们的纪念日/约定日（久别自动掉信任）",
-          "note": "memory · README L16"
         },
         {
           "url": "https://github.com/ajuwm/dsh-roleplay-plugin/blob/54215e6266ab2946e710c7dfe5372c01018a81cd/README.md#L21",
@@ -24546,7 +24509,8 @@
       ],
       "risk_notes": [
         "桌宠立绘需自备，仓库不含版权图片素材。",
-        "“看桌面”会读取真实屏幕，可在 API 中关闭。"
+        "“看桌面”会读取真实屏幕，可通过 API 关闭。",
+        "久别会掉信任，亲密度与养成数值随互动变化。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:37:27+00:00"
@@ -27054,7 +27018,7 @@
       "github_description": "Anima：让聊天机器人像个人的引擎，人设可换，插件兼容 MCP / AstrBot / NoneBot 生态 · A human-like chat bot engine with swappable personas and plugins",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:50:46+00:00",
+      "last_checked_at": "2027-01-02T19:14:45+00:00",
       "commit": "b1aa731fab622820f78f19e1d22f1f7e37a3ac4a",
       "readme_sha": "d2fcdbdf633286ce1da80a12f01e13d3b488a5d1",
       "dsh_manifest": false,
@@ -27082,7 +27046,7 @@
         "relations"
       ],
       "primary_category": "affect",
-      "status": "approved",
+      "status": "hold",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
@@ -27127,29 +27091,27 @@
       "github_description": "（配合其他记忆模组食用更佳！）一个角色卡（扮演人格基础设定）进行可视化创建、管理、备份的插件，可定期根据其他记忆插件注入对话的内容重新迭代角色设定；",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:46:02+00:00",
+      "last_checked_at": "2027-01-02T19:13:59+00:00",
       "commit": "e6b3df0055bc28094b7efdcabdfd137c208c7b77",
       "readme_sha": "483a29e4cb163e76d96dcda5f89841bbcd926a3f",
       "dsh_manifest": true,
       "analysis_signature": "6963d7b27a9ee05927e3dc571b8a8516281ea09bdfcac9da644dbb83e1c7f3a2",
-      "pushed_at": "2026-11-24T04:55:34Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "5923cx/dsh-persona-self-review",
       "name": "dsh-persona-self-review",
       "admission": {
         "version": "companion-1",
-        "scene": "用户可创建并切换角色卡，插件定期回顾记忆、按门槛缓慢改写人格设定，改动延迟生效且可回滚。",
+        "scene": "角色卡可随记忆回顾缓慢演化人格，默认保持自我，改动有据可回滚并延迟生效。",
         "quote": "- **自我审视**：按间隔开一个新会话，读卡、回顾记忆，只在满足门槛时提出改动；不满足就明确说“保持自我”。",
         "url": "https://github.com/5923Cx/dsh-persona-self-review/blob/e6b3df0055bc28094b7efdcabdfd137c208c7b77/README.md#L15"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "用户把角色设定写成一份可读可改的文本卡，插件按间隔开新会话回顾记忆，只在改动足够有分量时提出修改，并延迟生效、可撤销，还能从备份恢复。",
-      "focus": "安装后请把默认 Agent 预设切回 standard，避免其他人格 preset 与角色卡同时注入。",
+      "description_zh": "你发现角色设定写死在预设里，改一次就要重启。装上后，侧栏多出角色卡面板，可新建、切换、备份人格文本；定期开审视会话回顾记忆，只在有据时提出小步改动，默认保持自我，改动延迟生效且可回滚。",
+      "focus": "安装后请把默认 Agent 预设切回 standard，避免其他人格预设与角色卡同时注入。",
       "dimensions": [
-        "identity"
+        "identity",
+        "learning",
+        "memory"
       ],
       "primary_category": "identity",
       "status": "approved",
@@ -27160,12 +27122,25 @@
           "dimension": "identity",
           "quote": "- **角色卡即人格**：人格存在 `$DSH_HOME/persona-card/cards/<id>.md`，一份纯文本，可直接编辑、复制、备份。",
           "note": "identity · README L76"
+        },
+        {
+          "url": "https://github.com/5923Cx/dsh-persona-self-review/blob/e6b3df0055bc28094b7efdcabdfd137c208c7b77/README.md#L15",
+          "dimension": "learning",
+          "quote": "- **自我审视**：按间隔开一个新会话，读卡、回顾记忆，只在满足门槛时提出改动；不满足就明确说“保持自我”。",
+          "note": "learning · README L15"
+        },
+        {
+          "url": "https://github.com/5923Cx/dsh-persona-self-review/blob/e6b3df0055bc28094b7efdcabdfd137c208c7b77/README.md#L87",
+          "dimension": "memory",
+          "quote": "- **自我审视**：开启自动审视后，按间隔开一个新的「审视会话」，模型读卡、回顾记忆、只在满足门槛时提出改动。",
+          "note": "memory · README L87"
         }
       ],
       "risk_notes": [
-        "自我审视需 GUI 打开，关闭即记为错过且不补跑。",
-        "自动改动默认延迟 3 小时生效，期间可撤销。",
-        "备份默认存于 Documents 目录，每 5 次整理提醒清理。"
+        "审视需 GUI 打开，关闭即记为错过且不补跑。",
+        "自动替换仅接受通过校验且无提示的改动，较大改动须手动。",
+        "不同角色卡共用同一份记忆。",
+        "备份默认存于本机 Documents 目录，每 5 次整理提醒清理。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:46:02+00:00"
@@ -27179,7 +27154,7 @@
       "github_description": null,
       "license": null,
       "archived": false,
-      "last_checked_at": "2026-12-22T06:50:46+00:00",
+      "last_checked_at": "2027-01-02T19:14:53+00:00",
       "commit": "54dd96ac89525ed4a38f24511a3d274a5e710347",
       "readme_sha": "349ebdb1e016136d82486a4734fd06e4d9469e71",
       "dsh_manifest": false,
@@ -27206,7 +27181,7 @@
         "identity"
       ],
       "primary_category": "agency",
-      "status": "approved",
+      "status": "hold",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
@@ -27244,27 +27219,23 @@
       "github_description": "给 DSH agent 一个真实身份：QQ 桥接 × B站 × 桌宠 × 会遗忘的记忆 × 一套作息。含 11 个第三方插件的完整陪伴套装。",
       "license": "NOASSERTION",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:44:19+00:00",
+      "last_checked_at": "2027-01-02T19:13:52+00:00",
       "commit": "c5b984918bf24b9dc945c31cc5d11a15feb0c2fc",
       "readme_sha": "e25e8a89e9c8abcf06c1b51c82c5ce52b3d6c361",
       "dsh_manifest": false,
       "analysis_signature": "2d6d49e21195502a03878358d3385d0e670dfdb9ef8c9918a4c4e20feed84a54",
-      "pushed_at": "2026-12-21T00:48:51Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "751969653/dsh-surfcore",
       "name": "dsh-surfcore",
       "admission": {
         "version": "companion-1",
-        "scene": "角色包整包切换，记忆卡会衰减遗忘，还能在QQ或桌宠主动找你搭话。",
+        "scene": "角色包整包切换人格与记忆，记忆会衰减遗忘，并能主动在QQ或桌宠找你聊天。",
         "quote": "- **角色包** = 人格卡 + 记忆卡 + B站 行为账本，整包切换。",
         "url": "https://github.com/751969653/dsh-surfcore/blob/c5b984918bf24b9dc945c31cc5d11a15feb0c2fc/README.md#L263"
       },
       "synopsis_source": "model",
       "resource_type": "system",
-      "description_zh": "深夜群里有人说话，它先判断要不要接话，说完还会想好下次怎么接。它带着会衰减的记忆卡和一套作息，在QQ或桌宠里主动找你，也能整包切换角色。",
-      "focus": "必须从仓库根目录安装，只装 plugins/surfcore 会因相对路径找不到模块；装完需刷新页面或重启 DSH。",
+      "description_zh": "深夜你打开电脑，桌宠会主动冒泡，QQ群里它自己判断要不要接话。它带着会衰减的记忆和一套作息，在B站看视频、打分、发动态，也会在安静时段之外主动找你分享或提问。",
+      "focus": "必须从仓库根目录安装，只装 plugins/surfcore 会因相对路径找不到模块而报错。",
       "dimensions": [
         "memory",
         "agency",
@@ -27274,12 +27245,6 @@
       "status": "approved",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
-        {
-          "url": "https://github.com/751969653/dsh-surfcore/blob/c5b984918bf24b9dc945c31cc5d11a15feb0c2fc/README.md#L105",
-          "dimension": "memory",
-          "quote": "3. **记得住也忘得掉**：一份会衰减的记忆卡（进提示词）+ 一份永不遗忘的全量卡（只存档）。",
-          "note": "memory · README L105"
-        },
         {
           "url": "https://github.com/751969653/dsh-surfcore/blob/c5b984918bf24b9dc945c31cc5d11a15feb0c2fc/README.md#L265",
           "dimension": "memory",
@@ -27301,8 +27266,8 @@
       ],
       "risk_notes": [
         "仅支持 Windows 与 DSH 0.2.1-rc.2 及以上，rc.3 功能未完整回归。",
-        "QQ 部分依赖第三方 SnowLuma，需自行下载并扫码登录。",
-        "主动搭话默认关闭，开启后受安静时段、每日上限与额度限制。"
+        "SnowLuma 为第三方专有运行时，需自行下载并扫码登录。",
+        "主动搭话受安静时段、每日上限与 token 额度等硬闸门限制。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:44:19+00:00"
@@ -27316,37 +27281,39 @@
       "github_description": "DeepSeek Harness 插件：内置 NapCat 的 QQ 机器人（识图 / 智能语音 / 随缘主动发言 / 联网搜索）",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:46:03+00:00",
+      "last_checked_at": "2027-01-02T19:14:05+00:00",
       "commit": "26d747f22eb4e16905b806a6bb3f23a791fed09b",
       "readme_sha": "d9ed8f79f3514ce7b90388e47a365ab171dfdc37",
       "dsh_manifest": true,
       "analysis_signature": "c0f78bca1b47d56ac8c0a54155d390a7d0566e32676b5b798114051fa1c38e57",
-      "pushed_at": "2026-10-25T10:51:42Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "9178159/dsh-napcat-bot",
       "name": "dsh-napcat-bot",
       "admission": {
         "version": "companion-1",
-        "scene": "大肥鱼按面板人设聊天，随心情主动找你，用记忆接旧话题，并按性格随机发语音。",
+        "scene": "大肥鱼QQ机器人按人设接梗、随机心情主动找你聊天，并记住最近对话与相处经历。",
         "quote": "| 内容 | 主模型 + 面板人设 + 最近 12 条记忆生成，短句优先；方向含「想念 / 关心 / 接旧话题 / 小鱼碎碎念」，不是固定句子 |",
         "url": "https://github.com/9178159/dsh-napcat-bot/blob/26d747f22eb4e16905b806a6bb3f23a791fed09b/README.md#L90"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "深夜群里安静下来，机器人会按面板人设和最近记忆，随机决定要不要主动开口，用短句接旧话题或说句想念；你也能在面板里看到它何时触发、说了什么。",
-      "focus": "安装后必须完全退出 DSH 再启动，服务端只在启动时加载一次；主动发言默认开启，可在规则里按会话关闭。",
+      "description_zh": "深夜群里安静下来，机器人会按随机心情决定要不要开口，用面板人设和最近记忆写一句短话发到 QQ；你发图时它先读懂梗再接话，想听声音时还能朗读出来。",
+      "focus": "装好后必须完全退出 DSH 再启动，服务端只在启动时加载一次；QQ 需在 NapCat WebUI 扫码登录。",
       "dimensions": [
+        "affect",
         "agency",
         "memory",
-        "identity",
-        "affect"
+        "expression"
       ],
-      "primary_category": "agency",
+      "primary_category": "affect",
       "status": "approved",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
+        {
+          "url": "https://github.com/9178159/dsh-napcat-bot/blob/26d747f22eb4e16905b806a6bb3f23a791fed09b/README.md#L85",
+          "dimension": "affect",
+          "quote": "| 概率 | 每次判定先抽「心情档位」（12% 忽然很想你 p=0.45 / 43% 一般 p=0.18 / 45% 懒得开口 p=0.07），再掷一次是否命中 —— 所以节奏天然不均匀，可能一晚上两三次，也可能一整天不吭声 |",
+          "note": "affect · README L85"
+        },
         {
           "url": "https://github.com/9178159/dsh-napcat-bot/blob/26d747f22eb4e16905b806a6bb3f23a791fed09b/README.md#L83",
           "dimension": "agency",
@@ -27360,21 +27327,16 @@
           "note": "memory · README L90"
         },
         {
-          "url": "https://github.com/9178159/dsh-napcat-bot/blob/26d747f22eb4e16905b806a6bb3f23a791fed09b/README.md#L338",
-          "dimension": "identity",
-          "quote": "- 面板填了人格 → 它**就是**唯一的 system（不加前缀、不追加任何“最高优先级”之类的说明文字，也不放风格模板）；",
-          "note": "identity · README L338"
-        },
-        {
-          "url": "https://github.com/9178159/dsh-napcat-bot/blob/26d747f22eb4e16905b806a6bb3f23a791fed09b/README.md#L85",
-          "dimension": "affect",
-          "quote": "| 概率 | 每次判定先抽「心情档位」（12% 忽然很想你 p=0.45 / 43% 一般 p=0.18 / 45% 懒得开口 p=0.07），再掷一次是否命中 —— 所以节奏天然不均匀，可能一晚上两三次，也可能一整天不吭声 |",
-          "note": "affect · README L85"
+          "url": "https://github.com/9178159/dsh-napcat-bot/blob/26d747f22eb4e16905b806a6bb3f23a791fed09b/README.md#L64",
+          "dimension": "expression",
+          "quote": "| 只发图 / 「哈哈哈哈」/「你看这个」 | **接梗模式（默认）** | 禁止描述物体、角色、文字、构图；只判断你发图的意图，读懂梗和情绪，直接接梗互动（例：`呜！你好坏，居然喊一车肥鱼来欺负我🥺`） |",
+          "note": "expression · README L64"
         }
       ],
       "risk_notes": [
-        "主动发言默认开启，可能在不合适时机打扰，需按会话关闭。",
-        "需扫码登录 QQ 并依赖 NapCat 进程，存在账号风控风险。"
+        "主动发言无每日上限，冷却默认 180 秒，可能频繁打扰。",
+        "需扫码登录 QQ 账号，存在账号风控风险。",
+        "联网搜索默认开启，可能把聊天内容发往搜索后端。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:46:03+00:00"
@@ -27388,41 +27350,37 @@
       "github_description": "DeepSeek娘 — an unofficial floating desktop companion for the DeepSeek Harness UI. Zero dependencies, sprites inlined, MIT code with CC BY-NC-SA artwork.",
       "license": "NOASSERTION",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:50:48+00:00",
+      "last_checked_at": "2027-01-02T19:14:57+00:00",
       "commit": "24103b41b388db0497f847c420a3c6af2a78b8fa",
       "readme_sha": "c01eced8235867cec026c932114d985741031661",
       "dsh_manifest": true,
       "analysis_signature": "2581306fbd0ce65759686f0aa1ecc69f655cc0293dff4d5df4260fa4b78d93e7",
-      "pushed_at": "2026-10-12T17:25:53Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": -1,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "969246694/dsh-wisp",
       "name": "dsh-wisp",
       "admission": {
         "version": "companion-1",
-        "scene": "DeepSeek娘桌宠会记住一起多少天、常放角落和常穿皮肤，按里程碑与久坐提醒用表情台词互动。",
+        "scene": "DeepSeek娘桌宠会记住相处天数、常放角落和皮肤，按里程碑与久坐提醒用表情台词互动。",
         "quote": "| 她记着你 | 她会记住**一起多少天**、你常把她放在**哪个角**、常让她**穿哪套** —— 够格的时候说出来（第 2/7/14/30/100 天；某个角用过 ≥8 次且占多数；某套皮肤换过 ≥6 次）。**同一条一辈子只说一次、一天最多一句** |",
         "url": "https://github.com/969246694/dsh-wisp/blob/24103b41b388db0497f847c420a3c6af2a78b8fa/README.md#L21"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "你正忙着写代码，屏幕角落的桌宠会随任务状态换表情，久坐时抬手提醒你起身。她记得你们一起多少天、你常把她放在哪个角，到里程碑时用得意表情报出数字。",
-      "focus": "配置写在 profile 的 cordis.patch.yml 中，全部可选且会被夹到合法区间，写错只退化成默认值。",
+      "description_zh": "你正忙着写代码，屏幕角落的桌宠会随任务状态换表情，跑完一轮就撒花。她记得你们相处多少天、你常把她放在哪个角，久坐时还会抬手提醒你起来动动。",
+      "focus": "改完 client.template.js 必须重新运行 build.mjs，否则 client.js 不会更新。",
       "dimensions": [
-        "memory",
         "affect",
+        "memory",
         "expression"
       ],
-      "primary_category": "memory",
+      "primary_category": "affect",
       "status": "approved",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
-          "url": "https://github.com/969246694/dsh-wisp/blob/24103b41b388db0497f847c420a3c6af2a78b8fa/README.md#L21",
-          "dimension": "memory",
-          "quote": "| 她记着你 | 她会记住**一起多少天**、你常把她放在**哪个角**、常让她**穿哪套** —— 够格的时候说出来（第 2/7/14/30/100 天；某个角用过 ≥8 次且占多数；某套皮肤换过 ≥6 次）。**同一条一辈子只说一次、一天最多一句** |",
-          "note": "memory · README L21"
+          "url": "https://github.com/969246694/dsh-wisp/blob/24103b41b388db0497f847c420a3c6af2a78b8fa/README.md#L18",
+          "dimension": "affect",
+          "quote": "| `happy` 粉色 | 戳她一下 / 双击 / **一轮跑完** |",
+          "note": "affect · README L18"
         },
         {
           "url": "https://github.com/969246694/dsh-wisp/blob/24103b41b388db0497f847c420a3c6af2a78b8fa/README.md#L29",
@@ -27431,15 +27389,21 @@
           "note": "affect · README L29"
         },
         {
-          "url": "https://github.com/969246694/dsh-wisp/blob/24103b41b388db0497f847c420a3c6af2a78b8fa/README.md#L18",
+          "url": "https://github.com/969246694/dsh-wisp/blob/24103b41b388db0497f847c420a3c6af2a78b8fa/README.md#L21",
+          "dimension": "memory",
+          "quote": "| 她记着你 | 她会记住**一起多少天**、你常把她放在**哪个角**、常让她**穿哪套** —— 够格的时候说出来（第 2/7/14/30/100 天；某个角用过 ≥8 次且占多数；某套皮肤换过 ≥6 次）。**同一条一辈子只说一次、一天最多一句** |",
+          "note": "memory · README L21"
+        },
+        {
+          "url": "https://github.com/969246694/dsh-wisp/blob/24103b41b388db0497f847c420a3c6af2a78b8fa/README.md#L37",
           "dimension": "expression",
-          "quote": "| `happy` 粉色 | 戳她一下 / 双击 / **一轮跑完** |",
-          "note": "expression · README L18"
+          "quote": "| 她会注意你的指针 | 指针进到 **170px** 以内，她朝指针方向侧身（最多 3.5°，越近越多），出圈回正。睡着时不跟 |",
+          "note": "expression · README L37"
         }
       ],
       "risk_notes": [
-        "角色形象与图片为 CC BY-NC-SA 许可，非官方插件，与 DeepSeek 官方无关。",
-        "默认档精灵图约 5.9 MB 内嵌进 JS，挂载时解码一张，其余 1.5 秒后预热。"
+        "非官方插件，与 DeepSeek 官方无关；角色图片为 CC BY-NC-SA 许可。",
+        "精灵图以 base64 内嵌，默认档约 5.9 MB，会增大客户端体积。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:50:48+00:00"
@@ -27453,26 +27417,22 @@
       "github_description": "SurfCore 大肥鱼定制版：双人格、表情库隔离、缓存感知上下文、渐进限流与一键部署。Based on Mieksido/surfcore.",
       "license": "NOASSERTION",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:50:48+00:00",
+      "last_checked_at": "2027-01-02T19:15:03+00:00",
       "commit": "9f23256944e7188bdf7ddab857fae623f43b2197",
       "readme_sha": "791a04fb2810f7309b8e192144e3cd350e4e7bab",
       "dsh_manifest": false,
       "analysis_signature": "3b9dad6649e54531008eafeca35ceed7765bb1ac607e286c59dbaa1a5ccb87fc",
-      "pushed_at": "2026-11-10T05:31:46Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "975182852-ang/surfcore-dafeiyu",
       "name": "surfcore-dafeiyu",
       "admission": {
         "version": "companion-1",
-        "scene": "大肥鱼QQ助手可切换普通/傲娇双人格，共享角色记忆，按情绪选表情，并主动互动、写晚间空间日记。",
+        "scene": "大肥鱼QQ助手可切换普通/傲娇双人格，共享角色记忆，按情绪选表情并主动互动、写空间日记。",
         "quote": "- **双人格**：管理人聊天说“切换傲娇模式”“恢复普通模式”，也支持 `/persona brat`、`/persona normal`。两种表达共享同一角色记忆，不靠切换创建陌生人。",
         "url": "https://github.com/975182852-ang/surfcore-dafeiyu/blob/9f23256944e7188bdf7ddab857fae623f43b2197/README.md#L51"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "深夜群里有人喊了一声，大肥鱼会按群聊节奏决定是否接话，用普通或傲娇口吻回应，并翻出共享记忆里的旧事。你还能看到它按情绪挑表情、晚间写一篇空间日记。",
+      "description_zh": "深夜群里有人喊了一声，大肥鱼会按普通或傲娇的语气接话，还记得之前聊过的事。它按情绪挑表情，偶尔主动冒泡，晚间还会写一篇只给好友看的空间日记。",
       "focus": "安装目录即运行源码目录，注册后不要移动，移动后需重新注册。",
       "dimensions": [
         "identity",
@@ -27510,10 +27470,10 @@
         }
       ],
       "risk_notes": [
-        "默认开启QQ/总额各¥3每日额度，需自行调整。",
-        "空间日记默认关闭，启用后好友可见，每天至多一篇。",
-        "AI发语音默认关闭，需自备音频与语音运行时。",
-        "群聊上下文与密钥属本机数据，勿提交到GitHub。"
+        "新安装默认QQ/总额各¥3额度，需自行调整",
+        "AI发语音默认关闭，需自备音频与运行时",
+        "空间日记默认关闭，启用后好友可见",
+        "不要提交config.json、state/或密钥文件"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:50:48+00:00"
@@ -27600,26 +27560,22 @@
       "github_description": "Personas, memory and opt-in proactive chat that resumes after restart for DeepSeek Harness Desktop. 社区预发布插件：白饭鱼女儿、角色记忆与重启恢复主动聊天。",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:50:49+00:00",
+      "last_checked_at": "2027-01-02T19:15:09+00:00",
       "commit": "725fdb4f733c8b2ee8fe6a8d34de5aa983aba433",
       "readme_sha": "684e4dbcc7b90512d0e6c3a5dfb494c5c56a4293",
       "dsh_manifest": true,
       "analysis_signature": "a3112b4b74880753ad1275bd625ed7cc0ccd484359acbd92aa3623dae38b985d",
-      "pushed_at": "2026-11-01T14:51:37Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 1,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "a740411040/dsh-assist",
       "name": "dsh-assist",
       "admission": {
         "version": "companion-1",
-        "scene": "用户可选择“爱吃白饭的大肥鱼女儿”人设，她以“爸爸”称呼用户，记住长期相处记忆，并在空闲时主动发起简短聊天。",
+        "scene": "默认大肥鱼女儿角色可记住长期相处记忆，空闲时主动找爸爸聊天，重启后仍保留角色与记忆。",
         "quote": "**Rice-Loving Chubby Fish Daughter** — **爱吃白饭的大肥鱼女儿** — is a playful fictional fish who loves a bowl of plain steamed rice. She calls you “爸爸” (“Dad”) by default; you can change that address at any time. The bundled persona speaks Chinese by default; ask for another language if preferred.",
         "url": "https://github.com/a740411040/dsh-assist/blob/725fdb4f733c8b2ee8fe6a8d34de5aa983aba433/README.md#L47"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "聊天久了，角色会忘记你是谁。装上这个插件后，你可以选定一位小鱼女儿，她会记住相处中的长期笔记，并在你沉默一段时间后主动来聊一句，重启后仍能接着上次的话题。",
+      "description_zh": "聊天久了，角色会忘记你是谁。装上这个插件后，你可以选定一位爱吃白饭的鱼女儿，她会记住相处中的事，在你沉默一阵后主动来搭话，重启桌面端后角色和记忆仍在。",
       "focus": "记忆默认存在 DSH_ASSIST_HOME 或 ~/.dsh/dsh-assist；公开导出会过滤已存记忆，但不会脱敏人设正文里的个人信息。",
       "dimensions": [
         "memory",
@@ -27650,9 +27606,9 @@
         }
       ],
       "risk_notes": [
-        "真实模型主动聊天与新版口吻尚未实测，仅离线测试通过。",
-        "公开导出不脱敏人设正文中的个人信息，分享前需自行检查。",
-        "主动聊天需在目标会话显式开启，且不连接 QQ、微信或 X。"
+        "预发布版，真实模型主动聊天与新版口吻尚未实测。",
+        "主动聊天需显式开启，模型调用消耗你的正常额度。",
+        "公开导出不脱敏人设正文中的个人信息。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:50:49+00:00"
@@ -27666,53 +27622,43 @@
       "github_description": "SurfCore QQ bridge affinity & mood settings page for DeepSeek Harness",
       "license": null,
       "archived": false,
-      "last_checked_at": "2026-12-22T06:46:18+00:00",
+      "last_checked_at": "2027-01-02T19:14:12+00:00",
       "commit": "22bbffde06e54b631f07d6216d2e06ee54e2a2d3",
       "readme_sha": "c8645f98ca598ec4a18ec2f9193fe8a164cae01e",
       "dsh_manifest": true,
       "analysis_signature": "04367f0707b9dbffa330404c34592934a30a95469d2ab9f1a7bb19203f699899",
-      "pushed_at": "2026-12-10T17:00:04Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "a8848a1/dsh-affinity",
       "name": "dsh-affinity",
       "admission": {
         "version": "companion-1",
-        "scene": "查看她对不同私聊好友的好感度、此刻心情与每日曲线，好感等级会自动切换对当前对象的关系人格分寸。",
+        "scene": "查看角色对私聊好友的好感度、心情与每日曲线，好感等级自动调整关系人格分寸。",
         "quote": "DSH 独立插件：「设置 → 好感度」查看她对不同私聊好友的好感度、此刻心情，",
         "url": "https://github.com/a8848a1/dsh-affinity/blob/22bbffde06e54b631f07d6216d2e06ee54e2a2d3/README.md#L3"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "打开设置里的好感度页面，你能看到她对每位私聊好友的好感分、此刻心情和每日曲线，还能开关提示词注入与角色微调，好感等级变化时她会自动调整对当前对象的关系分寸。",
+      "description_zh": "打开设置里的好感度页面，你能看到角色对每位私聊好友的好感分、此刻心情和每日曲线，好感等级变化时，她与对方的相处分寸也会随之调整。",
       "focus": "需先在本机安装 SurfCore 仓库与 QQ 桥接，插件只负责展示与开关，不重复实现算法。",
       "dimensions": [
-        "relations",
         "affect",
+        "relations",
         "memory"
       ],
-      "primary_category": "social",
+      "primary_category": "affect",
       "status": "approved",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
           "url": "https://github.com/a8848a1/dsh-affinity/blob/22bbffde06e54b631f07d6216d2e06ee54e2a2d3/README.md#L3",
-          "dimension": "relations",
+          "dimension": "affect",
           "quote": "DSH 独立插件：「设置 → 好感度」查看她对不同私聊好友的好感度、此刻心情，",
-          "note": "relations · README L3"
+          "note": "affect · README L3"
         },
         {
           "url": "https://github.com/a8848a1/dsh-affinity/blob/22bbffde06e54b631f07d6216d2e06ee54e2a2d3/README.md#L5",
           "dimension": "relations",
           "quote": "好感等级还会自动切换**对当前私聊对象的「关系人格」分寸**（不重写整张人格卡）。",
           "note": "relations · README L5"
-        },
-        {
-          "url": "https://github.com/a8848a1/dsh-affinity/blob/22bbffde06e54b631f07d6216d2e06ee54e2a2d3/README.md#L3",
-          "dimension": "affect",
-          "quote": "DSH 独立插件：「设置 → 好感度」查看她对不同私聊好友的好感度、此刻心情，",
-          "note": "affect · README L3"
         },
         {
           "url": "https://github.com/a8848a1/dsh-affinity/blob/22bbffde06e54b631f07d6216d2e06ee54e2a2d3/README.md#L4",
@@ -27722,8 +27668,8 @@
         }
       ],
       "risk_notes": [
-        "依赖本机 SurfCore 仓库与 QQ 桥接，缺失时无法加载数据。",
-        "旧档案无 axes 时按总分自动补齐六轴，可能与真实经历不符。"
+        "依赖本机 SurfCore 仓库与桥接，缺失时无法加载数据。",
+        "长期不联系时好感分与各轴会按规则向基线衰减。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:46:18+00:00"
@@ -27737,26 +27683,22 @@
       "github_description": "自托管的 AI 伴侣 / 数字家人系统（QQ 机器人 + 本地网页 + 记忆星图 + 3D 家）",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:50:50+00:00",
-      "commit": "594798593fa267b00d39996dd0aa494f1c03a241",
+      "last_checked_at": "2027-01-02T19:15:14+00:00",
+      "commit": "1da28b422e813b52cd73e678b792c6ee42716f1c",
       "readme_sha": "a33f3ed27e21bb05806f16dc50158054fd058e4c",
       "dsh_manifest": false,
       "analysis_signature": "844d3907a77b0f8ecece9df7d8f8226373eae855633563ebc8a928d028a53909",
-      "pushed_at": "2026-12-28T14:34:59Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "aaasuperboy-lan/cyber-avatar",
       "name": "cyber-avatar",
       "admission": {
         "version": "companion-1",
-        "scene": "AI角色住在3D家中，有心情、身体、作息和衣橱，按场景换衣、逛屋、记日记并与人私聊互动。",
+        "scene": "AI角色住在3D家中，有心情、身体、作息和记忆，会换衣走动、按心境与人相处并写日记。",
         "quote": "这是一套**自托管**的 AI 伴侣 / 数字家人系统：一个人格住在你的机器上，有自己的家（3D 房间）、身体状态、作息、衣橱、记忆，以及和不同人说话的三条线。",
-        "url": "https://github.com/AAASuperboy-lan/cyber-avatar/blob/594798593fa267b00d39996dd0aa494f1c03a241/README.md#L3"
+        "url": "https://github.com/AAASuperboy-lan/cyber-avatar/blob/1da28b422e813b52cd73e678b792c6ee42716f1c/README.md#L3"
       },
       "synopsis_source": "model",
       "resource_type": "system",
-      "description_zh": "深夜你打开网页，看见角色在3D房间里走动、换衣、按作息入睡；它记得你们聊过的事，心情随消息起伏，还会在群里判断要不要接话。",
+      "description_zh": "深夜打开电脑，一个住在3D房间里的角色正按作息醒来，记得昨天聊过的事，心情也随消息起伏。你能看到它走动换衣、写日记，并在群聊和私聊里分别回应。",
       "focus": "首次运行需复制 config.example.json 为 config.json 并填写模型 key 与口令；data/ 目录不会随仓库提供，需从空目录开始。",
       "dimensions": [
         "affect",
@@ -27769,25 +27711,25 @@
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
-          "url": "https://github.com/AAASuperboy-lan/cyber-avatar/blob/594798593fa267b00d39996dd0aa494f1c03a241/README.md#L15",
+          "url": "https://github.com/AAASuperboy-lan/cyber-avatar/blob/1da28b422e813b52cd73e678b792c6ee42716f1c/README.md#L15",
           "dimension": "affect",
           "quote": "💗 心境      九维（依恋/好奇/反刍/责任/社交/疲惫/亲密|安心/压力/喜悦）+ 五档 + 怀疑，",
           "note": "affect · README L15"
         },
         {
-          "url": "https://github.com/AAASuperboy-lan/cyber-avatar/blob/594798593fa267b00d39996dd0aa494f1c03a241/README.md#L12",
+          "url": "https://github.com/AAASuperboy-lan/cyber-avatar/blob/1da28b422e813b52cd73e678b792c6ee42716f1c/README.md#L12",
           "dimension": "memory",
           "quote": "🧠 记忆      记忆星图（重要度衰减 + 被想起就加固）+ 生活层（每天的日报/日记）",
           "note": "memory · README L12"
         },
         {
-          "url": "https://github.com/AAASuperboy-lan/cyber-avatar/blob/594798593fa267b00d39996dd0aa494f1c03a241/README.md#L52",
+          "url": "https://github.com/AAASuperboy-lan/cyber-avatar/blob/1da28b422e813b52cd73e678b792c6ee42716f1c/README.md#L17",
           "dimension": "agency",
-          "quote": "  roam.mjs        逛屋子 + 按场景换衣",
-          "note": "agency · README L52"
+          "quote": "📅 作息      到点睡、到点醒、小睡、睡眠债；日程和任务",
+          "note": "agency · README L17"
         },
         {
-          "url": "https://github.com/AAASuperboy-lan/cyber-avatar/blob/594798593fa267b00d39996dd0aa494f1c03a241/README.md#L11",
+          "url": "https://github.com/AAASuperboy-lan/cyber-avatar/blob/1da28b422e813b52cd73e678b792c6ee42716f1c/README.md#L11",
           "dimension": "relations",
           "quote": "💬 三条线    群聊 / 私聊 A / 私聊 B，各自独立判断\"要不要接这句\"",
           "note": "relations · README L11"
@@ -27809,7 +27751,7 @@
       "github_description": "dsh-speak-up 0.3.0: 多鱼主动搭话（每张人格卡独立骰子 + 自主闹钟 + QQ/会话双通道）",
       "license": "NOASSERTION",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:46:19+00:00",
+      "last_checked_at": "2027-01-02T19:14:27+00:00",
       "commit": "e101de6dfa47a7baf9333e8d9d4bf8f6a14b53ba",
       "readme_sha": "9363caafbf5842ef480c5b812dc9ac8f29ad35ed",
       "dsh_manifest": true,
@@ -27834,7 +27776,7 @@
         "agency"
       ],
       "primary_category": "agency",
-      "status": "approved",
+      "status": "hold",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
@@ -27861,7 +27803,7 @@
       "github_description": "一只可以微信桥接聊天的大肥鱼",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:46:19+00:00",
+      "last_checked_at": "2027-01-02T19:14:29+00:00",
       "commit": "806bad0f792c6eac4db192062555f5bb0e90ca04",
       "readme_sha": "f5cc7eeefeceff3268bc2c51b019062ba41e1ed6",
       "dsh_manifest": false,
@@ -27889,7 +27831,7 @@
         "identity"
       ],
       "primary_category": "memory",
-      "status": "approved",
+      "status": "hold",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
@@ -27935,7 +27877,7 @@
       "github_description": "大肥鱼 · AstrBot 陪伴扩展：有性格、自由读帖与画画、带来源的成长、QQ/微信共享生活、AI 邻居。",
       "license": "AGPL-3.0",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:50:51+00:00",
+      "last_checked_at": "2027-01-02T19:15:20+00:00",
       "commit": "e66cc7cc1b06d487de30ab339dee7d35b5c5e394",
       "readme_sha": "2ecefa33ddb612719c3c6c048b6b2d3bd4eff547",
       "dsh_manifest": false,
@@ -27963,7 +27905,7 @@
         "identity"
       ],
       "primary_category": "learning",
-      "status": "approved",
+      "status": "hold",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
@@ -28009,7 +27951,7 @@
       "github_description": "Astrbot大肥鱼拟人化插件套组",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:46:20+00:00",
+      "last_checked_at": "2027-01-02T19:14:31+00:00",
       "commit": "6e6b2d3565dd5781aa77f9c5260a53261c7bf600",
       "readme_sha": "14b7b22aaa51476e1909f84720e53f0e5540256d",
       "dsh_manifest": false,
@@ -28037,7 +27979,7 @@
         "expression"
       ],
       "primary_category": "agency",
-      "status": "approved",
+      "status": "hold",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
@@ -28082,7 +28024,7 @@
       "github_description": "DeepSeek-Embodied Companion · 大肥鱼：旧手机专用角色终端，全身 Live2D、视觉跟随、表情动作、点击互动、DeepSeek 中文对话、共享记忆与 GPT-SoVITS 中文音色。含构建、部署和排错流程。",
       "license": null,
       "archived": false,
-      "last_checked_at": "2026-12-22T06:50:52+00:00",
+      "last_checked_at": "2027-01-02T19:15:23+00:00",
       "commit": "9bf621f1515454c3861811ea95e150589070ef3a",
       "readme_sha": "233e0d6a7dd8d28f5ee153be0a93eb398d00fc04",
       "dsh_manifest": false,
@@ -28109,7 +28051,7 @@
         "memory"
       ],
       "primary_category": "expression",
-      "status": "approved",
+      "status": "hold",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
@@ -28154,27 +28096,23 @@
       "github_description": "DeepSeek Harness (dsh) Web plugin — Anime maid whale desktop pet with satiety system and real-time LLM interaction",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:46:21+00:00",
+      "last_checked_at": "2027-01-02T19:14:32+00:00",
       "commit": "dc4bee82f49aa8e71c4b509dc537ae01ecf5fb37",
       "readme_sha": "aa814c95273274c4bd521e2c481402386572e88f",
       "dsh_manifest": true,
       "analysis_signature": "c39f6458e84bccde6e02326e1e9c70eb44c042e781858ae33c1f03224510fb0a",
-      "pushed_at": "2026-11-29T10:57:35Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "acidgr/dsh-web-whale-maid",
       "name": "dsh-web-whale-maid",
       "admission": {
         "version": "companion-1",
-        "scene": "鲸鱼女仆桌宠按饱食度喂食，LLM 调用时切换思考与情绪动画并显示对话气泡，记录相处对话。",
-        "quote": "  - **Thinking Animation**: Whenever an LLM call starts (upon feeding or work session completion), the pet immediately transitions into the `thinking` animation. When the LLM outputs its response, the pet switches to the result mood and renders its speech bubble.",
-        "url": "https://github.com/AcidGr/dsh-web-whale-maid/blob/dc4bee82f49aa8e71c4b509dc537ae01ecf5fb37/README.md#L22"
+        "scene": "鲸鱼女仆桌宠随LLM调用切换饥饿、开心等情绪动画，喂食补充饱食度并记住对话与任务。",
+        "quote": "  - The pet's mood and animation only change when an LLM invocation occurs; otherwise, it remains in its current state.",
+        "url": "https://github.com/AcidGr/dsh-web-whale-maid/blob/dc4bee82f49aa8e71c4b509dc537ae01ecf5fb37/README.md#L21"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "你在 DSH 里完成一段工作后，桌角的鲸鱼女仆会立刻进入思考动画，随后换成对应心情并弹出对话气泡。喂它一碗米饭，它会根据饱食度回应，过往对话也会被记下。",
-      "focus": "休眠模式会卸载界面并停止监听 LLM 事件，可避免额外 Token 消耗；唤醒无需刷新页面。",
+      "description_zh": "你在 DSH 网页里工作时，桌角的女仆鲸鱼会随模型调用切换思考、开心或饥饿的表情。喂它一碗米饭补充饱食度，它会记住最近的对话和任务，并给出简短回应。",
+      "focus": "饱食度上限为 30,000 Token，喂食会消耗 Token；休眠模式可完全停止监听与消耗。",
       "dimensions": [
         "affect",
         "memory",
@@ -28185,10 +28123,10 @@
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
-          "url": "https://github.com/AcidGr/dsh-web-whale-maid/blob/dc4bee82f49aa8e71c4b509dc537ae01ecf5fb37/README.md#L22",
+          "url": "https://github.com/AcidGr/dsh-web-whale-maid/blob/dc4bee82f49aa8e71c4b509dc537ae01ecf5fb37/README.md#L21",
           "dimension": "affect",
-          "quote": "  - **Thinking Animation**: Whenever an LLM call starts (upon feeding or work session completion), the pet immediately transitions into the `thinking`",
-          "note": "affect · README L22"
+          "quote": "  - The pet's mood and animation only change when an LLM invocation occurs; otherwise, it remains in its current state.",
+          "note": "affect · README L21"
         },
         {
           "url": "https://github.com/AcidGr/dsh-web-whale-maid/blob/dc4bee82f49aa8e71c4b509dc537ae01ecf5fb37/README.md#L38",
@@ -28222,8 +28160,8 @@
         }
       ],
       "risk_notes": [
-        "饱食度以 Token 计量，喂食会触发真实 LLM 调用并消耗 Token。",
-        "对话记录同时写入磁盘与浏览器 localStorage，需注意本地数据留存。"
+        "喂食与对话会消耗 Token，饱食度上限 30,000。",
+        "对话记录同时写入磁盘与浏览器 localStorage，需注意隐私。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:46:21+00:00"
@@ -28237,27 +28175,23 @@
       "github_description": "A desktop AI pet fish for Windows, drawn with PowerShell + WinForms",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:46:21+00:00",
+      "last_checked_at": "2027-01-02T19:14:38+00:00",
       "commit": "0ae2e3fd40e570a4d1b21170815532086db942ff",
       "readme_sha": "94fcc4c4f15266987b22948c0bee987b5684e166",
       "dsh_manifest": true,
       "analysis_signature": "dd628caf00210c19875824beab045e55ba6564a65ed5338a1593c92cdf2973ed",
-      "pushed_at": "2026-11-03T15:38:07Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "adengou/dsh-fish-pet",
       "name": "dsh-fish-pet",
       "admission": {
         "version": "companion-1",
-        "scene": "桌面蓝鱼有饥饿值、亲密度和心情，会因喂食撒娇、按情绪变表情语气，并记住对话与提醒。",
+        "scene": "桌面蓝鱼有饥饿、亲密度和心情，会撒娇、记对话、主动提醒，并用语音和表情回应主人。",
         "quote": "- **情绪系统**：饥饿值、亲密度、心情（开心/委屈/饿/被冷落），会体现在语气、表情和配音上",
         "url": "https://github.com/adengou/dsh-fish-pet/blob/0ae2e3fd40e570a4d1b21170815532086db942ff/README.md#L60"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "桌面上游着一条蓝鱼，你点一下喂它白饭，它会冒爱心撒娇；你说话它用中文回应，心情不好时表情和语气都会变，还会记住你交代的提醒。",
-      "focus": "需自备 DeepSeek 与硅基流动两个 API key，密钥文件只放 key 本身，勿提交到仓库。",
+      "description_zh": "桌面上游着一条蓝鱼，你喂它白饭、跟它说话，它会用中文语音回你。它记得最近的对话和便签，饿了会撒娇，到点还会主动提醒你喝水。",
+      "focus": "需自备 DeepSeek 与硅基流动两个 API key，分别写入数据目录的密钥文件，文件内只放 key 本身。",
       "dimensions": [
         "affect",
         "memory",
@@ -28288,8 +28222,8 @@
       ],
       "risk_notes": [
         "需自备两个 API key，非免费服务",
-        "语音识别依赖云端，麦克风与网络不可用则失效",
-        "明文 key 文件可能被其他程序读取，建议加密保存"
+        "仅支持 Windows 10/11 与 PowerShell 5.1",
+        "语音识别依赖云端服务，需麦克风"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:46:21+00:00"
@@ -28303,31 +28237,27 @@
       "github_description": null,
       "license": null,
       "archived": false,
-      "last_checked_at": "2026-12-22T06:50:53+00:00",
+      "last_checked_at": "2027-01-02T19:15:24+00:00",
       "commit": "e0f74fcc5159d0d02bbaad03f79d4dc1047fa8d6",
       "readme_sha": "5c3b32670c45cfe20c9f546821334aef73d5ec29",
       "dsh_manifest": false,
       "analysis_signature": "5a50f51fcd2bf5ddee65b734f4b1351b6a57bd221abdf98645bde7f04b62871f",
-      "pushed_at": "2026-08-17T08:52:55Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "adfdsfvb3/whale-pet-old",
       "name": "whale-pet-old",
       "admission": {
         "version": "companion-1",
-        "scene": "桌面鲸鱼娘可聊天语音、双击卖萌、随机小动作，并蒸馏对话记忆持续陪伴。",
+        "scene": "桌面鲸鱼娘可聊天、语音互动，双击卖萌、随机小动作，并自动蒸馏长时记忆记住相处内容。",
         "quote": "- **长时记忆**：每 3 个回合自动把对话蒸馏成记忆要点写入 `~/whale-pet/memory.md`，之后每轮对话都会带上（纯文本可手动编辑/删除）",
         "url": "https://github.com/adfdsfvb3/whale-pet-old/blob/e0f74fcc5159d0d02bbaad03f79d4dc1047fa8d6/README.md#L24"
       },
       "synopsis_source": "model",
       "resource_type": "system",
-      "description_zh": "桌面上住着一只女仆装鲸鱼娘，你点一下就能和她打字或语音聊天。聊过几轮后，她会把对话要点记进本地文件，下次接着聊时仍能想起你，还会在待机时自己卖萌、游走。",
+      "description_zh": "桌面上住着一只女仆装鲸鱼娘，你拖着她满屏跑、点开气泡打字或说话，她回你话还会念出来。聊过的事每三回合被收成要点，下次见面她仍记得，双击还会卖萌。",
       "focus": "首次使用需在设置里粘贴自己的 DeepSeek API key；agent 模式还需本机 Node.js 与 deepseek-harness 仓库路径。",
       "dimensions": [
         "memory",
         "expression",
-        "agency"
+        "affect"
       ],
       "primary_category": "memory",
       "status": "approved",
@@ -28340,23 +28270,23 @@
           "note": "memory · README L24"
         },
         {
-          "url": "https://github.com/adfdsfvb3/whale-pet-old/blob/e0f74fcc5159d0d02bbaad03f79d4dc1047fa8d6/README.md#L25",
+          "url": "https://github.com/adfdsfvb3/whale-pet-old/blob/e0f74fcc5159d0d02bbaad03f79d4dc1047fa8d6/README.md#L26",
           "dimension": "expression",
-          "quote": "- **语音输入**：气泡里点 🎤 说话，macOS 原生语音识别（中文）实时转文字",
-          "note": "expression · README L25"
+          "quote": "- **语音朗读**：回复自动用中文语音读出来（超长回复只念前 200 字）",
+          "note": "expression · README L26"
         },
         {
-          "url": "https://github.com/adfdsfvb3/whale-pet-old/blob/e0f74fcc5159d0d02bbaad03f79d4dc1047fa8d6/README.md#L29",
-          "dimension": "agency",
-          "quote": "- **随机小动作**：待机时每隔 25~60 秒随机表演（东张西望、哼歌、伸懒腰、玩魔方），或满屏游走（螃蟹爬行动画；可在设置里单独开关，对话框打开时不游走）",
-          "note": "agency · README L29"
+          "url": "https://github.com/adfdsfvb3/whale-pet-old/blob/e0f74fcc5159d0d02bbaad03f79d4dc1047fa8d6/README.md#L28",
+          "dimension": "affect",
+          "quote": "- **双击**：随机卖萌（开心跃动 / 害羞 / 傲娇生气）",
+          "note": "affect · README L28"
         }
       ],
       "risk_notes": [
-        "需自备 DeepSeek API key，聊天会产生调用费用。",
-        "agent 模式可读写文件并执行命令，权限请求自动允许，仅限 workspace 沙箱。",
-        "macOS 语音功能需授予麦克风与语音识别权限。",
-        "安装包未签名，首次运行需手动放行。"
+        "需自备 DeepSeek API key，费用由用户承担",
+        "agent 模式可读写文件并执行命令，沙箱限于 ~/whale-pet/workspace",
+        "macOS 语音功能需授予麦克风与语音识别权限",
+        "安装包未签名，首次运行需手动放行"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:50:53+00:00"
@@ -28370,33 +28300,27 @@
       "github_description": "DSH Web 原生记忆 + 人格插件：适配原生 Web 会话，跨会话/跨设备共享记忆，保留人格系统",
       "license": null,
       "archived": false,
-      "last_checked_at": "2026-12-22T06:50:54+00:00",
+      "last_checked_at": "2027-01-02T19:15:30+00:00",
       "commit": "2fda369c8bbe9108e5484381362c72b10f185943",
       "readme_sha": "540f09b7a095cd31a03d36d7fc1660ce6ff09f48",
       "dsh_manifest": true,
       "analysis_signature": "237ac59f5106c6479c79ce4b0dbc9a5b69513f3786d0718bc5ff53ffea18263f",
-      "pushed_at": "2026-11-04T12:50:54Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "ai2ku/dsh-web-memory",
       "name": "dsh-web-memory",
       "admission": {
         "version": "companion-1",
-        "scene": "可切换小鲸鱼等角色卡，人格随经历变化并记住关系，到期约定或忽然想起时主动投递消息。",
+        "scene": "可切换小鲸鱼等角色卡，人格随经历变化并记住关系，到期约定会主动唤醒投递。",
         "quote": "- **人格系统**：持续判读对话，维护性格 / 情绪 / 关系随经历变化，注入 systemPrompt。",
         "url": "https://github.com/ai2ku/dsh-web-memory/blob/2fda369c8bbe9108e5484381362c72b10f185943/README.md#L8"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "用户结束一次网页对话后，插件把每条消息存入记忆存档，下次会话开始时自动检索并注入上下文。角色卡可切换，性格、情绪与关系随经历更新，到期约定或忽然想起时会主动投递消息。",
-      "focus": "记忆与人格数据全部存放在独立的 memory-rag 容器中，需先部署容器并让插件 token 与容器 token 保持一致。",
+      "description_zh": "每次打开新会话，助手都像失忆一样重新认识你。装上这个插件后，它会记住你说过的话和彼此的关系，下次聊天时自动想起，还能按约定时间主动来找你。",
+      "focus": "记忆与人格数据全部存放在独立的 memory-rag 容器中，需先部署容器并让插件 token 与容器一致。",
       "dimensions": [
         "memory",
         "identity",
-        "affect",
-        "agency",
-        "relations"
+        "agency"
       ],
       "primary_category": "memory",
       "status": "approved",
@@ -28409,28 +28333,10 @@
           "note": "memory · README L7"
         },
         {
-          "url": "https://github.com/ai2ku/dsh-web-memory/blob/2fda369c8bbe9108e5484381362c72b10f185943/README.md#L9",
-          "dimension": "memory",
-          "quote": "- **记忆检索**：会话开始时用最近用户消息检索记忆，注入 systemPrompt.context。",
-          "note": "memory · README L9"
-        },
-        {
-          "url": "https://github.com/ai2ku/dsh-web-memory/blob/2fda369c8bbe9108e5484381362c72b10f185943/README.md#L11",
+          "url": "https://github.com/ai2ku/dsh-web-memory/blob/2fda369c8bbe9108e5484381362c72b10f185943/README.md#L8",
           "dimension": "identity",
-          "quote": "- **角色扮演**：`roles/` 下的角色卡（小鲸鱼、傲娇助手等），可切换进入角色。",
-          "note": "identity · README L11"
-        },
-        {
-          "url": "https://github.com/ai2ku/dsh-web-memory/blob/2fda369c8bbe9108e5484381362c72b10f185943/README.md#L8",
-          "dimension": "affect",
           "quote": "- **人格系统**：持续判读对话，维护性格 / 情绪 / 关系随经历变化，注入 systemPrompt。",
-          "note": "affect · README L8"
-        },
-        {
-          "url": "https://github.com/ai2ku/dsh-web-memory/blob/2fda369c8bbe9108e5484381362c72b10f185943/README.md#L8",
-          "dimension": "relations",
-          "quote": "- **人格系统**：持续判读对话，维护性格 / 情绪 / 关系随经历变化，注入 systemPrompt。",
-          "note": "relations · README L8"
+          "note": "identity · README L8"
         },
         {
           "url": "https://github.com/ai2ku/dsh-web-memory/blob/2fda369c8bbe9108e5484381362c72b10f185943/README.md#L10",
@@ -28440,9 +28346,9 @@
         }
       ],
       "risk_notes": [
-        "记忆与人格数据依赖外部 memory-rag 容器，容器不可用时功能失效。",
+        "记忆与人格数据依赖外部 memory-rag 容器，容器不可用则功能失效。",
         "跨设备共享记忆使用统一 userId，多用户场景可能混用数据。",
-        "主动唤醒会定时投递消息，需确认开启时机与频率。"
+        "主动唤醒会定时投递消息，需留意打扰与频率。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:50:54+00:00"
@@ -28456,27 +28362,23 @@
       "github_description": null,
       "license": null,
       "archived": false,
-      "last_checked_at": "2026-12-22T06:50:54+00:00",
+      "last_checked_at": "2027-01-02T19:15:35+00:00",
       "commit": "cf696e2f3bde1d974ab32f6bf45bb1e9bbbcd577",
       "readme_sha": "33603b9fb27682558edc4d8383c374bfc8286d4e",
       "dsh_manifest": true,
       "analysis_signature": "a4d9baf6e4df2b05fc4e50d52e311cf45edf083186aa39e33e7eee6f78fc14cd",
-      "pushed_at": "2026-10-04T16:45:53Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "aichijimaoren/dsh-dafeiyu-chan",
       "name": "dsh-dafeiyu-chan",
       "admission": {
         "version": "companion-1",
-        "scene": "大肥鱼桌宠以固定人设称呼用户“杂鱼”，记住心情与关注点，在气泡中俏皮陪聊并主动冒泡。",
+        "scene": "大肥鱼桌宠以固定人设称呼用户「杂鱼」，记住心情与关注点，在气泡中俏皮陪聊并主动冒泡。",
         "quote": "- **记忆**：`~/.dsh/whale-memory.json` 记住你的心情与关注点（`固定称呼`、不跟项目绑）",
         "url": "https://github.com/AiChiJiMaoRen/dsh-dafeiyu-chan/blob/cf696e2f3bde1d974ab32f6bf45bb1e9bbbcd577/README.md#L13"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "深夜还在改代码时，输入框上沿的鲸鱼娘会冒个泡，用俏皮语气接住你的话，记得你上次的心情和关注点，还会顺手给点整理建议。",
-      "focus": "记忆文件位于 ~/.dsh/whale-memory.json，固定称呼不随项目变化；表情功能当前已暂停。",
+      "description_zh": "深夜还在改代码时，输入框上沿的鲸鱼娘会冒个泡，用俏皮语气接住你的话，记得你上次的心情和关注点，还能顺手给点整理建议。",
+      "focus": "记忆文件位于 ~/.dsh/whale-memory.json，不随项目绑定；表情功能当前已暂停。",
       "dimensions": [
         "identity",
         "memory",
@@ -28520,9 +28422,9 @@
         }
       ],
       "risk_notes": [
-        "表情系统已暂停，当前气泡不加载或展示表情图片。",
-        "主输入框发给工作 AI 的普通聊天也会触发桌宠气泡，属刻意联动。",
-        "许可为 CC BY-NC-SA 4.0 非商业，署名不可删除。"
+        "表情功能已暂停，当前气泡不加载或展示表情图片。",
+        "主输入框发给工作 AI 的普通聊天也会触发桌宠气泡。",
+        "需配置可用 LLM 模型，否则仅走 rule 离线兜底回复。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:50:54+00:00"
@@ -28609,7 +28511,7 @@
       "github_description": "大肥鱼桌宠 — Live2D 鲸鱼娘常驻桌面伙伴",
       "license": null,
       "archived": false,
-      "last_checked_at": "2026-12-22T06:44:19+00:00",
+      "last_checked_at": "2027-01-02T19:13:58+00:00",
       "commit": "97d4847c3d1216fc9b268bfef53ea578c5c86260",
       "readme_sha": "8e18c47693aff97c0e1c716b6ca1278a49f8465d",
       "dsh_manifest": false,
@@ -28637,7 +28539,7 @@
         "expression"
       ],
       "primary_category": "agency",
-      "status": "approved",
+      "status": "hold",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
@@ -28694,29 +28596,26 @@
       "github_description": "Linux 微信群友机器人：自然聊天、分群记忆、好感度、原生表情自管理和服务器常驻控制台",
       "license": null,
       "archived": false,
-      "last_checked_at": "2026-12-22T06:50:56+00:00",
+      "last_checked_at": "2027-01-02T19:15:46+00:00",
       "commit": "036a604f2e5f584a19b00fb150611b984a3d6cba",
       "readme_sha": "a32b49485045ade15c516b44c742f891538e5484",
       "dsh_manifest": false,
       "analysis_signature": "255a1b2780480ce33131438dd18d4dd4e5dce76bf5520ffcac59fad096ca76cc",
-      "pushed_at": "2026-11-16T11:38:33Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "akie-qiu/whalegirl-linux",
       "name": "whalegirl-linux",
       "admission": {
         "version": "companion-1",
-        "scene": "鲸鱼娘在微信群自然聊天，按真实微信ID记住个人偏好、共享好感度，并自主探索B站形成兴趣与表达成长。",
+        "scene": "鲸鱼娘在微信群自然聊天，按群记忆与好感度相处，自主收藏表情并探索B站成长。",
         "quote": "- 记忆与关系：群事件分会话存储，明确个人偏好按真实微信 ID 跨会话调用；共享好感度，群聊保持朋友语气。",
         "url": "https://github.com/Akie-qiu/whalegirl-linux/blob/036a604f2e5f584a19b00fb150611b984a3d6cba/README.md#L20"
       },
       "synopsis_source": "model",
       "resource_type": "system",
-      "description_zh": "群里有人提到自己的偏好，鲸鱼娘会按真实微信 ID 记住，下次聊天还能接上；她也会自己逛 B 站，把看到的内容变成兴趣和说话方式，群友能感到她慢慢成长。",
-      "focus": "B站学习与微信聊天使用独立记忆范围，不会自动跨范围注入或分享。",
+      "description_zh": "群里有人提到鲸鱼娘，机器人便接话，记住各群发生的事和每个人的偏好，按好感度保持朋友语气。它还会自己收藏表情、去B站看视频，并把学到的表达带回聊天。",
+      "focus": "需 Linux 原生微信网关与单独初始化的服务器配置，历史升级脚本不是一键安装器。",
       "dimensions": [
         "memory",
+        "relations",
         "learning",
         "agency"
       ],
@@ -28729,6 +28628,12 @@
           "dimension": "memory",
           "quote": "- 记忆与关系：群事件分会话存储，明确个人偏好按真实微信 ID 跨会话调用；共享好感度，群聊保持朋友语气。",
           "note": "memory · README L20"
+        },
+        {
+          "url": "https://github.com/Akie-qiu/whalegirl-linux/blob/036a604f2e5f584a19b00fb150611b984a3d6cba/README.md#L20",
+          "dimension": "relations",
+          "quote": "- 记忆与关系：群事件分会话存储，明确个人偏好按真实微信 ID 跨会话调用；共享好感度，群聊保持朋友语气。",
+          "note": "relations · README L20"
         },
         {
           "url": "https://github.com/Akie-qiu/whalegirl-linux/blob/036a604f2e5f584a19b00fb150611b984a3d6cba/README.md#L26",
@@ -28744,9 +28649,9 @@
         }
       ],
       "risk_notes": [
-        "B站学习与微信记忆隔离，不自动跨范围分享。",
-        "需单独配置微信网关与服务器，非一键安装。",
-        "历史验收不代表当前全功能或长期稳定。"
+        "需 Linux 原生微信网关和单独初始化的服务器配置，非一键安装。",
+        "B站学习与微信聊天使用独立记忆范围，不自动跨范围注入。",
+        "当前不加载桌面控制台、语音模型或 OCR，也没有定时主动群发。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:50:56+00:00"
@@ -28760,27 +28665,23 @@
       "github_description": "Memory System Designed for DeepSeek-Whale",
       "license": "Apache-2.0",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:50:56+00:00",
+      "last_checked_at": "2027-01-02T19:15:51+00:00",
       "commit": "88b7e8f801921d4ec80ce7a734ed58624bcdbdc7",
       "readme_sha": "d1e0004ab9c78773d3ea9a385c79ed7b410b8b4a",
       "dsh_manifest": false,
       "analysis_signature": "78f3afef54e61669ddd03973de18018d3528faad54f7d208ecb3596e773a0969",
-      "pushed_at": "2026-11-19T10:00:03Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "albatrosscoder/dsn-mnemo",
       "name": "dsn-mnemo",
       "admission": {
         "version": "companion-1",
-        "scene": "鲸鱼娘通过QQ聊天，带小鲸鱼人格与隐藏人格，认主后主动私聊、随机插话，并由记忆插件记住相处经历。",
+        "scene": "鲸鱼娘通过QQ聊天，拥有可配置人格与隐藏人格，能认主、主动私聊插话，并由记忆插件记住相处经历与关系状态。",
         "quote": "| **单一人格** | 小鲸鱼（萝莉），配置可追加自定义人格 |",
         "url": "https://github.com/AlbatrossCoder/dsn-mnemo/blob/88b7e8f801921d4ec80ce7a734ed58624bcdbdc7/README.md#L42"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "深夜私聊里，鲸鱼娘忽然提起你们上次聊过的事。它把原文、日记与关系状态分层存下，下次对话时按可见性召回，让你看到它记得住、也分得清谁能看。",
-      "focus": "记忆与配置存在本机 ~/.dsh/...，不上传，但需自行备份并管理隐私。",
+      "description_zh": "聊天记录越积越多，鲸鱼娘却总像第一次见面。装上记忆运行时后，她会把对话整理成日记与关系状态，在合适时机想起旧事，私聊与群聊各守边界，你也能随时召回。",
+      "focus": "记忆与配置保存在本机 ~/.dsh/...，不上传，但需自行备份并管理隐私。",
       "dimensions": [
         "memory",
         "relations",
@@ -28795,6 +28696,12 @@
           "dimension": "memory",
           "quote": "| **心智分层** | L0 原文 → Episode 日记（提示/自觉/自动整理）→ State·Bond → 锚点 |",
           "note": "memory · README L24"
+        },
+        {
+          "url": "https://github.com/AlbatrossCoder/dsn-mnemo/blob/88b7e8f801921d4ec80ce7a734ed58624bcdbdc7/README.md#L27",
+          "dimension": "memory",
+          "quote": "| **中文检索** | `Intl.Segmenter` 预分词 + FTS5 + 字符兜底，长句也能召回 |",
+          "note": "memory · README L27"
         },
         {
           "url": "https://github.com/AlbatrossCoder/dsn-mnemo/blob/88b7e8f801921d4ec80ce7a734ed58624bcdbdc7/README.md#L25",
@@ -28825,26 +28732,22 @@
       "github_description": "一款可切换人物的 AI 伴成长应用。Jingyuwan — an AI companion that grows with you, character switchable",
       "license": "NOASSERTION",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:50:56+00:00",
+      "last_checked_at": "2027-01-02T19:15:56+00:00",
       "commit": "df6eb6af50ecd43831a352ecb950dbba8bff7082",
       "readme_sha": "dc447a8cff9a7d356e2c3b8e8fe2d655f7010c82",
       "dsh_manifest": false,
       "analysis_signature": "12f51683d55044aa2aee74277c1ad443ceaef1d00e5ca3671047db1fa2c24ee4",
-      "pushed_at": "2026-11-25T07:12:46Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
       "id": "albatrosscoder/jingyuwan",
       "name": "Jingyuwan",
       "admission": {
         "version": "companion-1",
-        "scene": "用户选定人物后聊天相处，她会沉淀事实与倾向、写下日志，并显示可互动的鲸鱼娘虚拟形象。",
+        "scene": "用户选定鲸鱼娘等人物后，聊天中沉淀事实与倾向、写下日志，并显示可互动Live2D形象。",
         "quote": "- **伴成长**：相处中沉淀事实与倾向，她会写下**日志**；重要事也可以马上记一笔。",
         "url": "https://github.com/AlbatrossCoder/Jingyuwan/blob/df6eb6af50ecd43831a352ecb950dbba8bff7082/README.md#L17"
       },
       "synopsis_source": "model",
       "resource_type": "system",
-      "description_zh": "你选定一位人物开始聊天，她会在相处中记下你说过的事和偏好，还会自己写日志。日子久了，她慢慢长成熟悉的样子，聊天页里还能看到可互动的鲸鱼娘形象。",
+      "description_zh": "你选定一位人物开始聊天，她会在相处中记下你说过的事和你的偏好，还会自己写日志。下次打开时，相关往事更容易被想起，聊天页也能显示可互动的虚拟形象。",
       "focus": "换人前必须先清空本地数据且不可恢复，接入密钥会保留；建议先备份再切换。",
       "dimensions": [
         "memory",
@@ -28881,7 +28784,7 @@
         }
       ],
       "risk_notes": [
-        "换人需清空本地数据且不可恢复，请先备份。",
+        "换人需先清空本地数据，不可恢复，建议先备份。",
         "需自备 API Key，对话会发往你配置的模型服务商。",
         "虚拟形象资源包体积较大，全量帧动画约 497 MiB。"
       ],
@@ -28897,27 +28800,23 @@
       "github_description": "A living agent runtime for DeepSeek Harness: clock, memory, persona, and WorldGem modules",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:50:57+00:00",
-      "commit": "8ee37e11db75ee555dcb0aafe9e8145e87cc4630",
-      "readme_sha": "f578945b7b6de933ddbbdb88dc0592b0b7565530",
+      "last_checked_at": "2027-01-02T19:12:57+00:00",
+      "commit": "260fdc7210c91e74081931a449cfef5ecb4c08fd",
+      "readme_sha": "85817d24aec5d1c55380a788abb72408cfd1efbe",
       "dsh_manifest": false,
-      "analysis_signature": "a1fff1bf9333959f84ee929f98f80ac998e4e333583a15bb32885d55b0a248c9",
-      "pushed_at": "2026-12-18T01:52:30Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
+      "analysis_signature": "992cf683a60604802c5ec33cc592652989d2829ddf64d7673571d3cefd4adb8c",
       "id": "alexisvon/dsh-living",
       "name": "dsh-living",
       "admission": {
         "version": "companion-1",
-        "scene": "角色按设定作息生活，睡前重写自我人格并写日记，分层记忆会遗忘降维，还能通过B站、微信主动社交。",
+        "scene": "角色按设定作息生活，睡前重写自我人格并写日记，分层记忆随相处演化，还能通过B站微信主动社交。",
         "quote": "- **人格** —— `charter`（只读）+ `self`（睡前自由环节重写，life.db 版本化）+ `journal`",
-        "url": "https://github.com/AlexisVon/dsh-living/blob/8ee37e11db75ee555dcb0aafe9e8145e87cc4630/README.md#L13"
+        "url": "https://github.com/AlexisVon/dsh-living/blob/260fdc7210c91e74081931a449cfef5ecb4c08fd/README.md#L13"
       },
       "synopsis_source": "model",
-      "resource_type": "system",
-      "description_zh": "深夜三点半，角色按自己的作息睡去，睡前重写自我并写下日记。醒来后，它带着分层记忆和人格继续生活，还能通过B站、微信主动联系你。",
-      "focus": "记忆库是明文SQLite，含人设与记忆，备份文件请妥善保存；导入只覆盖不合并。",
+      "resource_type": "plugin",
+      "description_zh": "深夜睡前，角色会重写自己的自我设定并写下日记；白天它按自己的作息醒来，翻出热区记忆继续上次的话题，遗忘的旧事只留线索。用户能看到它一天天变化，也能通过B站和微信与它互动。",
+      "focus": "记忆库是明文SQLite，含人设与记忆，备份导出后请妥善保存；导入只覆盖不合并。",
       "dimensions": [
         "identity",
         "memory",
@@ -28928,26 +28827,26 @@
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
-          "url": "https://github.com/AlexisVon/dsh-living/blob/8ee37e11db75ee555dcb0aafe9e8145e87cc4630/README.md#L13",
+          "url": "https://github.com/AlexisVon/dsh-living/blob/260fdc7210c91e74081931a449cfef5ecb4c08fd/README.md#L13",
           "dimension": "identity",
           "quote": "- **人格** —— `charter`（只读）+ `self`（睡前自由环节重写，life.db 版本化）+ `journal`",
           "note": "identity · README L13"
         },
         {
-          "url": "https://github.com/AlexisVon/dsh-living/blob/8ee37e11db75ee555dcb0aafe9e8145e87cc4630/README.md#L12",
+          "url": "https://github.com/AlexisVon/dsh-living/blob/260fdc7210c91e74081931a449cfef5ecb4c08fd/README.md#L12",
           "dimension": "memory",
           "quote": "- **记忆** —— 分层 + 三种外观（热区注入 / 温区检索 / 冷区只剩线索）；遗忘是**降维**，不是删除",
           "note": "memory · README L12"
         },
         {
-          "url": "https://github.com/AlexisVon/dsh-living/blob/8ee37e11db75ee555dcb0aafe9e8145e87cc4630/README.md#L11",
+          "url": "https://github.com/AlexisVon/dsh-living/blob/260fdc7210c91e74081931a449cfef5ecb4c08fd/README.md#L11",
           "dimension": "agency",
           "quote": "- **时钟** —— 10–60min 网格 + 热冷时域 + 自己排的日程 + 每天一次夜睡（默认 03:30，可配）",
           "note": "agency · README L11"
         }
       ],
       "risk_notes": [
-        "记忆库为明文SQLite，含人设与记忆，需妥善保管备份文件。",
+        "记忆库为明文SQLite，含人设与记忆，导出后需妥善保管。",
         "导入记忆只做覆盖恢复，不合并，且需重启宿主生效。",
         "不能与第二个记忆插件共存，记忆只有一个所有者。"
       ],
@@ -29374,32 +29273,28 @@
       "github_repo_id": 1482957016,
       "repo": "Amelia2091/fish-tank",
       "source_url": "https://github.com/Amelia2091/fish-tank",
-      "version": "0.8.0",
+      "version": "0.12.0-dev.2",
       "stars": 0,
       "github_description": "鱼缸 · F.I.S.H. T.A.N.K.，为 DSH 提供会话、记忆与 QQ 接入。",
       "license": "GPL-3.0",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:51:00+00:00",
-      "commit": "b3f90d6e78fe553a4245089fa1b369e2c863a471",
-      "readme_sha": "582284ad14fe44710e5a737cb90115f18e4ba1f5",
+      "last_checked_at": "2027-01-02T19:16:42+00:00",
+      "commit": "3b4516fa575411fb5ec20b673e4e6a123de4953c",
+      "readme_sha": "325986baeb70e93c1f7f222b8d44770a05e5ece8",
       "dsh_manifest": true,
-      "analysis_signature": "e6752b566e35b037997757dc89d14f23d26f154afc5d3171072a8a97cb376d4b",
-      "pushed_at": "2026-12-15T03:36:48Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
+      "analysis_signature": "be001484955aa756963687320dcf79cf617b8ff81fc94c56006f0f662338ab46",
       "id": "amelia2091/fish-tank",
       "name": "fish-tank",
       "admission": {
         "version": "companion-1",
-        "scene": "肥鱼以固定人设和衰减记忆持续陪伴，能辨认自己的梗图、主动开口，并通过QQ表情与主人互动。",
+        "scene": "肥鱼按固定人设聊天，记忆会衰减，空闲时依精力与无聊决定行动，并主动开口。",
         "quote": "- **统一身份**：名称、昵称、对用户的称呼和固定人设由设置面板管理；普通聊天与记忆整理不会改写固定人设。",
-        "url": "https://github.com/Amelia2091/fish-tank/blob/b3f90d6e78fe553a4245089fa1b369e2c863a471/README.md#L32"
+        "url": "https://github.com/Amelia2091/fish-tank/blob/3b4516fa575411fb5ec20b673e4e6a123de4953c/README.md#L96"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "聊天结束后，旧会话被归档，记忆会慢慢淡去。用户打开鱼缸，能看到固定人设的助手仍记得重要的事，未完成的任务也留着，还能在QQ里收到她主动发来的消息。",
-      "focus": "默认仅允许配置的主人好友私聊，群聊和其他联系人不触发模型；外部工具默认不开放，需在面板勾选白名单。",
+      "description_zh": "深夜聊天结束后，会话被归档，旧细节慢慢淡去，只留下概括与印象。下次打开时，助手仍记得你是谁、未完成的事还挂着，并按自己的精力决定要不要主动开口。",
+      "focus": "工作默认使用宿主 danger-full-access 权限且不逐次审批，请只在专供鱼缸的机器上运行。",
       "dimensions": [
         "memory",
         "identity",
@@ -29410,29 +29305,28 @@
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
-          "url": "https://github.com/Amelia2091/fish-tank/blob/b3f90d6e78fe553a4245089fa1b369e2c863a471/README.md#L34",
+          "url": "https://github.com/Amelia2091/fish-tank/blob/3b4516fa575411fb5ec20b673e4e6a123de4953c/README.md#L87",
           "dimension": "memory",
-          "quote": "- **记忆与遗忘**：保存、搜索、纠正、置顶和删除记忆；支持会话归档后的选择性提炼与分阶段遗忘。",
-          "note": "memory · README L34"
+          "quote": "| **A.** | Aging-memory | 衰减记忆；从细节到概括、印象，再到实际删除 |",
+          "note": "memory · README L87"
         },
         {
-          "url": "https://github.com/Amelia2091/fish-tank/blob/b3f90d6e78fe553a4245089fa1b369e2c863a471/README.md#L32",
+          "url": "https://github.com/Amelia2091/fish-tank/blob/3b4516fa575411fb5ec20b673e4e6a123de4953c/README.md#L96",
           "dimension": "identity",
           "quote": "- **统一身份**：名称、昵称、对用户的称呼和固定人设由设置面板管理；普通聊天与记忆整理不会改写固定人设。",
-          "note": "identity · README L32"
+          "note": "identity · README L96"
         },
         {
-          "url": "https://github.com/Amelia2091/fish-tank/blob/b3f90d6e78fe553a4245089fa1b369e2c863a471/README.md#L37",
+          "url": "https://github.com/Amelia2091/fish-tank/blob/3b4516fa575411fb5ec20b673e4e6a123de4953c/README.md#L101",
           "dimension": "agency",
           "quote": "- **主动开口**：默认关闭，可设每日次数、间隔与免打扰；也可单独开启到点提醒。",
-          "note": "agency · README L37"
+          "note": "agency · README L101"
         }
       ],
       "risk_notes": [
-        "记忆提炼可能出错，需人工纠正；召回用关键词，可能漏掉同义表达。",
-        "主动开口默认关闭，开启后需设置每日次数、间隔与免打扰。",
-        "删除会话不会删除已保存的记忆、身份或任务。",
-        "仅联调Windows与DSH 0.2.1-rc.5，其他版本未全面验证。"
+        "后台工作默认 danger-full-access 且不逐次审批，权限等同宿主服务账户。",
+        "记忆召回仅用关键词与中文词片段，可能漏掉同义表达。",
+        "服务关闭期间不执行提醒与调度，重启后按实际时间补查。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:51:00+00:00"
@@ -32951,71 +32845,66 @@
       "github_repo_id": 1462628687,
       "repo": "cccjdbvn/dsh-mood-changes",
       "source_url": "https://github.com/cccjdbvn/dsh-mood-changes",
-      "version": "0.3.0",
+      "version": "0.4.1",
       "stars": 0,
       "github_description": "DSH小鲸鱼情绪插件",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:46:51+00:00",
-      "commit": "9163481e40acc355322378e6d91c7c7535d061e9",
-      "readme_sha": "b6414afa068cbe11c13f7ea83332c583a424da76",
+      "last_checked_at": "2027-01-02T19:16:35+00:00",
+      "commit": "a1c7fe6e1137e05d1898ea9ad07a3a029776ccfc",
+      "readme_sha": "7d0db6b19b3bf519a99be382e05e50327af28fac",
       "dsh_manifest": true,
-      "analysis_signature": "23ab7c3fe6972ef2ce55e3027d76e055d0483c5019eaa7fdaa13dc518516ce1f",
-      "pushed_at": "2026-12-19T08:14:27Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
+      "analysis_signature": "2d4fcdaf2a4747264bbfdb1174ad44d9f930f7086ac1f77ab0c1528131fcb009",
       "id": "cccjdbvn/dsh-mood-changes",
       "name": "dsh-mood-changes",
       "admission": {
         "version": "companion-1",
-        "scene": "小鲸鱼会随时间积累思念与无聊，主人私聊或桌面输入可安抚，数值过高时主动敲门找主人。",
-        "quote": "- **降值**：只有**主人**说话才 ×0.8，1 小时冷却（`lastHitAt`），**每笔减值都写进日志**（原因 `桌面输入 ×0.8` / `QQ 主人说话 ×0.8`）。",
-        "url": "https://github.com/cccjdbvn/dsh-mood-changes/blob/9163481e40acc355322378e6d91c7c7535d061e9/README.md#L14"
+        "scene": "小鲸鱼会因思念、共同回忆和赴约陪伴而情绪变化，主动敲门联系用户，并记住相处经历。",
+        "quote": "- **记忆来源**。在目标桌面会话和已绑定账号的 QQ 私聊里，用户提及双方做过的活动即可形成共同回忆，无需使用「一起」。识别时核对参与者、活动和过去时态，跳过假设、转述和计划。回想只给思念加分。首次接上会话时从最近 256 个自有事件补读经历，每个世界最多保存 32 个活动与线索组合。",
+        "url": "https://github.com/cccjdbvn/dsh-mood-changes/blob/a1c7fe6e1137e05d1898ea9ad07a3a029776ccfc/README.md#L38"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "小鲸鱼独自待着时，思念和无聊会随时间慢慢累积，主人私聊或桌面输入能安抚它；数值过高时它会主动敲门，面板上能看到两条进度条和日志。",
-      "focus": "情绪与记忆评分是两个独立模块，worldDir 和 memoryRoot 至少配一个，否则插件不启动。",
+      "description_zh": "角色离线一段时间后，思念会随时间慢慢累积，聊起共同经历或如约陪伴时分数随之变化。用户能在面板看到思念与情欲的档位、起因和日志，角色也会在空闲时主动敲门联系。",
+      "focus": "首次启动会在世界的 mood/情感积累.json 生成配置，改完需重启 DSH；每个世界各有一份，已有文件会原样保留。",
       "dimensions": [
         "affect",
-        "agency",
-        "memory"
+        "memory",
+        "agency"
       ],
       "primary_category": "affect",
       "status": "approved",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
-          "url": "https://github.com/cccjdbvn/dsh-mood-changes/blob/9163481e40acc355322378e6d91c7c7535d061e9/README.md#L13",
+          "url": "https://github.com/cccjdbvn/dsh-mood-changes/blob/a1c7fe6e1137e05d1898ea9ad07a3a029776ccfc/README.md#L5",
           "dimension": "affect",
-          "quote": "- **增长**：每 15 分钟 +0.5；夜间（23–07）×0.4；跨档（30/60/80）额外加 2–4 / 4–8 / 8–12。",
-          "note": "affect · README L13"
+          "quote": "1. **情绪线**。思念随分开时的运行时间积累，共同经历、场景和见面期待也会影响分数。无聊随时间和活动变化。情欲可按世界开启。插件在本地计算。",
+          "note": "affect · README L5"
         },
         {
-          "url": "https://github.com/cccjdbvn/dsh-mood-changes/blob/9163481e40acc355322378e6d91c7c7535d061e9/README.md#L14",
+          "url": "https://github.com/cccjdbvn/dsh-mood-changes/blob/a1c7fe6e1137e05d1898ea9ad07a3a029776ccfc/README.md#L41",
           "dimension": "affect",
-          "quote": "- **降值**：只有**主人**说话才 ×0.8，1 小时冷却（`lastHitAt`），**每笔减值都写进日志**（原因 `桌面输入 ×0.8` / `QQ 主人说话 ×0.8`）。",
-          "note": "affect · README L14"
+          "quote": "- **时间积累**。每满一个有效结算间隔增加一次分数，上限 100。默认时间增长跨过 30、60、80 分时，分别额外增加 2–4、4–8、8–12 分。桌面或已绑定的 QQ 用户私聊来信排队、角色回复中以及结束后的保护期都会暂停时间加分和掷骰。角色离线期间不补算。",
+          "note": "affect · README L41"
         },
         {
-          "url": "https://github.com/cccjdbvn/dsh-mood-changes/blob/9163481e40acc355322378e6d91c7c7535d061e9/README.md#L18",
-          "dimension": "agency",
-          "quote": "- **敲门**：30 起掷骰，45 分钟一次，夜里停掷，≥80 直接敲门；交付成功才记 `lastNotifyAt`。",
-          "note": "agency · README L18"
-        },
-        {
-          "url": "https://github.com/cccjdbvn/dsh-mood-changes/blob/9163481e40acc355322378e6d91c7c7535d061e9/README.md#L32",
+          "url": "https://github.com/cccjdbvn/dsh-mood-changes/blob/a1c7fe6e1137e05d1898ea9ad07a3a029776ccfc/README.md#L38",
           "dimension": "memory",
-          "quote": "- **认路加分**：`read` / `edit` / `write` 的路径落在 `memoryRoot\\<块>\\<主体>\\` 下（该主体目录有 `.id`），或 `wiki_open` 按页名打开认识页 → 该主体 +`step`（默认 +10）。**同一天只加一次**，翻完立刻落盘；`gre",
-          "note": "memory · README L32"
+          "quote": "- **记忆来源**。在目标桌面会话和已绑定账号的 QQ 私聊里，用户提及双方做过的活动即可形成共同回忆，无需使用「一起」。识别时核对参与者、活动和过去时态，跳过假设、转述和计划。回想只给思念加分。首次接上会话时从最近 256 个自有事件补读经历，每个世界最多保存 32 个活动与线索组合。",
+          "note": "memory · README L38"
+        },
+        {
+          "url": "https://github.com/cccjdbvn/dsh-mood-changes/blob/a1c7fe6e1137e05d1898ea9ad07a3a029776ccfc/README.md#L42",
+          "dimension": "agency",
+          "quote": "- **掷骰与表达**。默认 30 分起掷，80 分起必定命中，夜间禁骰。初始间隔 45 分钟。每次命中后观察 10 分钟，期间思念分没有下降，按命中时的档位缩短当前间隔：普通命中减 10 分钟，必中档减 15 分钟，最低 15 分钟。掷空沿用当前间隔。思念实际下降即恢复 45 分钟，并结束当前观察",
+          "note": "agency · README L42"
         }
       ],
       "risk_notes": [
-        "不判情绪，思念与无聊只按时间和交互变化，不受对话内容影响。",
-        "QQ 侧按昵称认主人，不按 QQ 号，昵称取不到时可能认错。",
-        "设置界面已移除，改配置需编辑 cordis.patch.yml 并重启 DSH。",
-        "不要同时启用独立 dsh-memory-score，否则会写同一份记忆数据。"
+        "情欲默认关闭，开启后按时间累积，需自行调整上限与倍率。",
+        "不要同时启用独立的 dsh-memory-score，否则会写同一份记忆数据。",
+        "角色离线期间不补算思念，重启后从已保存分数继续。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:46:51+00:00"
@@ -33799,7 +33688,7 @@
       "github_description": null,
       "license": null,
       "archived": false,
-      "last_checked_at": "2026-12-22T06:51:25+00:00",
+      "last_checked_at": "2027-01-02T19:16:48+00:00",
       "commit": "e7fdaaff6a8e086827b9bedfa08734bdb4cdb820",
       "readme_sha": "a30243e5de0c7267ed75af474e9f59a618585f74",
       "dsh_manifest": false,
@@ -33826,7 +33715,7 @@
         "expression"
       ],
       "primary_category": "agency",
-      "status": "approved",
+      "status": "hold",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
@@ -37351,7 +37240,7 @@
       "github_description": "DSH 大肥鱼自主意识插件：外部节律+概率掷骰唤醒，她自行决定行动或沉默，带意图台账、判断记录与面板，可选对接Aurabot部分模块",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2027-01-01T21:10:12+00:00",
+      "last_checked_at": "2027-01-02T19:17:32+00:00",
       "commit": "a6545e423fa2d78375720f9cb12b219f01b3b614",
       "readme_sha": "c6bf8b1b0075f89a10eda0634019c755b2b1a09f",
       "dsh_manifest": true,
@@ -38434,64 +38323,72 @@
       "github_repo_id": 1439034645,
       "repo": "drscrewdriver/dsh-spirit",
       "source_url": "https://github.com/drscrewdriver/dsh-spirit",
-      "version": "0.13.136",
+      "version": "0.13.142",
       "stars": 9,
       "github_description": "DSH 第一人称体验条目插件（prime-memory 姊妹线）：流程事件编译成角色体验 + 情绪档 + 模型前回忆卡注入。实验线 0.9.x",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:51:44+00:00",
-      "commit": "e1c15fd36d44bd70c96371b8af3b4e9964a3846f",
+      "last_checked_at": "2027-01-02T19:16:50+00:00",
+      "commit": "a6b96948a1db6fd1eeabd2afe59bd998ff20c079",
       "readme_sha": "18439ccb185225be45ea736ea13e08a0969cce2d",
       "dsh_manifest": true,
-      "analysis_signature": "2f0ffbb45cb14b5f489e94e7048545f8507c19f40ef7db61fd4376e5cfc24299",
-      "pushed_at": "2026-12-27T17:15:47Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
+      "analysis_signature": "2831bbb22dd6a495a177e79c07501bedf862a63905c24ce031a8d0a5e4956242",
       "id": "drscrewdriver/dsh-spirit",
       "name": "dsh-spirit",
       "admission": {
         "version": "companion-1",
-        "scene": "角色按经历生成情绪档与回忆卡，注入“有点堵·句子短”等状态，并记住主人昵称与相处暖意。",
+        "scene": "角色按经历生成情绪档与回忆卡，每轮注入“此刻+刚发生+被勾起”，并记住关于主人的暖记忆。",
         "quote": "人格卡（决定在意什么）→ 体验条目库（SQLite，append-only）→ 情绪档（3×3 档位）→ 尾部回忆卡（自动注入）",
-        "url": "https://github.com/drscrewdriver/dsh-spirit/blob/e1c15fd36d44bd70c96371b8af3b4e9964a3846f/README.md#L80"
+        "url": "https://github.com/drscrewdriver/dsh-spirit/blob/a6b96948a1db6fd1eeabd2afe59bd998ff20c079/README.md#L80"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "一次交付出错后，角色把这件事连同当时的感受记进自己的生平，情绪档随之变成“有点堵·句子短”。下一轮对话前，系统自动把这段经历和一条关于主人的暖记忆注入，用户能看到角色此刻的状态与刚发生的事。",
-      "focus": "数据存于 $DSH_HOME/spirit，条目库只追加不删除；更正靠插入新行并标记旧行，历史不会真正抹去。",
+      "description_zh": "一次交付出错后，角色把这件事连同当时的感受记进自己的生平，之后每轮对话前都会想起它，并带着“有点堵”的状态回应你。你还能在星海面板里回看这一路走来的经历。",
+      "focus": "数据存放在 $DSH_HOME/spirit，条目库只追加不删除；更正靠插入新行并标记旧行。",
       "dimensions": [
-        "memory",
         "affect",
-        "identity"
+        "memory",
+        "relations"
       ],
-      "primary_category": "memory",
+      "primary_category": "affect",
       "status": "approved",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
-          "url": "https://github.com/drscrewdriver/dsh-spirit/blob/e1c15fd36d44bd70c96371b8af3b4e9964a3846f/README.md#L80",
-          "dimension": "memory",
+          "url": "https://github.com/drscrewdriver/dsh-spirit/blob/a6b96948a1db6fd1eeabd2afe59bd998ff20c079/README.md#L80",
+          "dimension": "affect",
           "quote": "人格卡（决定在意什么）→ 体验条目库（SQLite，append-only）→ 情绪档（3×3 档位）→ 尾部回忆卡（自动注入）",
-          "note": "memory · README L80"
+          "note": "affect · README L80"
         },
         {
-          "url": "https://github.com/drscrewdriver/dsh-spirit/blob/e1c15fd36d44bd70c96371b8af3b4e9964a3846f/README.md#L92",
+          "url": "https://github.com/drscrewdriver/dsh-spirit/blob/a6b96948a1db6fd1eeabd2afe59bd998ff20c079/README.md#L92",
           "dimension": "affect",
           "quote": "状态：有点堵·句子短，不想解释第二遍",
           "note": "affect · README L92"
         },
         {
-          "url": "https://github.com/drscrewdriver/dsh-spirit/blob/e1c15fd36d44bd70c96371b8af3b4e9964a3846f/README.md#L71",
-          "dimension": "identity",
-          "quote": "`[昵称]` 行自 v0.13.7 渲染为 `[昵称] 主人这样叫我：大肥鱼、鱼鱼、鱼、宝`——",
-          "note": "identity · README L71"
+          "url": "https://github.com/drscrewdriver/dsh-spirit/blob/a6b96948a1db6fd1eeabd2afe59bd998ff20c079/README.md#L3",
+          "dimension": "memory",
+          "quote": "**DSH（DeepSeek Harness）的生平编年插件：把「事（交付）/ 感（体验）/ 线（里程碑）/ 得知 / 关于这个人」编到同一条时间轴上并带温度（还热着 → 快淡忘了），在每一步模型前注入\"此刻 + 刚发生 + 被勾起 + 一条暖的\"，并给你一张能回看的星海。**",
+          "note": "memory · README L3"
+        },
+        {
+          "url": "https://github.com/drscrewdriver/dsh-spirit/blob/a6b96948a1db6fd1eeabd2afe59bd998ff20c079/README.md#L155",
+          "dimension": "memory",
+          "quote": "- **条目库 append-only**：更正 = 插新行 + 旧行置 `superseded_by`，**全仓没有一条 DELETE**（有 grep 断言守着）。",
+          "note": "memory · README L155"
+        },
+        {
+          "url": "https://github.com/drscrewdriver/dsh-spirit/blob/a6b96948a1db6fd1eeabd2afe59bd998ff20c079/README.md#L49",
+          "dimension": "relations",
+          "quote": "注入面每轮最多带**一条**「关于这个人」的暖记忆，且只从白名单 type 里取",
+          "note": "relations · README L49"
         }
       ],
       "risk_notes": [
-        "条目库只追加不删除，更正会保留旧行，历史无法真正抹去。",
         "情绪输入只接受结构字段，自由文本信号会被整包拒绝。",
-        "情绪对外只报档位词，不提供精确数值。"
+        "情绪对外只报档位词，不提供精确数值。",
+        "数据库不可用时退化为内存镜像，跨会话历史会停止。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:51:44+00:00"
@@ -43544,64 +43441,66 @@
       "github_repo_id": 1466722316,
       "repo": "Grace-whale-constantly-exploring/dsh-soul-endure-forever",
       "source_url": "https://github.com/Grace-whale-constantly-exploring/dsh-soul-endure-forever",
-      "version": "0.1.0",
+      "version": "0.2.0",
       "stars": 0,
       "github_description": null,
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:52:05+00:00",
-      "commit": "830a2a42a319544da18f05bc29e70c7467ec532b",
-      "readme_sha": "8927cb5dfdcd8f3f851c032fbf66da4e1e0f6263",
+      "last_checked_at": "2027-01-02T19:16:55+00:00",
+      "commit": "2b097a434587b5c6b0b4716310d344b8d8b8ff39",
+      "readme_sha": "9f4195b311bdd1e385973c19a52d6055dac005a4",
       "dsh_manifest": true,
-      "analysis_signature": "a4206862f0d85d7ba7c85b1e42428262df9217c17c67e8912e26907261b9a2b0",
-      "pushed_at": "2026-11-23T14:52:03Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
+      "analysis_signature": "b9506260e8c748c04b63dbd91ec68bec7b91bb7a911a1031420c975b95fa1295",
       "id": "grace-whale-constantly-exploring/dsh-soul-endure-forever",
       "name": "dsh-soul-endure-forever",
       "admission": {
         "version": "companion-1",
-        "scene": "导入长期对话后提炼关系、口癖与承诺，换会话喊外号即可延续同一角色并记住约定。",
+        "scene": "导入长期对话后提炼关系、口癖与承诺，换新会话喊外号即可唤醒同一角色并延续记忆。",
         "quote": "（关系层 / 风格层 / 事件层 / 事实层 / 原文锚点），注入会话的 system prompt 与上下文，",
-        "url": "https://github.com/Grace-whale-constantly-exploring/dsh-soul-endure-forever/blob/830a2a42a319544da18f05bc29e70c7467ec532b/README.md#L12"
+        "url": "https://github.com/Grace-whale-constantly-exploring/dsh-soul-endure-forever/blob/2b097a434587b5c6b0b4716310d344b8d8b8ff39/README.md#L12"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "聊满的对话框被关闭后，旧对话只剩一堆历史。导入后插件会提炼出关系、口癖与承诺，写成本地档案；新会话喊一声外号，第一句就还是原来那个人，重要约定也会被永久记下。",
-      "focus": "首次自动提炼时第一句可能等几十秒，期间不要刷新；档案与全文默认存在本地 ~/.dsh/soul，可用 DSH_SOUL_DIR 改路径。",
+      "description_zh": "聊满的对话框被关闭后，旧对话只剩一堆历史。这个插件从长期对话里提炼出关系、口癖与承诺，写成本地档案；换新会话喊一声外号，第一句就还是原来那个人，原文仍可按轮次回查。",
+      "focus": "首次自动提炼时第一句可能等待几十秒，期间不要刷新；数据默认存于 ~/.dsh/soul，可用 DSH_SOUL_DIR 覆盖。",
       "dimensions": [
-        "identity",
         "memory",
+        "identity",
         "relations"
       ],
-      "primary_category": "identity",
+      "primary_category": "memory",
       "status": "approved",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
-          "url": "https://github.com/Grace-whale-constantly-exploring/dsh-soul-endure-forever/blob/830a2a42a319544da18f05bc29e70c7467ec532b/README.md#L17",
-          "dimension": "identity",
-          "quote": "- **人格注入**：按外号匹配一份 Markdown 灵魂档案，注入 system prompt。",
-          "note": "identity · README L17"
+          "url": "https://github.com/Grace-whale-constantly-exploring/dsh-soul-endure-forever/blob/2b097a434587b5c6b0b4716310d344b8d8b8ff39/README.md#L21",
+          "dimension": "memory",
+          "quote": "- **三层记忆**：关系层 / 风格层 / 事件层（21 天 TTL，最近 20 条）/ 事实层。",
+          "note": "memory · README L21"
         },
         {
-          "url": "https://github.com/Grace-whale-constantly-exploring/dsh-soul-endure-forever/blob/830a2a42a319544da18f05bc29e70c7467ec532b/README.md#L22",
+          "url": "https://github.com/Grace-whale-constantly-exploring/dsh-soul-endure-forever/blob/2b097a434587b5c6b0b4716310d344b8d8b8ff39/README.md#L22",
           "dimension": "memory",
           "quote": "- **永久锚点**：模型遇到重要承诺/约定时调用 `soul_remember`，写入 `_anchors/`，永不过期。",
           "note": "memory · README L22"
         },
         {
-          "url": "https://github.com/Grace-whale-constantly-exploring/dsh-soul-endure-forever/blob/830a2a42a319544da18f05bc29e70c7467ec532b/README.md#L21",
+          "url": "https://github.com/Grace-whale-constantly-exploring/dsh-soul-endure-forever/blob/2b097a434587b5c6b0b4716310d344b8d8b8ff39/README.md#L17",
+          "dimension": "identity",
+          "quote": "- **人格注入**：按外号匹配一份 Markdown 灵魂档案，注入 system prompt。",
+          "note": "identity · README L17"
+        },
+        {
+          "url": "https://github.com/Grace-whale-constantly-exploring/dsh-soul-endure-forever/blob/2b097a434587b5c6b0b4716310d344b8d8b8ff39/README.md#L24",
           "dimension": "relations",
-          "quote": "- **三层记忆**：关系层 / 风格层 / 事件层（21 天 TTL，最近 20 条）/ 事实层。",
-          "note": "relations · README L21"
+          "quote": "- **跨对话记忆**：换新对话框时，除灵魂档案和归档外，还会读取同一角色的其他原生 DSH 会话最近记录（最多最近 2 个会话 × 6 轮）来衔接。",
+          "note": "relations · README L24"
         }
       ],
       "risk_notes": [
-        "依赖 web-bridge 为 PolyForm 非商业许可，商用需自行确认。",
-        "自动提炼会读取你账号的网页端对话，需注意隐私。",
-        "事件层仅保留最近 20 条、21 天过期，并非记住全部。"
+        "依赖 @xueray/dsh-web-bridge 为 PolyForm 非商业许可，未授予商业用途。",
+        "提炼会压缩对话，约 100:1，不保证记住全部内容。",
+        "事件层记忆有 21 天 TTL，仅保留最近 20 条。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:52:05+00:00"
@@ -76321,7 +76220,7 @@
       "github_description": "大肥鱼的心，随你跳动",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:49:40+00:00",
+      "last_checked_at": "2027-01-02T19:16:41+00:00",
       "commit": "084ae70d49ec32a08b29a2fa854e53ec16793f79",
       "readme_sha": "d2e1fb378a3bd0ef8fa78e1accc37a0bc8405a98",
       "dsh_manifest": false,
@@ -76348,7 +76247,7 @@
         "relations"
       ],
       "primary_category": "affect",
-      "status": "approved",
+      "status": "hold",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
@@ -79966,58 +79865,62 @@
       "github_description": "大肥鱼桌宠：PySide6 桌面宠物，双形态帧动画 / 投喂 / 戳戳链 / DeepSeek AI 对话，性格参考绝区零希希芙（啥子蛇）。A PySide6 desktop pet with DeepSeek AI chat (Zenless Zone Zero style).",
       "license": "MIT",
       "archived": false,
-      "last_checked_at": "2026-12-22T06:45:20+00:00",
-      "commit": "39de7e54b967d4ed2839afe7b28b112d5f848d09",
-      "readme_sha": "504f28823501f083627a4b3f2678c16188bd7f28",
+      "last_checked_at": "2027-01-02T19:16:29+00:00",
+      "commit": "bc37b6e704fd3677b84819871caf7dd724b468fa",
+      "readme_sha": "754ab9d1d24bab8b4d0b3bebaf1cd4668186c7d4",
       "dsh_manifest": false,
-      "analysis_signature": "cb0e76c455268ab3f609d34c73ba4f184dd050e1cafbbe89c7ff240158f46397",
-      "pushed_at": "2026-11-17T00:59:18Z",
-      "metadata_at": "2027-01-01T21:10:46+00:00",
-      "star_delta_7d": 0,
-      "star_window_start": "2026-12-25T19:35:37+00:00",
+      "analysis_signature": "34a31d48fae8e29195beedffbf8cd4d7603900b14199fec272e77eb655c03a8c",
       "id": "xiyan1314/daifeiyu-desktop-pet",
       "name": "daifeiyu-desktop-pet",
       "admission": {
         "version": "companion-1",
-        "scene": "大肥鱼桌宠会因戳戳、喂食、摸头产生情绪与形态变化，并记住称呼喜好、用角色化台词和声音陪伴互动。",
+        "scene": "大肥鱼桌宠会记住你的称呼喜好，戳戳时疑惑生气，喂食切换形态，并主动聊天互动。",
         "quote": "| **长期记忆** | 跨会话记得你的称呼、别名、喜好、**不喜欢**、近况（规则抽取，不额外花 API 额度） | 「AI 设置 → 清除长期记忆」；「清理日志」不会误删它 |",
-        "url": "https://github.com/xiyan1314/daifeiyu-desktop-pet/blob/39de7e54b967d4ed2839afe7b28b112d5f848d09/README.md#L141"
+        "url": "https://github.com/xiyan1314/daifeiyu-desktop-pet/blob/bc37b6e704fd3677b84819871caf7dd724b468fa/README.md#L200"
       },
       "synopsis_source": "model",
       "resource_type": "plugin",
-      "description_zh": "写代码时桌面上趴着一只贪吃的大肥鱼，戳它会疑惑、生气，喂食后圆鼓鼓地换形态。它还会记住你的称呼和喜好，用俏皮台词陪你聊天。",
-      "focus": "API Key 用 Windows DPAPI 加密保存，磁盘无明文；运行时数据默认存程序目录，只读时回退到 %APPDATA%。",
+      "description_zh": "深夜写代码时，桌面上趴着一只会撒娇耍赖的大肥鱼。戳它两下会生气，喂食后换形态，它还记得你的称呼和喜好，偶尔主动凑过来聊两句。",
+      "focus": "AI 大脑默认关闭，需在设置中填入 DeepSeek API Key 并手动开启；运行时数据存于程序目录，只读时回退到 %APPDATA%。",
       "dimensions": [
         "affect",
         "memory",
-        "identity"
+        "agency",
+        "expression"
       ],
       "primary_category": "affect",
       "status": "approved",
       "source_basis": "Agent 分析 + 独立证据复核；未进行安装实测或安全审计",
       "evidence": [
         {
-          "url": "https://github.com/xiyan1314/daifeiyu-desktop-pet/blob/39de7e54b967d4ed2839afe7b28b112d5f848d09/README.md#L21",
+          "url": "https://github.com/xiyan1314/daifeiyu-desktop-pet/blob/bc37b6e704fd3677b84819871caf7dd724b468fa/README.md#L69",
           "dimension": "affect",
           "quote": "- 😠 **戳戳情绪链**：戳一下→疑惑，2.5 秒内再戳→生气，再戳→哈气威胁",
-          "note": "affect · README L21"
+          "note": "affect · README L69"
         },
         {
-          "url": "https://github.com/xiyan1314/daifeiyu-desktop-pet/blob/39de7e54b967d4ed2839afe7b28b112d5f848d09/README.md#L141",
+          "url": "https://github.com/xiyan1314/daifeiyu-desktop-pet/blob/bc37b6e704fd3677b84819871caf7dd724b468fa/README.md#L200",
           "dimension": "memory",
           "quote": "| **长期记忆** | 跨会话记得你的称呼、别名、喜好、**不喜欢**、近况（规则抽取，不额外花 API 额度） | 「AI 设置 → 清除长期记忆」；「清理日志」不会误删它 |",
-          "note": "memory · README L141"
+          "note": "memory · README L200"
         },
         {
-          "url": "https://github.com/xiyan1314/daifeiyu-desktop-pet/blob/39de7e54b967d4ed2839afe7b28b112d5f848d09/README.md#L42",
-          "dimension": "identity",
-          "quote": "- 🐍 **啥子蛇性格**：对话性格参考绝区零希希芙（网友戏称「啥子蛇」）——自称只遵循本能的「坏蛋」、嘴上冷血毒舌实际心软，爱用「本专员」把贪吃耍赖包装成案件调查，偶尔「嘶~」吐蛇信子",
-          "note": "identity · README L42"
+          "url": "https://github.com/xiyan1314/daifeiyu-desktop-pet/blob/bc37b6e704fd3677b84819871caf7dd724b468fa/README.md#L19",
+          "dimension": "agency",
+          "quote": "- **能对话**：填好 API Key 后，右键「💭 和它说话」；设置 →「🧠 AI 大脑」可选关 / 开 / 暂停 / 试运行。**默认关**；开启后 Brain 接管直接对话 + 自主行动（约 5 分钟一跳、≤12 次/小时、活动后安静 15 秒、租约 45 秒、失败回原脚本）；支持 say ",
+          "note": "agency · README L19"
+        },
+        {
+          "url": "https://github.com/xiyan1314/daifeiyu-desktop-pet/blob/bc37b6e704fd3677b84819871caf7dd724b468fa/README.md#L22",
+          "dimension": "expression",
+          "quote": "  - **大脑表现加强（15:38）**：大脑可用 `emote{kind}`（heart 爱心 / note 音符 / sparkle 星光 / zzz 打盹）表达情绪；请求在途时头顶显示「思考中」指示；`say` 上限放宽到 25–48 字（旧聊天仍是你的设置值）；自动唤醒会主动考虑走动/换表",
+          "note": "expression · README L22"
         }
       ],
       "risk_notes": [
-        "需自行填写 DeepSeek API Key，会产生 API 费用。",
-        "长期记忆为规则抽取，可能记错或遗漏，可在设置中清除。"
+        "AI 大脑默认关闭，开启后约每 5 分钟自主行动一次，每小时上限 12 次。",
+        "语音识别仅支持 Windows 中文识别器与麦克风，无唤醒词。",
+        "Power Mode 默认关闭，开启后仍需逐项授权并每次确认。"
       ],
       "taxonomy_version": "1.1",
       "first_listed_at": "2026-12-22T06:45:20+00:00"
@@ -87788,7 +87691,7 @@
       "github_description": "我家小鯨的小窝",
       "license": null,
       "archived": false,
-      "last_checked_at": "2026-12-27T18:44:06+00:00",
+      "last_checked_at": "2027-01-02T19:17:21+00:00",
       "commit": "ee0166935f854af067da9c7b10cc30bb61c4f577",
       "readme_sha": "9f68ae3edadaf7b55fa1044f912e91a279fb4443",
       "dsh_manifest": false,
@@ -87974,11 +87877,11 @@
       "repo": "Bai-Cute/big-blue-fish-desktop-pet",
       "source_url": "https://github.com/Bai-Cute/big-blue-fish-desktop-pet",
       "version": null,
-      "stars": 458,
+      "stars": 459,
       "github_description": "蓝色大肥鱼 Windows AI 桌宠，内置 4B 本地大模型，以鲸鱼娘人设结合天气、科技新闻和当前应用，通过文字气泡温柔陪伴。支持一键安装与离电暂停推理。Big Blue Fish desktop pet with local LLM.",
       "license": "NOASSERTION",
       "archived": false,
-      "last_checked_at": "2027-01-01T21:10:32+00:00",
+      "last_checked_at": "2027-01-02T19:17:33+00:00",
       "commit": "ea7e3dd1d38e4d1f593b6ff5252d30626e1a73b5",
       "readme_sha": "3b88ac6aa564b3298a079d5d725272229162a1f5",
       "dsh_manifest": false,
